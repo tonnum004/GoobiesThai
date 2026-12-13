@@ -1,6 +1,8 @@
-# Goobies ภาษาไทย
+# Goobies ภาษาไทย (mod แปลไทย)
 
-mod แปลเกม [Goobies](https://store.steampowered.com/app/2294130/) เป็นภาษาไทย
+mod แปลไทยเกม [Goobies](https://store.steampowered.com/app/2294130/) บน Steam ทำให้เกมเป็นภาษาไทยทั้งเกม พร้อมฟอนต์ไทยและตัวติดตั้งคลิกเดียว | Thai translation mod for Goobies
+
+หน้าเว็บ: https://tonnum004.github.io/GoobiesThai/ · ดาวน์โหลด: [Releases](https://github.com/tonnum004/GoobiesThai/releases/latest)
 
 - แปลครบทุกข้อความในเกม (872 ข้อความ): เมนู ตั้งค่า ไอเทม อัปเกรด อาร์ทิแฟกต์ ความสำเร็จ และสารานุกรม
 - ชื่อตัวละครและมอนสเตอร์ (Zigrid, Mumsa, Dizzy Wizzy ฯลฯ) คงเป็นภาษาอังกฤษ
