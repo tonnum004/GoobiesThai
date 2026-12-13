@@ -1,0 +1,959 @@
+﻿key,source,Translation
+A945530E42CE20CE44A2CE8D559D1607, demo, เดโม
+2DEE9E0A4C582F8E2F6C3EAEF70744DE,* only for the most experienced goobers,* สำหรับกู๊บเบอร์ที่เก๋าที่สุดเท่านั้น
+7CF2D7BD46D084C3954EE3AD3C1E59F4,2X Spewing,พ่น 2 เท่า
+7F92983D404BC5032D1A9EAE09C51FE8,<Green>+0.03</> hp/s.,<Green>+0.03</> HP/วินาที
+9683B8D44BC89F2BF722E2B08EDB7CD6,<Green>+0.12</> hp/s.,<Green>+0.12</> HP/วินาที
+2D76AEC54C699A7A9D13D68EF63B41B9,<Green>+10%</> base damage.,ดาเมจพื้นฐาน <Green>+10%</>
+503AEE5D48638050D983B59A4EDA226B,<Green>+10%</> chance of rare items.,โอกาสได้ไอเทมหายาก <Green>+10%</>
+9A5E13D2412F4958A369B3B501EDCC39,<Green>+10%</> critical hit chance.,โอกาสคริติคอล <Green>+10%</>
+22CB1BF6473E3E882A88D789DF5F39BA,<Green>+100</> range.,ระยะ <Green>+100</>
+F18DDCEF4FDDA8EE2ECC06AFE99DC975,<Green>+15%</> XP.,XP <Green>+15%</>
+49DB88884640127CA7E44985239DAF4A,<Green>+15%</> attack speed.,ความเร็วโจมตี <Green>+15%</>
+A61922EB409FABB8FA9DA9BFED7044D8,<Green>+15%</> critical hit damage.,ดาเมจคริติคอล <Green>+15%</>
+6344273F44BCB769F516C5BEC6CA7092,<Green>+15%</> movement speed.,ความเร็วเคลื่อนที่ <Green>+15%</>
+25D495944D354FE31F0AB8B6952D32BA,<Green>+1</> HP.,HP <Green>+1</>
+FE9CD40A476ED4DF580954BABD9805F7,<Green>+1</> movement speed.,ความเร็วเคลื่อนที่ <Green>+1</>
+81EFECB3475E1FBE747688A025E001B5,<Green>+1</> projectile.,กระสุน <Green>+1</> ลูก
+CEBBE5CC426C70E4EE82AD838E562204,<Green>+20%</> AOE radius.,รัศมี AOE <Green>+20%</>
+DE45555446EBD6AC0181B8BB365B3C9B,<Green>+30%</> base damage.,ดาเมจพื้นฐาน <Green>+30%</>
+D5FC3DB24967B11C42277894B406A627,<Green>+30%</> chance of rare items.,โอกาสได้ไอเทมหายาก <Green>+30%</>
+542547C54581774FB57F308EA1BA1AD9,<Green>+30%</> critical hit chance.,โอกาสคริติคอล <Green>+30%</>
+1B65E94A47A19394FC0B7BA1CEC9461D,<Green>+300</> range.,ระยะ <Green>+300</>
+FA6456FA45EC677D93D8B68C2EB1B3BB,<Green>+3</> HP.,HP <Green>+3</>
+3CE5C4F14E32A406FF1ACE9B0BFC8B8F,<Green>+3</> projectiles.,กระสุน <Green>+3</> ลูก
+30546F794D5DAA30FC3FC19B51884354,<Green>+45%</> attack speed.,ความเร็วโจมตี <Green>+45%</>
+2197F9864B9312FD193765BE4A32104F,<Green>+45%</> critical hit damage.,ดาเมจคริติคอล <Green>+45%</>
+3EBAD1B54286AAF59B94468B8F1053D0,<Green>+45%</> movement speed.,ความเร็วเคลื่อนที่ <Green>+45%</>
+AB270A0C4337086369C59A9BE4EB8678,<Green>+5%</> XP.,XP <Green>+5%</>
+8A883D5948F23EC9BAEE8DADEFBA3378,<Green>+60%</> AOE radius.,รัศมี AOE <Green>+60%</>
+135D66D249EB86B977B74899554CDCED,<Green>1</> dizzys ball that shoot enemies dealing <Green>|4.5|</> damage.,ลูกบอลดิซซี่ <Green>1</> ลูกที่ยิงศัตรู สร้างดาเมจ <Green>|4.5|</>
+9077DD7F4D571EFE38C2D2B16853FD2B,<Green>2</> dizzys ball that shoot enemies dealing <Green>|4.5|</> damage. each shot has a <Green>30%</> chance of ricocheting <Green>two times.</>,ลูกบอลดิซซี่ <Green>2</> ลูกที่ยิงศัตรู สร้างดาเมจ <Green>|4.5|</> แต่ละนัดมีโอกาส <Green>30%</> ที่จะกระดอน<Green>สองครั้ง</>
+A237081B4B2E9AB3F54EAB854ECFA726,<Green>2</> dizzys ball that shoot enemies dealing <Green>|4.5|</> damage. each shot has a <Green>30%</> chance of ricocheting <Green>two times.</> stunned and slowed enemies killed by dizzys ball has a <Green>25%</> chance of causing an implosion dealing <Green>|6|</> damage.,ลูกบอลดิซซี่ <Green>2</> ลูกที่ยิงศัตรู สร้างดาเมจ <Green>|4.5|</> แต่ละนัดมีโอกาส <Green>30%</> ที่จะกระดอน<Green>สองครั้ง</> ศัตรูที่ติดสตันหรือติดสโลว์แล้วถูกลูกบอลดิซซี่ฆ่า มีโอกาส <Green>25%</> ที่จะเกิดการยุบระเบิด สร้างดาเมจ <Green>|6|</>
+AAABBD2D491DC6C5B7D814992E02F9BF,<Green>2</> dizzys ball that shoot enemies dealing <Green>|4.5|</> damage. each shot has a <Green>30%</> chance of ricocheting <Green>two times.</> stunned and slowed enemies killed by dizzys ball has a <Green>25%</> chance of causing an implosion dealing <Grey>|6| > </><Green>|10|</> damage.,ลูกบอลดิซซี่ <Green>2</> ลูกที่ยิงศัตรู สร้างดาเมจ <Green>|4.5|</> แต่ละนัดมีโอกาส <Green>30%</> ที่จะกระดอน<Green>สองครั้ง</> ศัตรูที่ติดสตันหรือติดสโลว์แล้วถูกลูกบอลดิซซี่ฆ่า มีโอกาส <Green>25%</> ที่จะเกิดการยุบระเบิด สร้างดาเมจ <Grey>|6| > </><Green>|10|</>
+C17C8DCB44E5D3BFE680EAB604E8DFFC,<Green>2</> dizzys ball that shoot enemies dealing <Green>|4.5|</> damage. each shot has a <Green>30%</> chance of ricocheting.,ลูกบอลดิซซี่ <Green>2</> ลูกที่ยิงศัตรู สร้างดาเมจ <Green>|4.5|</> แต่ละนัดมีโอกาส <Green>30%</> ที่จะกระดอน
+779F549D4BC4EE20AAF76BBEBD17A9C6,<Grey>+0.03 > </><Green>+0.06</> hp/s.,<Grey>+0.03 > </><Green>+0.06</> HP/วินาที
+D6FF5A9D4859B874C757DEA6DA6E3B22,<Grey>+0.06 > </><Green>+0.12</> hp/s.,<Grey>+0.06 > </><Green>+0.12</> HP/วินาที
+C1C65B07428C734E59C1BC966B6D344F,<Grey>+1 > </><Green>+2</> HP.,HP <Grey>+1 > </><Green>+2</>
+DDBB90E44F477B403FCB59BAED62054C,<Grey>+1 > </><Green>+2</> movement speed.,ความเร็วเคลื่อนที่ <Grey>+1 > </><Green>+2</>
+5256CBBB4D96A1F92220A5A96E3B47B5,<Grey>+1 > </><Green>+2</> projectiles.,กระสุน <Grey>+1 > </><Green>+2</> ลูก
+86B7515F4426B79CD91C26A4EB7831A7,<Grey>+10% > </><Green>+15%</> XP.,XP <Grey>+10% > </><Green>+15%</>
+60C387014D919CE9D6784B813E876DAA,<Grey>+10% > </><Green>+20%</> base damage.,ดาเมจพื้นฐาน <Grey>+10% > </><Green>+20%</>
+A9E0F736448F0436B13F599D7012A2A4,<Grey>+10% > </><Green>+20%</> chance of rare items.,โอกาสได้ไอเทมหายาก <Grey>+10% > </><Green>+20%</>
+B3F996084B5599BD7E4B2AB40C937428,<Grey>+10% > </><Green>+20%</> critical hit chance.,โอกาสคริติคอล <Grey>+10% > </><Green>+20%</>
+83B9408D48507AE94DA18795E8AE847A,<Grey>+100 > </><Green>+200</> range.,ระยะ <Grey>+100 > </><Green>+200</>
+1444954C40A6CBF29484A6B73CB4AC72,<Grey>+15% > </><Green>+30%</> Attack speed.,ความเร็วโจมตี <Grey>+15% > </><Green>+30%</>
+4A9DE23942449C147DA54CA660C6DC86,<Grey>+15% > </><Green>+30%</> Movement speed.,ความเร็วเคลื่อนที่ <Grey>+15% > </><Green>+30%</>
+2406A632497C95F7FAC2B7B5D5ED97E5,<Grey>+15% > </><Green>+30%</> critical hit damage.,ดาเมจคริติคอล <Grey>+15% > </><Green>+30%</>
+25CBF21F41A122A74EF26A9090244B99,<Grey>+2 > </><Green>+3.5</> movement speed.,ความเร็วเคลื่อนที่ <Grey>+2 > </><Green>+3.5</>
+9D64B1A14F2E15AA66D7C0932337852D,<Grey>+2 > </><Green>+3</> HP.,HP <Grey>+2 > </><Green>+3</>
+4B7B82BE44C0EA669C40EAA7242291B4,<Grey>+2 > </><Green>+3</> projectiles.,กระสุน <Grey>+2 > </><Green>+3</> ลูก
+B1F06A0640B15486AA64A8967C264130,<Grey>+20% > </><Green>+30%</> base damage.,ดาเมจพื้นฐาน <Grey>+20% > </><Green>+30%</>
+8B55F0054AC3941063B1809F92B822AF,<Grey>+20% > </><Green>+30%</> chance of rare items.,โอกาสได้ไอเทมหายาก <Grey>+20% > </><Green>+30%</>
+BCB02C724A02F0AFA87E81A396930116,<Grey>+20% > </><Green>+30%</> critical hit chance.,โอกาสคริติคอล <Grey>+20% > </><Green>+30%</>
+C59FC9A0430F343515918792D1D3CB3B,<Grey>+20% > </><Green>+40%</> AOE radius.,รัศมี AOE <Grey>+20% > </><Green>+40%</>
+9D5CA56640D4A284AC5B4DA47F1735B5,<Grey>+200 > </><Green>+300</> range.,ระยะ <Grey>+200 > </><Green>+300</>
+A79CCFEB4C77EA1C9950D5A3A429E65B,<Grey>+3.5 > </><Green>+5</> movement speed.,ความเร็วเคลื่อนที่ <Grey>+3.5 > </><Green>+5</>
+AF18F9E54661F11E5FA7888BE332E280,<Grey>+30% > </><Green>+45%</> Attack speed.,ความเร็วโจมตี <Grey>+30% > </><Green>+45%</>
+59AB42BC4EF4E8EF0CA5038A9A649853,<Grey>+30% > </><Green>+45%</> Movement speed.,ความเร็วเคลื่อนที่ <Grey>+30% > </><Green>+45%</>
+887E840344C03BA4A93D61A3BD03F3CD,<Grey>+30% > </><Green>+45%</> critical hit damage.,ดาเมจคริติคอล <Grey>+30% > </><Green>+45%</>
+2707B28348869B032D2F55B9F6977DBB,<Grey>+40% > </><Green>+60%</> AOE radius.,รัศมี AOE <Grey>+40% > </><Green>+60%</>
+DAC1EEAD469ED66C4EE975B8C1612884,<Grey>+5 > </><Green>+7</> movement speed.,ความเร็วเคลื่อนที่ <Grey>+5 > </><Green>+7</>
+F073386542463D5EE046E0BEF38315AB,<Grey>+5% > </><Green>+10%</> XP.,XP <Grey>+5% > </><Green>+10%</>
+5CCB2AFF4ECDF4B084461A8AC0ABC2A0,<Grey>+{old} > </><Green>+{new}</> movement speed.,ความเร็วเคลื่อนที่ <Grey>+{old} > </><Green>+{new}</>
+E2120D5A49A55C6D64265ABE6AC1EF3B,<Grey>1 > </><Green>2</> dizzys ball that shoot enemies dealing <Green>|4.5|</> damage.,ลูกบอลดิซซี่ <Grey>1 > </><Green>2</> ลูกที่ยิงศัตรู สร้างดาเมจ <Green>|4.5|</>
+D3BA6132450CBD30C68B26B97A542236,A collection of all the goobies stats combined.,สรุปค่าสถานะรวมของกู๊บบี้ทุกตัว
+7CB6CB9D4AC1426550E007A67A9F5E5C,AOE,AOE
+FF48FB2740A809BC3DDC92AC9D5039D8,AOE,AOE
+CC4845274D388AB8EFB5DAA3E890928E,AOE Radius multiplier.,ตัวคูณรัศมี AOE
+DBF80359445C9626993B379DA5421E9B,AOE kills,ฆ่าด้วย AOE
+76E8EFA740D7A9D8F9F7008492E0C5A9,All,ทั้งหมด
+917A092A49DCE4FB4705C7A41C2BD340,All,ทั้งหมด
+336F8E1D44566E58C4F4329CF7827E7A,All enemies deal double damage.,ศัตรูทุกตัวสร้างดาเมจเป็นสองเท่า
+94F580A34022D253008F69916BBA243A,"All these moments will be lost in time, like tears in rain...",ทุกช่วงเวลาเหล่านี้จะสูญหายไปกับกาลเวลา ดั่งน้ำตาในสายฝน...
+802DFB994D63832F2C9322A0ADF85739,Amam,Amam
+DE6627F44000DF4914F36489FE6E1530,Amam,Amam
+E47403E3486B174A616646BE20B92D25,Amam foresees your existence...,Amam มองเห็นการมีอยู่ของเจ้า...
+6EA1B96A4364670097CC14B631EE8C80,Amam is one of the few exotic amphibious species to exist that have also gained the ability to hover. Very few creatures would engage an amam in any circumstance due its versatility  and its ability to generate concentrated crystalized magmatic orbs as self defense.,Amam เป็นสัตว์สะเทินน้ำสะเทินบกพันธุ์แปลกเพียงไม่กี่ชนิดที่ลอยตัวได้ แทบไม่มีสิ่งมีชีวิตใดกล้าปะทะกับ Amam ไม่ว่าในสถานการณ์ใด เพราะมันปรับตัวได้หลากหลาย และสร้างลูกแก้วแมกมาตกผลึกเข้มข้นไว้ป้องกันตัวได้
+24579A5D414896E8DFD12BA15E7E0F2B,Artifact Unlocked!,ปลดล็อกอาร์ทิแฟกต์!
+D0A5AE304302B7BEE12E1E8D5F58B70E,Artifacts are used to alter the gameplay and often makes the game harder. Use with caution.,อาร์ทิแฟกต์ใช้เปลี่ยนรูปแบบการเล่น และมักทำให้เกมยากขึ้น ใช้อย่างระวัง
+2CCD4ED74DA232FBE1668FA25E1623FA,Attacks have a <Green>20%</> chance of spawning a row of <Green>4</> spikes dealing <Green>|4|</> damage.,การโจมตีมีโอกาส <Green>20%</> ที่จะเสกหนามเรียงแถว <Green>4</> อัน สร้างดาเมจ <Green>|4|</>
+9E6D19AE4A805A4C5DCEFD9D0B93B49E,Attacks have a <Green>20%</> chance of spawning a row of <Green>9</> spikes dealing <Green>|4|</> damage and <Green>1</> bigger spike on a random enemy dealing <Green>|13|</> damage.,การโจมตีมีโอกาส <Green>20%</> ที่จะเสกหนามเรียงแถว <Green>9</> อัน สร้างดาเมจ <Green>|4|</> และหนามยักษ์ <Green>1</> อันใส่ศัตรูแบบสุ่ม สร้างดาเมจ <Green>|13|</>
+ED5131DC4616113AC5D5D098445F2874,Attacks have a <Green>20%</> chance of spawning a row of <Green>9</> spikes dealing <Green>|4|</> damage and <Grey>1 > </><Green>2</> bigger spikes on two random enemies dealing <Green>|13|</> damage.,การโจมตีมีโอกาส <Green>20%</> ที่จะเสกหนามเรียงแถว <Green>9</> อัน สร้างดาเมจ <Green>|4|</> และหนามยักษ์ <Grey>1 > </><Green>2</> อันใส่ศัตรูแบบสุ่มสองตัว สร้างดาเมจ <Green>|13|</>
+F0D7591A43ED8FD2A09134B219242DFB,Attacks have a <Green>20%</> chance of spawning a row of <Grey>4 > </><Green>9</> spikes dealing <Green>|4|</> damage.,การโจมตีมีโอกาส <Green>20%</> ที่จะเสกหนามเรียงแถว <Grey>4 > </><Green>9</> อัน สร้างดาเมจ <Green>|4|</>
+6CDA3BD74AA6162D12D79C86E126D867,Attacks have a <Green>20%</> chance of spawning a row of {text} spikes dealing <Green>|4|</> damage and <Green>2</> bigger spikes on two random enemies dealing <Green>|13|</> damage.,การโจมตีมีโอกาส <Green>20%</> ที่จะเสกหนามเรียงแถว {text} อัน สร้างดาเมจ <Green>|4|</> และหนามยักษ์ <Green>2</> อันใส่ศัตรูแบบสุ่มสองตัว สร้างดาเมจ <Green>|13|</>
+64B1D47442BB0F7DE6F163B847311712,Baby Goobie.,กู๊บบี้น้อย
+2A6B3FA5404E0A6D99AED989B2631DA2,Bacharach,Bacharach
+C2F6584D4CCD2573D1358DB2C17F25EB,Bacharach,Bacharach
+37A4713040267D58FCB1919E8BE34DF2,Back,กลับ
+7A68CDAD45526320BF79DF810C58E593,Back,กลับ
+488C5A5744C011B67D1866A7449DB389,Best Combo:,คอมโบสูงสุด:
+FDCCB40C404FDEE99636C3A09A21A322,Best Score: ,คะแนนสูงสุด:
+4B6C286A4E086C26D83D43B625BF6348,Best Time:,เวลาดีที่สุด:
+5793509948F6A3DD8148F995F6C1B6CE,Best combo,คอมโบสูงสุด
+412E505D44727BBA48D4F0BD8D8780EC,Big Spike,หนามยักษ์
+EB30CF0646D6C7DA4C8CDBA5C5F21FC6,Big Spikes,หนามยักษ์
+B399ED5947C0226B0ECC41AB5264B98C,Bigger AOE,AOE ใหญ่ขึ้น
+4A143E014E8D5E36AF27BD9044617989,Bingus Bongus,Bingus Bongus
+88FFF782408F7B2CA3B7608DE5EEFABD,Bingus bongus heaviness causes a small nova to erupt each bounce dealing <Green>3</> AOE damage and knocking back nearby enemies.,ความหนักของ Bingus Bongus ทำให้เกิดโนวาเล็ก ๆ ทุกครั้งที่เด้ง สร้างดาเมจ AOE <Green>3</> และกระแทกศัตรูรอบ ๆ ให้กระเด็น
+DA21CD20464B4B9904BFB49AD0B3FC49,Bingus bongus heaviness causes a small nova to erupt each bounce dealing <Green>3</> damage and knocking back nearby enemies.,ความหนักของ Bingus Bongus ทำให้เกิดโนวาเล็ก ๆ ทุกครั้งที่เด้ง สร้างดาเมจ <Green>3</> และกระแทกศัตรูรอบ ๆ ให้กระเด็น
+819C418846365B3648EC2D9FD236F861,Bingus nova,โนวาบิงกัส
+B369EEAA47DDA9D75F035EBE845748B2,Bjorn,Bjorn
+F7C4E399411B01E9B1DD3795748A0A47,Blob,บล็อบ
+9B60DC8E467978D68045928E109A57C5,Blob kills,ฆ่าบล็อบ
+FBE42C224893DBD9F991F3A779C08C60,Blobbath,Blobbath
+44B0FDD348C820DF367388A1A0B11CAA,Blobby,Blobby
+BD53C1CF445D35B4A377C89B397282E2,Blobby,Blobby
+402FAF6845882913D46ADC955ECB0F53,Bloberang damage,ดาเมจบล็อบเบอแรง
+18D81AF14406867F76BA55B1B26B5F1B,Blobmoon,จันทร์บล็อบ
+D0BB7FEF40D79078659BA58025BE653D,Borderless,ไร้ขอบ
+9276D693429C97B01FCF68ADF12E6CA6,Brisk Capsule,แคปซูลว่องไว
+B0009E8F4280DE6295A975BBBB62E393,Brisk Capsule,แคปซูลว่องไว
+88F67A9547F840E1DB8F6EA716945053,Chain,ลูกโซ่
+8D289EFE4104E6294513D5A041EDFDE3,Chain,ลูกโซ่
+A16877DC43FFF8D13693D3BB8853CF94,Chain,ลูกโซ่
+1695F52D47408A9CCEC958AE5B0C692A,Chain Lightning,สายฟ้าลูกโซ่
+99C242CF4CE7C1783B7429BDE8537994,Chain Lightning,สายฟ้าลูกโซ่
+2BE8D5F443198E9D542592A4866A7208,Chain Lightning Conductor,ตัวนำสายฟ้าลูกโซ่
+0E53D00C47FA3AC91BED8BAC4BB0107A,Chain Lightning Strike,สายฟ้าฟาดลูกโซ่
+B5017B484E55E958249A98B7CD948519,Chain Lightning Strike,สายฟ้าฟาดลูกโซ่
+38BDEBAC445F6A80A91B068469E25758,Character Unlocked!,ปลดล็อกตัวละคร!
+E18DF3384A44D992A86D4E90D77590C0,Characters,ตัวละคร
+B6701335463A938E92AF46B7743823D4,Circle of self-control,วงแหวนแห่งการควบคุมตน
+21BD00F0442AB0640A45558BCD8624DF,Cloner,ตัวโคลน
+1006C97549A91F97A47F3FB941C03F4C,Common items collected,ไอเทมธรรมดาที่เก็บได้
+89FCBBC34E04821CCA2EC4A4804F2C1B,Cursed capsule,แคปซูลต้องสาป
+2DBC899E4A1B811AEBA543AC7345875C,DPS,DPS
+C470B8284A7C451BACFD509B395D6DC8,DPS,DPS
+A6A9E5F94C3EF790E57D06B78031DEEC,Damage received,ดาเมจที่ได้รับ
+E86A357A4D48CC614EAF718DEC720298,Damage/sec: ,ดาเมจ/วินาที:
+B7017BB34450167DBF8C31A29E06CBEE,Damage:,ดาเมจ:
+B64F5F6D4E5456BAAC1191961BE95C71,Damage: ,ดาเมจ:
+F1A2121A46FF3F6A5B71A1BFC0111C11,Dangerous,อันตราย
+AC1401C9406B044C27B4B899C0D58090,Deal more damage the faster you move. <Green>+0.2</> bonus damage per current movement speed.,ยิ่งเคลื่อนที่เร็วยิ่งสร้างดาเมจมาก ดาเมจโบนัส <Green>+0.2</> ต่อความเร็วเคลื่อนที่ปัจจุบัน
+773827544F3783E77B7E7495E49669B5,Deal more damage the faster you move. <Grey>+{old} > </><Green>+{new}</> bonus damage per current movement speed.,ยิ่งเคลื่อนที่เร็วยิ่งสร้างดาเมจมาก ดาเมจโบนัส <Grey>+{old} > </><Green>+{new}</> ต่อความเร็วเคลื่อนที่ปัจจุบัน
+6C7CA61F432531F7C5D10A95AA31B592,Death,ความตาย
+EB5181B642ADBC8DC58E538648347CD8,Decline,ปฏิเสธ
+892309834D0252FFB12EA19C18ADB4CD,Distance traversed (meters),ระยะทางที่เดินทาง (เมตร)
+DCE6FF2946C10614F97DF3AD22BFBA76,Dizzy Wizzy,Dizzy Wizzy
+F920B77F4D4CCDDCD2EC4192206A1CEB,"Dizzy Wizzy descends from an ancient species called the ""cloudmongers"". these once towering giants have since shrunk and due to the warmer temperatures of being so near the surface dizziness ensued for most. being still some of the tallest creatures the cloudmongers have a perceptive advantage.","Dizzy Wizzy สืบเชื้อสายจากเผ่าพันธุ์โบราณที่เรียกว่า ""คลาวด์มองเกอร์"" ยักษ์ที่เคยสูงตระหง่านเหล่านี้หดตัวลง และเพราะอากาศที่อุ่นกว่าเมื่ออยู่ใกล้ผิวโลก ส่วนใหญ่จึงเกิดอาการเวียนหัว แต่ด้วยความที่ยังเป็นสิ่งมีชีวิตที่สูงที่สุดกลุ่มหนึ่ง คลาวด์มองเกอร์จึงได้เปรียบในการมองเห็น"
+8113A3FF4F16104928856EA2FD15B441,Dizzys Ball,ลูกบอลดิซซี่
+EBDA15D642A6336F6740BEB5FF77BFD9,Dizzys Balls,ลูกบอลดิซซี่
+493638324191D8F0038495A6AFD28C63,Double Clones,โคลนคู่
+9E106241477CD0549015F38B3761ADF5,Each critical strike has a <Green>20%</> chance of causing up to <Green>2</> slashes on a nearby enemy dealing <Green>50%</> of the damage dealt.,การคริติคอลแต่ละครั้งมีโอกาส <Green>20%</> ที่จะฟันศัตรูใกล้เคียงได้สูงสุด <Green>2</> ครั้ง สร้างดาเมจ <Green>50%</> ของดาเมจที่ทำได้
+7010DB25415E7BC01E35E8BE68E50807,Each critical strike has a <Green>40%</> chance of causing up to <Green>4</> slashes on a nearby enemy dealing <Green>75%</> of the damage dealt each slash. Each slash is now a <Green>guaranteed critical strike</>.,การคริติคอลแต่ละครั้งมีโอกาส <Green>40%</> ที่จะฟันศัตรูใกล้เคียงได้สูงสุด <Green>4</> ครั้ง แต่ละครั้งสร้างดาเมจ <Green>75%</> ของดาเมจที่ทำได้ ทุกการฟันตอนนี้<Green>คริติคอลแน่นอน</>
+A7AC7C9A42702EBEEF20D6A39240D83A,Each critical strike has a <Green>40%</> chance of causing up to <Grey>2 > </><Green>3</> slashes on a nearby enemy dealing <Green>75%</> of the damage dealt each slash.,การคริติคอลแต่ละครั้งมีโอกาส <Green>40%</> ที่จะฟันศัตรูใกล้เคียงได้สูงสุด <Grey>2 > </><Green>3</> ครั้ง แต่ละครั้งสร้างดาเมจ <Green>75%</> ของดาเมจที่ทำได้
+5EB57D004BB2F09016AF08B3D89F9F90,Each critical strike has a <Green>40%</> chance of causing up to <Grey>3 > </><Green>4</> slashes on a nearby enemy dealing <Green>75%</> of the damage dealt each slash.,การคริติคอลแต่ละครั้งมีโอกาส <Green>40%</> ที่จะฟันศัตรูใกล้เคียงได้สูงสุด <Grey>3 > </><Green>4</> ครั้ง แต่ละครั้งสร้างดาเมจ <Green>75%</> ของดาเมจที่ทำได้
+36B1E45E468C4C36D9380198E3B75180,Each critical strike has a <Green>40%</> chance of causing up to <Grey>{old} > </><Green>{new}</> slashes on a nearby enemy dealing <Green>75%</> of the damage dealt each slash. Each slash is a <Green>guaranteed critical strike</>.,การคริติคอลแต่ละครั้งมีโอกาส <Green>40%</> ที่จะฟันศัตรูใกล้เคียงได้สูงสุด <Grey>{old} > </><Green>{new}</> ครั้ง แต่ละครั้งสร้างดาเมจ <Green>75%</> ของดาเมจที่ทำได้ ทุกการฟัน<Green>คริติคอลแน่นอน</>
+C11A5EF04921B260AE2735BCD4B3FE99,Each critical strike has a <Grey>20% > </><Green>40%</> chance of causing up to <Green>2</> slashes on a nearby enemy dealing <Grey>50% > </><Green>75%</> of the damage dealt each slash.,การคริติคอลแต่ละครั้งมีโอกาส <Grey>20% > </><Green>40%</> ที่จะฟันศัตรูใกล้เคียงได้สูงสุด <Green>2</> ครั้ง แต่ละครั้งสร้างดาเมจ <Grey>50% > </><Green>75%</> ของดาเมจที่ทำได้
+309159764D4E6CCA4C71BB89F6BDBBD5,Elite Blob,บล็อบชั้นยอด
+0257656C404FC2C67D2FEE81AD9EFD77,Elite Giant,ยักษ์ชั้นยอด
+83EB17F54C58E7FD321326882975D432,Elite Runner,รันเนอร์ชั้นยอด
+EC4CDDC7472BE9ABC53664AC1269C6F7,Elite Spider,แมงมุมชั้นยอด
+B75ED4844F4823A490B94F9CC3A569D0,End Of Demo,จบเดโม
+8539F0D64781C298A6391EB40913B6AF,Enemies,ศัตรู
+0FCB3B1E41B7495B8786548847A24B32,Enemies have been blessed with a cursed capsule and now Moves twice as fast.,ศัตรูได้รับพรจากแคปซูลต้องสาป ตอนนี้เคลื่อนที่เร็วขึ้นสองเท่า
+F7CA4D05408489A5A517139BB3392FFB,Enemies killed by dizzy wizzys attack will generate an explosion dealing <Green>50%</> of the damage dealt.,ศัตรูที่ถูกฆ่าด้วยการโจมตีของ Dizzy Wizzy จะระเบิด สร้างดาเมจ <Green>50%</> ของดาเมจที่ทำได้
+AF2B971343F100FC001A2ABA84E4CFF6,Enemies killed by dizzy wizzys attack will generate an explosion dealing <Green>50%</> of the damage delt.,ศัตรูที่ถูกฆ่าด้วยการโจมตีของ Dizzy Wizzy จะระเบิด สร้างดาเมจ <Green>50%</> ของดาเมจที่ทำได้
+400715824F4F4ED18719A290E75C0CEB,Enhanced Dizzys Balls,ลูกบอลดิซซี่เสริมพลัง
+F3C34DBB4E29569C596B6AB79ACA4B96,Enhanced Dizzys Balls,ลูกบอลดิซซี่เสริมพลัง
+89E57A0F4783C05314224DB651FDCF74,Enhanced orbs,ลูกแก้วเสริมพลัง
+9299BDE84C27BA2217BB5BA17A761EA7,Exploder,ตัวระเบิด
+0AC6D432443FD39AF6C392B1847AF25F,Exploder kills,ฆ่าตัวระเบิด
+0710A4EA4C8CCA995B367CB9ADDD9883,Exponential Chain,ลูกโซ่ทวีคูณ
+B4EC17E045436F0D9CA73D96CCAF32EC,Extra Dangerous,อันตรายมาก
+AEF1E88A47AA71D2CD0E28ADA7079301,FPS limit,จำกัด FPS
+4D050C914618E8087B404DA7CFEE0E3F,Faithful spear of the halo,หอกภักดีแห่งรัศมี
+A87E9A3C4787B1817DD5E6B2BA6929F4,Faithful spear of the halo,หอกภักดีแห่งรัศมี
+9E424C314EFA8B8CF2715884CD85B55A,Fast Sweep,กวาดเร็ว
+D2BD2FD94DE8596F1816CC8D54C3DBE3,Fierce Orb,ลูกแก้วดุดัน
+64E5549A4D16C6094074929715FDFFB5,Fierce Spikes,หนามดุดัน
+3BFFCA074402CA932D1BB1BCD5898F3A,Freja,Freja
+9C17764C4C3B7B13FA5EDEBDEB0D21ED,Fullscreen,เต็มจอ
+0E3C683C4EF88BC68FED5A993B3EB581,Gaia,Gaia
+A54994534B77EA09FBEEDDA233EE5193,Gaia,Gaia
+28ED52DE4597200CC28920BEEB5E64BA,Gaia is impressed by you...,Gaia ประทับใจในตัวเจ้า...
+7FDD3E3A482ADF3A05EF64A60A332087,Gain <Green>+0.5</> extra damage per HP lost.,ได้ดาเมจเพิ่ม <Green>+0.5</> ต่อ HP ที่เสียไป
+897E2BF742B01BF25E820A989786C2B9,Gain <Green>+1</> extra damage per HP lost and a <Green>20%</> chance to deal damage one exra time if your hp is below <Green>30%</>.,ได้ดาเมจเพิ่ม <Green>+1</> ต่อ HP ที่เสียไป และมีโอกาส <Green>20%</> ที่จะสร้างดาเมจซ้ำอีกครั้งเมื่อ HP ต่ำกว่า <Green>30%</>
+DC3C548442FC207D40E96EB24B7BAE2D,Gain <Green>+1</> extra damage per HP lost and a <Green>20%</> chance to deal damage one exra time if your hp is below <Green>40%</>. if you HP is below <Green>20%</> there is a <Green>10%</> chance to send down a spear upon hit enemy dealing <Green>|15|</> damage.,ได้ดาเมจเพิ่ม <Green>+1</> ต่อ HP ที่เสียไป และมีโอกาส <Green>20%</> ที่จะสร้างดาเมจซ้ำอีกครั้งเมื่อ HP ต่ำกว่า <Green>40%</> ถ้า HP ต่ำกว่า <Green>20%</> จะมีโอกาส <Green>10%</> ที่หอกจะพุ่งลงมาใส่ศัตรูที่โดนโจมตี สร้างดาเมจ <Green>|15|</>
+EC3572AC4B68C4E1DA858EAEEA828D5D,Gain <Green>+1</> extra damage per HP lost and a <Green>20%</> chance to deal damage one exra time if your hp is below <Grey>30% > </><Green>40%</>.,ได้ดาเมจเพิ่ม <Green>+1</> ต่อ HP ที่เสียไป และมีโอกาส <Green>20%</> ที่จะสร้างดาเมจซ้ำอีกครั้งเมื่อ HP ต่ำกว่า <Grey>30% > </><Green>40%</>
+BEE950FA4DA2C4D87400289948B89741,Gain <Green>+1</> extra damage per HP lost and a <Green>20%</> chance to deal damage one exra time per hit if your hp is below <Green>40%</>. if you HP is below <Grey> 20% > </><Green>30%</> there is a <Green>10%</> chance to send down a spear upon hit enemy dealing <Grey>|15| > </><Green>|25|</> damage.,ได้ดาเมจเพิ่ม <Green>+1</> ต่อ HP ที่เสียไป และมีโอกาส <Green>20%</> ต่อการโจมตีที่จะสร้างดาเมจซ้ำอีกครั้งเมื่อ HP ต่ำกว่า <Green>40%</> ถ้า HP ต่ำกว่า <Grey> 20% > </><Green>30%</> จะมีโอกาส <Green>10%</> ที่หอกจะพุ่งลงมาใส่ศัตรูที่โดนโจมตี สร้างดาเมจ <Grey>|15| > </><Green>|25|</>
+0416EDF34209D4FB3B21EF90485574FC,Gain <Grey>+0.5 > </><Green>+1</> extra damage per HP lost.,ได้ดาเมจเพิ่ม <Grey>+0.5 > </><Green>+1</> ต่อ HP ที่เสียไป
+233500524C38CB6BB12C189CE7F6F066,Gain {Stat} extra damage per HP lost and a <Green>20%</> chance to deal damage one extra time per hit if your hp is below <Green>40%</>. if you HP is below <Green>30%</> there is a <Green>25%</> chance to send down a spear upon hit enemy dealing <Green>|25|</> damage.,ได้ดาเมจเพิ่ม {Stat} ต่อ HP ที่เสียไป และมีโอกาส <Green>20%</> ต่อการโจมตีที่จะสร้างดาเมจซ้ำอีกครั้งเมื่อ HP ต่ำกว่า <Green>40%</> ถ้า HP ต่ำกว่า <Green>30%</> จะมีโอกาส <Green>25%</> ที่หอกจะพุ่งลงมาใส่ศัตรูที่โดนโจมตี สร้างดาเมจ <Green>|25|</>
+1E2E28AE4492F1BC5737859759BBA2C6,Get a small spirit that regenerates your hp.,ได้ภูตตัวน้อยที่ช่วยฟื้นฟู HP ให้
+9BC762524DADEC53B50A20A35903F80C,Get more than 10 000 000 score in one run.,ทำคะแนนเกิน 10 000 000 ในรอบเดียว
+01D906574D39A319A87D39BF28E64D80,Giant,ยักษ์
+6BCFA3A748B0D10B830975B80EF1B154,Gilded handle,ด้ามจับปิดทอง
+8E87D0BF4C7250B6A0F1B6926145420C,Goo item kills,ฆ่าด้วยไอเทมเมือก
+25701E4D44D7AEF0D42C9090CB7EBC80,Goob coins collected,เหรียญกู๊บที่เก็บได้
+6A1B95B34E05E46CEEABDF885BDFBB15,HP: ,HP:
+8019F9C94297EBA5AFD1BCAA0849D4C5,HP: ,HP:
+9155886C45C332FFA3D2AF8151E03988,HP: {1},HP: {1}
+18E4649241DBA8636AB996AE01ECDFBC,Halo,รัศมีศักดิ์สิทธิ์
+B46DF47E44DA65E334D092971DBEFFA6,Halo,รัศมีศักดิ์สิทธิ์
+EF336FAB471771E36DF242A5016656D9,HealingEnemy,ศัตรูฮีล
+1BFF91F5493EA22C65D7D293D8ACD6DA,Heavy,หนัก
+66C155744C983E56B1729DA18FCBFEAF,Height (cm): ,ส่วนสูง (ซม.):
+CF6D5CFD4F9695986A85C485738B94B5,Height (cm): ,ส่วนสูง (ซม.):
+88D5B4324063A1C3732FDC897914158E,Highest DPS:,DPS สูงสุด:
+DDCCDE9446D24DE54069DA9CABF7399A,Highest dps,DPS สูงสุด
+18BF94CB498E1D28E2ACA19CE7B32D70,Highest score,คะแนนสูงสุด
+BE77145947C70E9FA38DADB76B99CAE9,Hoozey Woozey,Hoozey Woozey
+CE2A43AF48AE3044DA091D81CECB43E1,Hoozey Woozey,Hoozey Woozey
+258748FD417B6AB733AAC78A4488C600,Hoozey Woozey causes the ground to burn dealing <Green>1</> AOE damage every <Green>0.5</> second.,Hoozey Woozey ทำให้พื้นลุกไหม้ สร้างดาเมจ AOE <Green>1</> ทุก <Green>0.5</> วินาที
+4B46E9A140F1028B39C40D979F63B298,Hoozey Woozey causes the ground to burn dealing <Green>1</> AOE damage every <Green>0.5</> seconds.,Hoozey Woozey ทำให้พื้นลุกไหม้ สร้างดาเมจ AOE <Green>1</> ทุก <Green>0.5</> วินาที
+FA33C2C54604080365443A898628C42C,Inconsistent Teleportation,เทเลพอร์ตไม่แน่นอน
+EC48637B4FCC65CB443553857AF8C4FF,Increase the goobies movement speed.,เพิ่มความเร็วเคลื่อนที่ของกู๊บบี้
+9F42D6524F3E4CD0184B138E951778EE,Increase your attack and pick up range by <Green>100</>. You are feeling <Green>lucky...</>,เพิ่มระยะโจมตีและระยะเก็บของ <Green>100</> คุณรู้สึก<Green>โชคดี...</>
+03B93AC7453E4ADED28AE8ACDA3829BE,Increase your attack and pick up range by <Grey>{old} > </><Green>{new}</>. You are feeling <Green>luckier...</>,เพิ่มระยะโจมตีและระยะเก็บของ <Grey>{old} > </><Green>{new}</> คุณรู้สึก<Green>โชคดีขึ้นอีก...</>
+196FD6284F83E0940380CC93616FDCC9,Increased critical hit damage.,เพิ่มดาเมจคริติคอล
+8B3666E84781020A78FCE6805FB5F838,Increases the attack range.,เพิ่มระยะโจมตี
+36E06AE246DDBDCA2D0BE0A3C84FE180,Increases the attack speed.,เพิ่มความเร็วโจมตี
+16E08E6C42C749A92BCD59B14685435A,Increases the base damage of the goobies.,เพิ่มดาเมจพื้นฐานของกู๊บบี้
+DD7BEC0B41216B4F9F9B93A3F5A100D1,Increases the radius of all AOE items.,เพิ่มรัศมีของไอเทม AOE ทั้งหมด
+726CFADF49A220BD8D2CB0B78FA113A3,Increases your chance of getting more rare items.,เพิ่มโอกาสได้ไอเทมหายาก
+48033F69490680387F8E5BAD96256255,Increases your goobies HP.,เพิ่ม HP ของกู๊บบี้
+3647A8D8471E9AB937706D9A6ACDDEFB,Info:,ข้อมูล:
+800A0FE4412A36BCA0836B861FDFDF75,Info:,ข้อมูล:
+EE148AF940DF6D40C3BF8FA5E6057D5B,Item upgrades:,อัปเกรดไอเทม:
+7C7BAF714714525D2F3DA096AD891C0A,Items,ไอเทม
+156D1DCD4350AB9F8A7581A320D43778,Keen Slash,ฟันคมกริบ
+47108E954E2477DA5F9581810D81DE6B,Keen Slash,ฟันคมกริบ
+BD8D8D3744DFB54DC337F2AED9713447,Kill 150 enemies within the first 60 seconds.,ฆ่าศัตรู 150 ตัวภายใน 60 วินาทีแรก
+151195384965D8CD730FFEAE4F87B62C,Kill Zigrid a total of 20 times.,ฆ่า Zigrid รวม 20 ครั้ง
+2D512C2B4262DD850FC5E98A10B19C0D,Kill a Total of 25 000 enemies in one run.,ฆ่าศัตรูรวม 25 000 ตัวในรอบเดียว
+36576CDE4EC6733F83FA17B24CA9A1A2,Kills:,ฆ่า:
+E0C1C47F4954D4E203B7F6840BC1245F,Kills:,ฆ่า:
+E67FA6E84785FC327208679A774465C1,Kills:,ฆ่า:
+45E3F36F4DF6B8A5D491F09C633A49E5,Kira,Kira
+05583CFC4B7EC219E4CBDE99F8A62D5E,LEVEL,เลเวล
+20EEEC3742D3A63BA22B8ABC5013537D,Lingering Ooze,เมือกค้างคา
+FE5787EE4D1E88796B64A8B5AFB0F339,Liquid soul,วิญญาณเหลว
+174AAB674351C298BBCCFC83027D7991,Localization Russian,แปลภาษารัสเซีย
+5C990976444573D37AF3BA8275E63253,Localization Simplified Chinese,แปลภาษาจีนตัวย่อ
+2B7D44F7489ECDFC2926A78C20F4E10F,Longest time alive,เวลารอดนานที่สุด
+EEB522E44C055CC0CE80A3B3108AFE18,Longest time alive standing still,เวลารอดนานที่สุดโดยยืนนิ่ง
+6CC55F284CDEB9E381BCD2A48E02AD9F,"Longest time alive with only ""zigrids last wish""","เวลารอดนานที่สุดโดยมีแค่ ""ความปรารถนาสุดท้ายของ Zigrid"""
+50A2AB7146C3119AFB993F8958811464,Lucky Sign,สัญลักษณ์นำโชค
+4F5C48F141C10DA6E7D80A99D6DB69DE,Magmus,Magmus
+672551F3449C4279DE05D2AB3225BC22,Magmus,Magmus
+3EE2AB544F5F4860652F869E860A584D,Magmus blesses you with luck...,Magmus ประทานโชคให้เจ้า...
+499AD7A9481B232BDF328CBAC99B1DDF,Max,สูงสุด
+BABB88044174BBCF8764CDB624F814AE,Mega Spewing,พ่นมหาศาล
+BAAF0BEE4AD0466C5732A69682C1CCC7,Merciless Sweep,กวาดไร้ปรานี
+BA8D06D6432ABB43D821788F22A0935D,Meteor,อุกกาบาต
+46082DDE4F1BDBC3238D2C87952135DF,Miniboss kills,ฆ่ามินิบอส
+66921A744FDA4B5711E845ADA842BB45,Most stages survived,จำนวนด่านที่รอดมากที่สุด
+1A4DABD443A9D06D475094BC8B567CB3,Mumsa,Mumsa
+416D88794DEAA905B4BF7B918D4BE89F,Mumsa,Mumsa
+4FACF0CF423FE86EBD8A5D8B27096DD7,Mumsa shows you the meaning...,Mumsa แสดงให้เจ้าเห็นความหมาย...
+E5FB094846C82F61628431A2A147F4C5,Mutated Gene,ยีนกลายพันธุ์
+0E12F4A34A0860607062CBB9EE9CFAA6,Next,ถัดไป
+5E442E1E4DFBB9ADCA768583C0CF3111,None,ไม่มี
+BDEFD46B40D98C8190DE35966AA747AF,"Often left undisturbed, the exploder is one of the most feared creatures among the blobs. This is because, when disturbed, the exploder becomes extremely aggressive. This aggression often leads to it generating an immense amount of energy creating an internal fission explosion.",ตัวระเบิดมักถูกปล่อยไว้โดยไม่มีใครไปยุ่ง มันเป็นหนึ่งในสิ่งมีชีวิตที่น่ากลัวที่สุดในหมู่บล็อบ เพราะเมื่อถูกรบกวน ตัวระเบิดจะดุร้ายอย่างมาก ความก้าวร้าวนี้มักทำให้มันสร้างพลังงานมหาศาลจนเกิดระเบิดฟิชชันขึ้นภายในตัว
+E8F5440749FEB3E2F1BCF8A447682265,Olof Ludvig Friedrich Kohn,Olof Ludvig Friedrich Kohn
+C905053746157C4769413BB3903AAF2C,"One of the smartest blobs, Zigrid, often looked upon as “godlike” creatures. presumably the first ever species to gain control over its own gravitational pull giving them the ability to move objects without touching them. Although very impressive creatures, due to zigrids evolutionary steps towards a larger brain, they have little to none physical resistance against other bigger blobs.","Zigrid หนึ่งในบล็อบที่ฉลาดที่สุด มักถูกมองว่าเป็นสิ่งมีชีวิต ""ราวกับเทพ"" เชื่อกันว่าเป็นเผ่าพันธุ์แรกที่ควบคุมแรงโน้มถ่วงของตัวเองได้ ทำให้เคลื่อนย้ายสิ่งของได้โดยไม่ต้องสัมผัส ถึงจะน่าทึ่งมาก แต่เพราะวิวัฒนาการของ Zigrid มุ่งไปที่สมองที่ใหญ่ขึ้น พวกมันจึงแทบไม่มีความทนทานทางกายเลยเมื่อเจอบล็อบตัวใหญ่กว่า"
+44E12BAA4BEFE7A00F0010A07647F7EA,Only blobs will spawn.,จะมีแต่บล็อบเกิดขึ้นเท่านั้น
+5E7BC3D148EB112B907266AF8F408CDA,Ooze,เมือก
+C53EED7842AF903AFCDF32A29C4515E4,Passive,พาสซีฟ
+BDE4BA2649ECED28B246FCB3D7263AC7,Pixel Perfect,พิกเซลเพอร์เฟกต์
+148D65E7465F8B1B68054B990307618F,Play a round of Goobies.,เล่น Goobies หนึ่งรอบ
+1B8D92B441FCBE1E8E498D84F4A7020D,Player,ผู้เล่น
+69B04AE04FD1FCA819BAED9F1B88B626,Power Clones,โคลนพลัง
+1407F38B4C629CA4135782ABD7FA2E37,Press <Yellow>tab</> or <Yellow>middle mouse button</> to see your items and stats.,กด <Yellow>Tab</> หรือ <Yellow>ปุ่มกลางเมาส์</> เพื่อดูไอเทมและค่าสถานะ
+9BE030FB4FBC120B9DE527906605CA66,"Press <Yellow>tab</>,  <Yellow>Ctrl</> or <Yellow>middle mouse button</> to display your items and stats.","กด <Yellow>Tab</>, <Yellow>Ctrl</> หรือ <Yellow>ปุ่มกลางเมาส์</> เพื่อแสดงไอเทมและค่าสถานะ"
+EED08B0E481863314A9F89A19485AF60,Press The <Yellow>X</> button on your controller to display your items and stats.,กดปุ่ม <Yellow>X</> บนจอยเพื่อแสดงไอเทมและค่าสถานะ
+6DA0E3F04E75CD858370EA8460E2E1AD,Projectile,กระสุน
+D02F6FBF4F1AFAC23CA2E9A2F6B97481,Projectile,กระสุน
+860029C34CDE6D8B7D58F9959EDA0E81,Projectile Cloner,ตัวโคลนกระสุน
+6F30A5644FD5F72A7A5844908E843998,Queen,ราชินี
+5AA70E9C4EC546BEC68C50A1AC13628E,Rapid Capsule,แคปซูลรวดเร็ว
+CFD39E4B4017731FF0F84FB7DC824410,Reactive Regeneration,ฟื้นฟูตอบสนอง
+2323A4B0464D86D8F68B4B9BBBFFE657,Refund all,คืนเงินทั้งหมด
+064307DB46059FEE1109D2B60A404965,Regenerating,ฟื้นฟู
+14473C6C4DFFEF0A990B16BA3D6AE34E,Reroll,สุ่มใหม่
+3AC1C1CE43031096600D9FB4137B0D2F,Reroll,สุ่มใหม่
+453A63734758019CD0AF84B7EEB46262,Reroll,สุ่มใหม่
+80B315D64C91C020ECFC56AE7E1C4DD8,Roulette's spinned,จำนวนครั้งที่หมุนรูเล็ต
+B4791EA5404FDA00335B73BF6BA9887D,Rounds Played:,จำนวนรอบที่เล่น:
+AFCAE8AD4A040148185ADC93AAEE7DAB,Runner,รันเนอร์
+74D01AC248C13D8DD02CD8AE4AE3AC2F,Sacrifice yourself to Mumsa while having 3 or more capsules equiped.,สละชีพให้ Mumsa ขณะสวมแคปซูลตั้งแต่ 3 อันขึ้นไป
+D23AF77A4B2E36F779384B9F9F2B8691,Saving,กำลังบันทึก
+0A18B74B4A8BE87951B4A3BCE08E9A94,Scorching Ooze,เมือกแผดเผา
+2511890B432FE9A21C96B499F511FAA9,Screen Shake,จอสั่น
+6326D02C4504DE6D9E5EAA8EBAA25D78,Sentient Halo,รัศมีมีชีวิต
+ED0B7DF34DC47CEC33786292D8718AB1,Sentient Halo,รัศมีมีชีวิต
+612590F74403A2EF195B47B7DB36BC9E,Severely Dangerous,อันตรายสุดขีด
+4BAA5D8A421CA3A041516286D66F76A1,Shoots a projectile,ยิงกระสุน
+E9EF74524C769792550C7BAF3C4561C6,"Shoots a spark
+that deals <Green>4</> damage","ยิงประกายไฟ
+สร้างดาเมจ <Green>4</>"
+893017CD439E351459ED739BBA4E5702,Sign of time,สัญลักษณ์แห่งกาลเวลา
+D0CC3184413356D70D0D699C69D8D176,Slash,ฟัน
+DF59844B4AAB6A63B3C77DA8E2054220,Slash,ฟัน
+E65405A4430F643A4E26DEA9A308F7DC,Small Capsule,แคปซูลเล็ก
+2117F93A455BA8F3998FB2A84FB4BDC4,Spark,ประกายไฟ
+4BAF35F94621686FC4E29FB97EDC259F,Spawn up to <Green>10</> ice spikes around you based on your movement speed that deal <Green>|1|</> damage.,เสกหนามน้ำแข็งรอบตัวสูงสุด <Green>10</> อันตามความเร็วเคลื่อนที่ สร้างดาเมจ <Green>|1|</>
+0D5F424A43F019B7F36F58AC38BF553A,Spawn up to <Grey>10 > </><Green>15</> ice spikes around you based on your movement speed that deal <Green>|1|</> damage.,เสกหนามน้ำแข็งรอบตัวสูงสุด <Grey>10 > </><Green>15</> อันตามความเร็วเคลื่อนที่ สร้างดาเมจ <Green>|1|</>
+2F2DC3654722D62DCB91B9BC7060296C,Spawn up to <Grey>10 > </><Green>15</> ice spikes around you based on your movement speed that deal <Green>|1|</> damage.,เสกหนามน้ำแข็งรอบตัวสูงสุด <Grey>10 > </><Green>15</> อันตามความเร็วเคลื่อนที่ สร้างดาเมจ <Green>|1|</>
+5BBC3F8640BF0475DFC4B9AFA30FEE7E,Speed (km/h): ,ความเร็ว (กม./ชม.):
+83052CCF485E29C2F5E2BEBEB6AB8251,Speed (km/h): ,ความเร็ว (กม./ชม.):
+8262BD9B43E743F7F9810E951099E972,Spewing,พ่น
+0CC29DA2449CFD741398DE9FDC5F3C4D,Spider,แมงมุม
+26DC0D64432A8460DBE6428D75995C50,Spikes,หนาม
+C1F5A8824D19F30881CE9A85CD81086B,Spikes,หนาม
+AFD53369481E3C5E9CB6ADB2A7F78F04,Spinky Winky,Spinky Winky
+BCFD931045595E4BA4F5F0B7B0CAF270,Spirit of soul,ภูตแห่งวิญญาณ
+D1C8FA284AE26B4AEAC35A8262F237BC,Splinter item kills,ฆ่าด้วยไอเทมเศษแตก
+8D31AE9F4CB4D846AE0FE4B83DE04F14,Statistics:,สถิติ:
+931A4A8F484E8F6EDC1D9CA243437DF1,Statistics:,สถิติ:
+83A487F6492BC100DAF0E5AF612EBEE7,Stone of Power,ศิลาแห่งพลัง
+16D8D43D49DCB4911E170BB166303D24,Strange fruit,ผลไม้ประหลาด
+1E7C34FA437BB1A322C504AB10F3DCCC,Super Heavy,หนักสุด ๆ
+831A6D2A4A2D294D917C089D8D17F025,Surrounding Death,ความตายรายล้อม
+6F00A1134EA3C31AAAC54FB985D4C59F,Survive for 100 seconds without moving starting from the 5th second.,รอดชีวิต 100 วินาทีโดยไม่ขยับ เริ่มนับจากวินาทีที่ 5
+555EBC764434BC1DD4B0AC99637A6472,Survive for 5 minutes with only 1 hp or less.,รอดชีวิต 5 นาทีโดยมี HP แค่ 1 หรือน้อยกว่า
+776456FF4133AE2D2EB9728C352B0B10,Survive for more than 30 minutes in one run.,รอดชีวิตเกิน 30 นาทีในรอบเดียว
+43C417394C72FAA97488C2B865E69FA0,Sweep,กวาด
+1E324E714F9D7722E2A57DBBBA597DB7,Swift Capsule,แคปซูลฉับไว
+3E9F5E0048C8E79A9D43D386468A17F6,Swift Capsule,แคปซูลฉับไว
+D8477A404BBFF72BDBE31C87E8E89414,Symbol of pain,สัญลักษณ์แห่งความเจ็บปวด
+3462BA8448D174E1E162A485887AE6B2,Take a total 100 damage in one run.,รับดาเมจรวม 100 ในรอบเดียว
+DBAD7F524C9F251D5BA7039AF76F23CE,Teleportation,เทเลพอร์ต
+A04D63F7453142B3B5B0D498803A86F9,The blob is a sphere shaped creature that moves around at a slow speed using a distinctive jump. due to its tissue-like skin and the lack of bones it can easily squeeze through small crevises and holes. It will almost always hunt in a group since it gives them an advantage due to their small size and delicate bodies.,บล็อบเป็นสิ่งมีชีวิตทรงกลมที่เคลื่อนที่ช้า ๆ ด้วยท่ากระโดดเฉพาะตัว ผิวที่เหมือนเนื้อเยื่อและการไม่มีกระดูกทำให้มันมุดผ่านรอยแยกและรูเล็ก ๆ ได้ง่าย มันแทบจะล่าเป็นฝูงเสมอ เพราะช่วยชดเชยร่างกายที่เล็กและบอบบาง
+B9DFED4C4F0112EA6A0236B160DEC187,The blob is a sphere shaped creature that moves using its distinct jumping technique. due to its lack of bones and tissue-like skin it can easily squeeze through small crevises and holes. The blob is will always hunt in a group since it gives them an advantage due to their small size and delicate body.,บล็อบเป็นสิ่งมีชีวิตทรงกลมที่เคลื่อนที่ด้วยท่ากระโดดเฉพาะตัว การไม่มีกระดูกและผิวที่เหมือนเนื้อเยื่อทำให้มันมุดผ่านรอยแยกและรูเล็ก ๆ ได้ง่าย บล็อบจะล่าเป็นฝูงเสมอ เพราะช่วยชดเชยร่างกายที่เล็กและบอบบาง
+08AC90EC4E399FD7B1E431B21EABF95C,"The blobby is a bigger, mutated species of the blob. Due to its weight and size, the blobby is a slow moving creature. The unique attribute of the blobby is its ability to create other blobs. the speed of which it can create blobs can reach up to the alarming speed of 60 bpm (blobs per minute). ",บล็อบบี้คือบล็อบพันธุ์กลายที่ตัวใหญ่กว่า ด้วยน้ำหนักและขนาด บล็อบบี้จึงเคลื่อนที่ช้า จุดเด่นของมันคือสามารถสร้างบล็อบตัวอื่นได้ ด้วยความเร็วที่น่าตกใจถึง 60 bpm (บล็อบต่อนาที)
+361B22C0443D2E62FA7D63A6078FD8C9,The blobs grow stronger...,บล็อบแข็งแกร่งขึ้น...
+1901E90F48A7FE179A0BA698BF2035FD,The elite blob is a sphere shaped creature that moves around at a slow speed using a distinctive jump. due to its tissue-like skin and the lack of bones it can easily squeeze through small crevises and holes. It will almost always hunt in a group since it gives them an advantage due to their small size and delicate bodies.,บล็อบชั้นยอดเป็นสิ่งมีชีวิตทรงกลมที่เคลื่อนที่ช้า ๆ ด้วยท่ากระโดดเฉพาะตัว ผิวที่เหมือนเนื้อเยื่อและการไม่มีกระดูกทำให้มันมุดผ่านรอยแยกและรูเล็ก ๆ ได้ง่าย มันแทบจะล่าเป็นฝูงเสมอ เพราะช่วยชดเชยร่างกายที่เล็กและบอบบาง
+07B8E3764B0CDD961E2841AF9F3C2685,The game has got a new style.,เกมได้สไตล์ใหม่แล้ว
+00677FF54512C1098B8D658C8EEB0F07,"The queen, often referred to as the “hatcher”, is considered to be one of the most dangerous blob due to their unpredictable nature. These slow moving lava dwelling blobs are found in magmatic pools where they incubate their offspring which are eventually volleyed violently resulting in a hatching boom.","ราชินี หรือที่มักเรียกกันว่า ""ผู้ฟัก"" ถือเป็นบล็อบที่อันตรายที่สุดชนิดหนึ่งเพราะคาดเดาไม่ได้ บล็อบที่อาศัยในลาวาและเคลื่อนที่ช้าเหล่านี้พบได้ในบ่อแมกมา ซึ่งพวกมันใช้ฟักลูก ก่อนจะดีดลูกออกมาอย่างรุนแรงจนเกิดเป็นการฟักระเบิด"
+CCB21A7043A612ABE70649B33F03BA58,The sky has opened.,ท้องฟ้าเปิดออกแล้ว
+425B4A43439CBEE84B42489F451709B8,These humongous anthropomorphic blobs move at a deceptively slow pace in order to ultimately squash their foes. their unproportionately small brain has impeded their first place as an apex predator but due to the giants size and unpredictable nature they are still feared by most.,บล็อบยักษ์รูปร่างคล้ายมนุษย์เหล่านี้เคลื่อนที่ช้าอย่างหลอกตา เพื่อจะบดขยี้ศัตรูในที่สุด สมองที่เล็กเกินสัดส่วนทำให้พวกมันไม่ได้เป็นนักล่าสูงสุด แต่ด้วยขนาดมหึมาและนิสัยคาดเดาไม่ได้ ก็ยังเป็นที่หวาดกลัวของสิ่งมีชีวิตส่วนใหญ่
+8118939C4564BC5DD66799B58319885F,These humongous anthropomorphic blobs move at a deceptively slow pace in order to ultimately squash their foes. their unproportionately small brain has impeded their first place as an apex predator but due to the giants size and unpredictable nature they are still feared by most.,บล็อบยักษ์รูปร่างคล้ายมนุษย์เหล่านี้เคลื่อนที่ช้าอย่างหลอกตา เพื่อจะบดขยี้ศัตรูในที่สุด สมองที่เล็กเกินสัดส่วนทำให้พวกมันไม่ได้เป็นนักล่าสูงสุด แต่ด้วยขนาดมหึมาและนิสัยคาดเดาไม่ได้ ก็ยังเป็นที่หวาดกลัวของสิ่งมีชีวิตส่วนใหญ่
+AE4A9AF8446FE16BAAB75D99B5E04A6A,Tick,เห็บ
+C9AB426040E9AD2E33CA16B91F0B2990,"Time has been dialated, everything now moves twice as fast.",เวลาถูกยืดออก ทุกอย่างเคลื่อนที่เร็วขึ้นสองเท่า
+DFE54A6E448518034E0611A950592439,Toggle Stats,เปิด/ปิดค่าสถานะ
+ECBC8BB442EF6FA838696D8608D2283A,Total Damage Dealt:,ดาเมจที่ทำได้ทั้งหมด:
+2583AA0E4FF95F33CADC9BB300890E76,Total Damage taken:,ดาเมจที่ได้รับทั้งหมด:
+A52823F94DDB0A0486C76EBDEB612CF3,Total damage delt:,ดาเมจที่ทำได้ทั้งหมด:
+5693E95C430D81582D90948D9CCEBE71,Tweak it.,ปรับแต่งเลย
+133869F04F8297BD26143889F5CA7B79,Twice as many enemies will spawn.,ศัตรูจะเกิดมากขึ้นสองเท่า
+00F35D1F4A3986CF512429862C24E867,Ulla,Ulla
+E5FBAF2945D126693131EEB51F75A688,Ulla,Ulla
+758DDD1447CB1BC3F7C95F9736E23664,Unstable Dizzys Balls,ลูกบอลดิซซี่ไม่เสถียร
+E7F784DA4D3DEAE37661638EEA1FE7CA,Unstable Dizzys Balls,ลูกบอลดิซซี่ไม่เสถียร
+C6B6F33B44858E560A9571B93F0A8F96,Unstable Teleportation,เทเลพอร์ตไม่เสถียร
+7168C7AC4F306CC07470159CE2979A9A,Upgrades are permanent and applied to all Goobies.,อัปเกรดเป็นแบบถาวรและมีผลกับกู๊บบี้ทุกตัว
+B90BC12E41C9C3C2BF99EB947249CFFB,Value of XP is increased.,เพิ่มค่าของ XP
+7CA6A9274CFCE51ECB8A05A69D3A7772,Very Heavy,หนักมาก
+373B3B5F4E3FC5880EEE8DB6C9EAD568,Vivid Regeneration,ฟื้นฟูเต็มพลัง
+570411884525EE76E4C4D58946C59E0D,Volatile Death,ความตายระเบิดง่าย
+09F60BC74D2AF3CEDB81528C606A59A2,Weight (kg):,น้ำหนัก (กก.):
+4A4BF78E4D3B22E0B7FE8AB7C70FB43C,Weight (kg):,น้ำหนัก (กก.):
+97A3AA624C9E07AFC8418FA52CB8370D,Wiggle Woogle,Wiggle Woogle
+77864E9841346D2A23B8538B85B570D4,"Wiggle Woogle originates from an exclusively submarine worm species called the “bellows”. the massive and undisturbed colonies of this species have allowed them to develop a keen level of intelligence. being a mutated bellow, wiggle woogle has adapted to withstand environments other than water.","Wiggle Woogle มีต้นกำเนิดจากหนอนพันธุ์ใต้ทะเลที่เรียกว่า ""เบลโลว์"" อาณาจักรขนาดใหญ่ที่ไม่เคยถูกรบกวนทำให้พวกมันพัฒนาสติปัญญาได้สูง Wiggle Woogle เป็นเบลโลว์กลายพันธุ์ที่ปรับตัวให้อยู่ในสภาพแวดล้อมอื่นนอกจากน้ำได้"
+90952AFC402108A27BDD598A4EC6BAF8,Wiggle woogle can always choose from <Green>1</> extra item. Items are generally of <Green>better rarity.</>,Wiggle Woogle เลือกไอเทมได้เพิ่ม <Green>1</> ชิ้นเสมอ และไอเทมมักมี<Green>ความหายากสูงกว่า</>
+FC7E0F0A428BFE48CB55D988ADC06594,Wiggle woogle can choose from <Green>1</> extra item upon leveling up and the items are generally of better rarity.,Wiggle Woogle เลือกไอเทมได้เพิ่ม <Green>1</> ชิ้นเมื่อเลเวลอัป และไอเทมมักมีความหายากสูงกว่า
+99F0890B4678F387F6F0929AD2743AC2,Wiggles woogle,Wiggle Woogle
+C969382C4219E62CBE86CCA4EA9CA85F,Windowed,หน้าต่าง
+9B9639B04E8392E3FF6F85BE77509E34,Worms conjured,หนอนที่เสกออกมา
+3D59124040A9FA44C711D9929799AEB4,XP collected,XP ที่เก็บได้
+C122465B4054F9E5E99A40AC125584AF,XP picked up,XP ที่เก็บได้
+2E2B021348636B0C3E02A79B8D87A802,You are no longer in control.,เจ้าไม่ได้เป็นผู้ควบคุมอีกต่อไป
+4F990541496B1E34A74B66BDF98DF355,You can now aim your shots. Hold down shoot to activate auto shoot.,ตอนนี้เล็งยิงเองได้แล้ว กดยิงค้างไว้เพื่อเปิดยิงอัตโนมัติ
+B378A703401FD6332A2ED1BA2FE3E309,You could not take it anymore...,เจ้าทนไม่ไหวอีกต่อไปแล้ว...
+435010A64BF9B9DEF3FDF592750EEEDE,You only have 1 Hp.,คุณมี HP แค่ 1
+971801F940DD5C3B017CB6A4A8C6086F,Your goobie gain an extra projectile.,กู๊บบี้ของคุณได้กระสุนเพิ่มอีกลูก
+DB780DFF46509204333260B1ED2B6393,Zigrid,Zigrid
+E9EA7081446831C69E14D1B94E00C0FA,Zigrid,Zigrid
+28C80BDB4C25F4C66994338B4B277DF2,Zigrid whispers in your ear...,Zigrid กระซิบข้างหูเจ้า...
+566AD3D9480CBA407D7A72929C766920,a mutated descendent from the elusive runner species originating from the magmatic subterranean cave system underneath the desert. having endured extremly high temperature have resulted in a fire-like body.,ลูกหลานกลายพันธุ์ของรันเนอร์เผ่าพันธุ์ลึกลับ ที่มาจากถ้ำแมกมาใต้ดินใต้ทะเลทราย การทนความร้อนสูงมากเป็นเวลานานทำให้ร่างกายของมันเป็นเหมือนเปลวไฟ
+B5F94B11450BE98C26D278886296D78F,abnormal autopsy,การชันสูตรผิดปกติ
+E8262D9D44099821DF055095FEB409B0,achieve 825 000 in score in a single run.,ทำคะแนนให้ได้ 825 000 ในรอบเดียว
+8922AD0D4B78039153B52F95CB1A59B2,achieve a maximum combo of 1000 or more.,ทำคอมโบสูงสุดได้ 1000 ขึ้นไป
+8930FB314CB1655539BCD2A0D85F7D2A,all damage dealt has an additional <Green>10%</> chance to critical strike for <Grey>150% > </><Green>165%</> damage.,ดาเมจทั้งหมดที่ทำได้มีโอกาสคริติคอลเพิ่ม <Green>10%</> สร้างดาเมจ <Grey>150% > </><Green>165%</>
+E1C7296B48BD46FB72E6FF8E0199B9E7,all damage dealt has an additional <Green>25%</> chance to critical strike for <Grey>225% > </><Green>250%</> damage. and adding a stack of <Green>bleed</> causing <Green>20%</> of that damage over 3 seconds.,ดาเมจทั้งหมดที่ทำได้มีโอกาสคริติคอลเพิ่ม <Green>25%</> สร้างดาเมจ <Grey>225% > </><Green>250%</> และเพิ่มสแตก<Green>เลือดไหล</> ทำดาเมจ <Green>20%</> ของดาเมจนั้นตลอด 3 วินาที
+3905832A4CBC5BF5A0E4CE9F140ED4B4,all damage dealt has an additional <Green>50%</> chance to critical strike for {dmg} damage and adding a stack of <Green>bleed</> causing  <Green>50%</> of that damage over 3 seconds. critical strikes have a <Green>1%</> chance to cause a <Green>cardiac arrest</> instantly klling its target.,ดาเมจทั้งหมดที่ทำได้มีโอกาสคริติคอลเพิ่ม <Green>50%</> สร้างดาเมจ {dmg} และเพิ่มสแตก<Green>เลือดไหล</> ทำดาเมจ <Green>50%</> ของดาเมจนั้นตลอด 3 วินาที การคริติคอลมีโอกาส <Green>1%</> ทำให้เกิด<Green>หัวใจหยุดเต้น</> ฆ่าเป้าหมายทันที
+E9CEBE9944311AEA5E2D01A97F1AE0CB,all damage dealt has an additional <Grey>10% > </><Green>17.5%</> chance to critical strike for <Grey>165% > </><Green>190%</> damage.,ดาเมจทั้งหมดที่ทำได้มีโอกาสคริติคอลเพิ่ม <Grey>10% > </><Green>17.5%</> สร้างดาเมจ <Grey>165% > </><Green>190%</>
+18109C534E3F27EE5E4B71BEE09EF804,all damage dealt has an additional <Grey>17.5% > </><Green>25%</> chance to critical strike for <Grey>190% > </><Green>225%</> damage.,ดาเมจทั้งหมดที่ทำได้มีโอกาสคริติคอลเพิ่ม <Grey>17.5% > </><Green>25%</> สร้างดาเมจ <Grey>190% > </><Green>225%</>
+7159BC2544AD872E749E64AD74FC9D4C,all damage dealt has an additional <Grey>25% > </><Green>35%</> chance to critical strike for <Grey>250% > </><Green>300%</> damage. and adding a stack of <Green>bleed</> causing <Grey>20% > </><Green>35%</> of that damage over 3 seconds.,ดาเมจทั้งหมดที่ทำได้มีโอกาสคริติคอลเพิ่ม <Grey>25% > </><Green>35%</> สร้างดาเมจ <Grey>250% > </><Green>300%</> และเพิ่มสแตก<Green>เลือดไหล</> ทำดาเมจ <Grey>20% > </><Green>35%</> ของดาเมจนั้นตลอด 3 วินาที
+AA4E60C8413160A82435039AB2828F1A,all damage dealt has an additional <Grey>35% > </><Green>40%</> chance to critical strike for <Grey>300% > </><Green>325%</> damage. and adding a stack of <Green>bleed</> causing <Grey>35% > </><Green>50%</> of that damage over 3 seconds.,ดาเมจทั้งหมดที่ทำได้มีโอกาสคริติคอลเพิ่ม <Grey>35% > </><Green>40%</> สร้างดาเมจ <Grey>300% > </><Green>325%</> และเพิ่มสแตก<Green>เลือดไหล</> ทำดาเมจ <Grey>35% > </><Green>50%</> ของดาเมจนั้นตลอด 3 วินาที
+52E4DEF54F99D7868DBE6F8E173988DE,all damage dealt has an additional <Grey>40% > </><Green>50%</> chance to critical strike for <Grey>325% > </><Green>375%</> damage and adding a stack of <Green>bleed</> causing  <Green>50%</> of that damage over 3 seconds. critical strikes have a <Green>1%</> chance to cause a <Green>cardiac arrest</> instantly klling its target.,ดาเมจทั้งหมดที่ทำได้มีโอกาสคริติคอลเพิ่ม <Grey>40% > </><Green>50%</> สร้างดาเมจ <Grey>325% > </><Green>375%</> และเพิ่มสแตก<Green>เลือดไหล</> ทำดาเมจ <Green>50%</> ของดาเมจนั้นตลอด 3 วินาที การคริติคอลมีโอกาส <Green>1%</> ทำให้เกิด<Green>หัวใจหยุดเต้น</> ฆ่าเป้าหมายทันที
+2AAA79514CE22DC306E8D9913D216D35,all projectiles deal <Green>+1</> bonus damage.,กระสุนทั้งหมดสร้างดาเมจโบนัส <Green>+1</>
+A7986D644DC3B4597D979CA9212CAA44,all projectiles deal <Green>+{dmg}</> bonus damage.,กระสุนทั้งหมดสร้างดาเมจโบนัส <Green>+{dmg}</>
+7AE457824A0663F0FC48F38A2E3F21C2,amount collected:,จำนวนที่เก็บได้:
+CD8FD1AF462F79F6686A608C2DB0956E,another one bites the blob...,บล็อบร่วงไปอีกตัว...
+A62017D44F2E648448176B803458B7F9,aoe,AOE
+96A5BBA4437FEC7A2AAFDC93EE16A74F,aoe radius,รัศมี AOE
+03CED41044CDE8A5209417B548EAFE49,apply resolution?,ใช้ความละเอียดนี้?
+A6F019F548A9929B6694088A162001D3,arco font.,ฟอนต์ ARCO
+C581D0CA4F59FE43B173838EEC274AB1,"are you sure you want
+to end the run?","แน่ใจไหมว่าจะ
+จบรอบนี้?"
+06A4479C4DB85065657A339FA05B7411,are you sure you want to quit?,แน่ใจไหมว่าจะออก?
+1B9137144E7ABD601BC3E5A15D07B640,are you sure?,แน่ใจไหม?
+854BA4904D7740B6B55D889A4862E084,artifacts,อาร์ทิแฟกต์
+6283007F42DB780FF3EC94B1191E4B2F,attack damage.,ดาเมจโจมตี
+A302570745B17C7E469F38BC5D4444CF,attack range in centimeters.,ระยะโจมตี (เซนติเมตร)
+0092E7DE465092D74C1DF78BF8AA424B,attack speed,ความเร็วโจมตี
+7552D05048D4D69E7D6539BD50F8F5CD,attack speed multiplier.,ตัวคูณความเร็วโจมตี
+B1EE99F6404038B052EB35B45B9FA409,attacks have a <Green>1.5%</> chance to make you enter a frenzy for <Green>3 seconds</>. during this period of time all damage dealt is increased by <Green>3</> and movement speed is increased by <Green>10%</>. ,การโจมตีมีโอกาส <Green>1.5%</> ทำให้คุณเข้าสู่ภาวะคลั่งเป็นเวลา <Green>3 วินาที</> ระหว่างนั้นดาเมจทั้งหมดเพิ่มขึ้น <Green>3</> และความเร็วเคลื่อนที่เพิ่มขึ้น <Green>10%</>
+46445CAC463990EECD065B974E21BD09,attacks have a <Green>10%</> chance to conjure a frostbolt that slows hit enemies by <Green>20%</> and deals <Green>|6|</> damage.,การโจมตีมีโอกาส <Green>10%</> ที่จะเสกลูกศรน้ำแข็งที่ทำให้ศัตรูที่โดนช้าลง <Green>20%</> และสร้างดาเมจ <Green>|6|</>
+0F03A3A747090F0119C7E5943AFBFBA9,attacks have a <Green>10%</> chance to conjure a hailstorm of <Green>5</> each dealing <Green>|6|</> damage.,การโจมตีมีโอกาส <Green>10%</> ที่จะเสกพายุลูกเห็บ <Green>5</> ลูก แต่ละลูกสร้างดาเมจ <Green>|6|</>
+B9B784A349E397638C7E4485339E6101,attacks have a <Green>10%</> chance to implode upon impact displacing and stunning enemies for <Green>1 seconds</> and dealing <Green>|5|</> AOE damage.,การโจมตีมีโอกาส <Green>10%</> ที่จะยุบระเบิดเมื่อกระทบ ดึงและทำให้ศัตรูติดสตัน <Green>1 วินาที</> และสร้างดาเมจ AOE <Green>|5|</>
+09034FE9474863ADF570AC8385B3C694,attacks have a <Green>10%</> chance to throw an arching boomerang dealing <Green>|3|</> damage to all enemies hit.,การโจมตีมีโอกาส <Green>10%</> ที่จะขว้างบูมเมอแรงโค้ง สร้างดาเมจ <Green>|3|</> ใส่ศัตรูทุกตัวที่โดน
+8D04C8E0495207BFDC1677A5685CDD9E,attacks have a <Green>12.5%</> chance to implode upon impact displacing and stunning enemies for <Green>1.5 seconds</> and dealing <Green>|12|</> AOE damage. a black hole spawns in the center dealing an additional <Green>|5|</> AOE damage for each enemy hit.,การโจมตีมีโอกาส <Green>12.5%</> ที่จะยุบระเบิดเมื่อกระทบ ดึงและทำให้ศัตรูติดสตัน <Green>1.5 วินาที</> และสร้างดาเมจ AOE <Green>|12|</> หลุมดำจะเกิดตรงกลาง สร้างดาเมจ AOE เพิ่ม <Green>|5|</> ต่อศัตรูที่โดนแต่ละตัว
+47AC42D843E12DCA6DB532A5EA7A7689,attacks have a <Green>12.5%</> chance to implode upon impact displacing and stunning enemies for <Green>1.5 seconds</> and dealing <Green>|12|</> AOE damage. a black hole spawns in the center dealing an additional <Green>|7.5|</> AOE damage  and spawning a <Green>feral black hole</> for each enemy hit.,การโจมตีมีโอกาส <Green>12.5%</> ที่จะยุบระเบิดเมื่อกระทบ ดึงและทำให้ศัตรูติดสตัน <Green>1.5 วินาที</> และสร้างดาเมจ AOE <Green>|12|</> หลุมดำจะเกิดตรงกลาง สร้างดาเมจ AOE เพิ่ม <Green>|7.5|</> และเสก<Green>หลุมดำคลั่ง</>ต่อศัตรูที่โดนแต่ละตัว
+E7137C66489A4D947A5A9EAE127D2AF8,attacks have a <Green>12.5%</> chance to implode upon impact displacing and stunning enemies for <Green>1.5 seconds</> and dealing <Green>|12|</> AOE damage. a black hole spawns in the center dealing an additional {dmg} AOE damage and spawning a <Green>feral black hole</> for each enemy hit.,การโจมตีมีโอกาส <Green>12.5%</> ที่จะยุบระเบิดเมื่อกระทบ ดึงและทำให้ศัตรูติดสตัน <Green>1.5 วินาที</> และสร้างดาเมจ AOE <Green>|12|</> หลุมดำจะเกิดตรงกลาง สร้างดาเมจ AOE เพิ่ม {dmg} และเสก<Green>หลุมดำคลั่ง</>ต่อศัตรูที่โดนแต่ละตัว
+DDE28DDB45D32B74E68992AB13EE5D6E,attacks have a <Green>12.5%</> chance to implode upon impact displacing and stunning enemies for <Green>1.5 seconds</> and dealing <Grey>|8| > </><Green>|12|</> AOE damage.,การโจมตีมีโอกาส <Green>12.5%</> ที่จะยุบระเบิดเมื่อกระทบ ดึงและทำให้ศัตรูติดสตัน <Green>1.5 วินาที</> และสร้างดาเมจ AOE <Grey>|8| > </><Green>|12|</>
+B254B1F44B0D4EEC2F9C9DA3D0FC49A1,attacks have a <Green>12.5%</> chance to implode upon impact displacing and stunning enemies for<Green>1.5 seconds</> and dealing <Green>|12|</> AOE damage. a black hole spawns in the center dealing an additional <Grey>|5| > </><Green>|7.5|</> AOE damage for each enemy hit.,การโจมตีมีโอกาส <Green>12.5%</> ที่จะยุบระเบิดเมื่อกระทบ ดึงและทำให้ศัตรูติดสตัน <Green>1.5 วินาที</> และสร้างดาเมจ AOE <Green>|12|</> หลุมดำจะเกิดตรงกลาง สร้างดาเมจ AOE เพิ่ม <Grey>|5| > </><Green>|7.5|</> ต่อศัตรูที่โดนแต่ละตัว
+2EB48A2F4AFF4A6BFA407FA551018B6D,attacks have a <Green>15%</> chance to conjure <Green>one</> homing goo which seeks out an enemy in range and then exploding in a <Green>small radius</> dealing <Green>|5|</> damage.,การโจมตีมีโอกาส <Green>15%</> ที่จะเสกเมือกนำวิถี<Green>หนึ่ง</>ก้อน ที่จะพุ่งหาศัตรูในระยะแล้วระเบิดใน<Green>รัศมีเล็ก</> สร้างดาเมจ <Green>|5|</>
+CCF581934C832EB9A695CBA6E4FF6ABA,attacks have a <Green>15%</> chance to conjure a frostbolt that slows hit enemies by <Green>30%</> and deals <Green>|10|</> damage. the frostbolt has a <Green>25%</> chance to trigger an ice nova dealing <Green>|2.5|</> damage.,การโจมตีมีโอกาส <Green>15%</> ที่จะเสกลูกศรน้ำแข็งที่ทำให้ศัตรูที่โดนช้าลง <Green>30%</> และสร้างดาเมจ <Green>|10|</> ลูกศรน้ำแข็งมีโอกาส <Green>25%</> ที่จะเกิดโนวาน้ำแข็ง สร้างดาเมจ <Green>|2.5|</>
+375AFF3C4C3794AFE6CE2CA0275957D1,attacks have a <Green>15%</> chance to conjure a frostbolt that slows hit enemies by <Green>30%</> and deals <Grey>|10| > </><Green>|12|</> damage. the frostbolt has a <Grey>25% > </><Green>30%</> chance to trigger an ice nova dealing <Grey>|2.5| > </><Green>|5|</> damage.,การโจมตีมีโอกาส <Green>15%</> ที่จะเสกลูกศรน้ำแข็งที่ทำให้ศัตรูที่โดนช้าลง <Green>30%</> และสร้างดาเมจ <Grey>|10| > </><Green>|12|</> ลูกศรน้ำแข็งมีโอกาส <Grey>25% > </><Green>30%</> ที่จะเกิดโนวาน้ำแข็ง สร้างดาเมจ <Grey>|2.5| > </><Green>|5|</>
+A85C68194D40AC832950FBB7DF10E378,attacks have a <Green>15%</> chance to throw an arching boomerang dealing <Green>|5|</> damage to all enemies hit. catching a boomerang re-throws it <Green>once</>.,การโจมตีมีโอกาส <Green>15%</> ที่จะขว้างบูมเมอแรงโค้ง สร้างดาเมจ <Green>|5|</> ใส่ศัตรูทุกตัวที่โดน การรับบูมเมอแรงจะขว้างซ้ำ<Green>หนึ่งครั้ง</>
+E0E1733E4ADA31C8A4D210B13CCD7500,attacks have a <Green>17%</> chance to conjure <Grey>two > </><Green>three</> homing goos which seeks out an enemy in range and then exploding in a <Green>small radius</> dealing <Grey>|5| > </><Green>|7|</> damage.,การโจมตีมีโอกาส <Green>17%</> ที่จะเสกเมือกนำวิถี <Grey>สอง > </><Green>สาม</> ก้อน ที่จะพุ่งหาศัตรูในระยะแล้วระเบิดใน<Green>รัศมีเล็ก</> สร้างดาเมจ <Grey>|5| > </><Green>|7|</>
+B29FDE7A45212F19C0AD33B962D868F4,attacks have a <Green>17.5%</> chance to throw an arching boomerang dealing <Green>|6|</> damage to all enemies hit. catching a boomerang re-throws it <Green>once</>. enemies hit by the boomerang have a <Green>5%</> chance to release <Green>1</> additional mini boomerang dealing <Green>|5|</> damage.,การโจมตีมีโอกาส <Green>17.5%</> ที่จะขว้างบูมเมอแรงโค้ง สร้างดาเมจ <Green>|6|</> ใส่ศัตรูทุกตัวที่โดน การรับบูมเมอแรงจะขว้างซ้ำ<Green>หนึ่งครั้ง</> ศัตรูที่โดนบูมเมอแรงมีโอกาส <Green>5%</> ที่จะปล่อยบูมเมอแรงจิ๋วเพิ่ม <Green>1</> อัน สร้างดาเมจ <Green>|5|</>
+D0E9930D458B45F7F88052A153C78E50,"attacks have a <Green>20%</> chance to conjure <Grey>3 > </><Green>4</> homing goos which seeks out an enemy in range and then exploding in a <Green>medium radius</> dealing <Grey>|9| > </><Green>|11|</> damage. Goo has a <Green>20%</> to regurgitate upon impact, re-launching itself.",การโจมตีมีโอกาส <Green>20%</> ที่จะเสกเมือกนำวิถี <Grey>3 > </><Green>4</> ก้อน ที่จะพุ่งหาศัตรูในระยะแล้วระเบิดใน<Green>รัศมีกลาง</> สร้างดาเมจ <Grey>|9| > </><Green>|11|</> เมือกมีโอกาส <Green>20%</> ที่จะสำรอกกลับออกมาเมื่อกระทบ แล้วพุ่งออกไปใหม่
+893F08AA47CBCC377B74899CBC53B168,"attacks have a <Green>20%</> chance to conjure a frostbolt that slows hit enemies by <Green>65%</> and deals <Green>|20|</> damage. the frostbolt has a <Green>50%</> chance to trigger an ice nova dealing {nova dmg} damage and a <Green>35%</> chance to trigger a volley of {icicle quant} icicles each dealing {icicle dmg} damage, doubled if slowed.",การโจมตีมีโอกาส <Green>20%</> ที่จะเสกลูกศรน้ำแข็งที่ทำให้ศัตรูที่โดนช้าลง <Green>65%</> และสร้างดาเมจ <Green>|20|</> ลูกศรน้ำแข็งมีโอกาส <Green>50%</> ที่จะเกิดโนวาน้ำแข็ง สร้างดาเมจ {nova dmg} และมีโอกาส <Green>35%</> ที่จะยิงแท่งน้ำแข็ง {icicle quant} แท่ง แต่ละแท่งสร้างดาเมจ {icicle dmg} และเพิ่มเป็นสองเท่าถ้าศัตรูติดสโลว์
+FA20DFCD469F88BAD4110A8BB4E591CE,attacks have a <Green>20%</> chance to conjure a hailstorm of <Grey>12 > </><Green>15</> each dealing <Green>|12.5|</> damage. each storm has a <Green>25%</> chance to release <Green>1</> huge hail which releases its own hailstorm when enemies approach it.,การโจมตีมีโอกาส <Green>20%</> ที่จะเสกพายุลูกเห็บ <Grey>12 > </><Green>15</> ลูก แต่ละลูกสร้างดาเมจ <Green>|12.5|</> พายุแต่ละลูกมีโอกาส <Green>25%</> ที่จะปล่อยลูกเห็บยักษ์ <Green>1</> ลูก ที่จะปล่อยพายุลูกเห็บของมันเองเมื่อศัตรูเข้าใกล้
+194904BF49485B5528453DB06A46A45C,"attacks have a <Green>20%</> chance to conjure {num} homing goos which seeks out an enemy in range and then exploding in a <Green>medium radius</> dealing {dmg} damage. Goo has a <Green>22.5%</> to regurgitate upon impact, re-launching itself.",การโจมตีมีโอกาส <Green>20%</> ที่จะเสกเมือกนำวิถี {num} ก้อน ที่จะพุ่งหาศัตรูในระยะแล้วระเบิดใน<Green>รัศมีกลาง</> สร้างดาเมจ {dmg} เมือกมีโอกาส <Green>22.5%</> ที่จะสำรอกกลับออกมาเมื่อกระทบ แล้วพุ่งออกไปใหม่
+3541B1DE472F0E97CBFE1EB4FCA4D64F,attacks have a <Green>20%</> chance to splinter <Green>3</> times upon impact dealing <Green>|2|</> damage each.,การโจมตีมีโอกาส <Green>20%</> ที่จะแตกเป็นเศษ <Green>3</> ครั้งเมื่อกระทบ แต่ละชิ้นสร้างดาเมจ <Green>|2|</>
+90BAE64D45387276984FABB7B804E8FD,attacks have a <Green>20%</> chance to throw an arching boomerang dealing {dmg} damage to all enemies hit. catching a boomerang re-throws it <Green>twice</>. enemies hit by the boomerang have a <Green>10%</> chance to release <Green>2</> additional mini boomerangs dealing <Green>|3.5|</> damage.,การโจมตีมีโอกาส <Green>20%</> ที่จะขว้างบูมเมอแรงโค้ง สร้างดาเมจ {dmg} ใส่ศัตรูทุกตัวที่โดน การรับบูมเมอแรงจะขว้างซ้ำ<Green>สองครั้ง</> ศัตรูที่โดนบูมเมอแรงมีโอกาส <Green>10%</> ที่จะปล่อยบูมเมอแรงจิ๋วเพิ่ม <Green>2</> อัน สร้างดาเมจ <Green>|3.5|</>
+B88E78534844A2C3BE65FAB560C841BD,attacks have a <Green>25%</> chance to conjure a hailstorm of <Green>20</> each dealing {dmg} damage. each storm has a <Green>40%</> chance to release <Green>2</> huge hails which releases its own hailstorm when enemies approach it.,การโจมตีมีโอกาส <Green>25%</> ที่จะเสกพายุลูกเห็บ <Green>20</> ลูก แต่ละลูกสร้างดาเมจ {dmg} พายุแต่ละลูกมีโอกาส <Green>40%</> ที่จะปล่อยลูกเห็บยักษ์ <Green>2</> ลูก ที่จะปล่อยพายุลูกเห็บของมันเองเมื่อศัตรูเข้าใกล้
+90805D74493C74026D918FA5C254CC9A,"attacks have a <Green>25%</> chance to spawn
+a chain of <Green>6</> lightnings upon impact dealing <Green>|6|</> damage that also have a <Green>50%</> chance to spark <Green>2</> lightning strikes dealing <Green>|8|</> damage. each chain has a <Green>25%</> chance to generate a lightning attack from the player dealing <Green>|1|</> damage.","การโจมตีมีโอกาส <Green>25%</> ที่จะเกิด
+สายฟ้าลูกโซ่ <Green>6</> สายเมื่อกระทบ สร้างดาเมจ <Green>|6|</> และมีโอกาส <Green>50%</> ที่จะเกิดสายฟ้าฟาด <Green>2</> ครั้ง สร้างดาเมจ <Green>|8|</> แต่ละลูกโซ่มีโอกาส <Green>25%</> ที่จะเกิดการโจมตีสายฟ้าจากผู้เล่น สร้างดาเมจ <Green>|1|</>"
+EE8D34A746921775E96C9193CD9360C4,"attacks have a <Green>25%</> chance to spawn
+a chain of <Green>6</> lightnings upon impact dealing <Green>|6|</> damage that also have a <Green>50%</> chance to spark <Green>2</> lightning strikes dealing <Green>|8|</> damage. each chain has a <Grey>25% > </><Green>50%</> chance to generate a lightning attack from the player dealing <Green>|5|</> damage.","การโจมตีมีโอกาส <Green>25%</> ที่จะเกิด
+สายฟ้าลูกโซ่ <Green>6</> สายเมื่อกระทบ สร้างดาเมจ <Green>|6|</> และมีโอกาส <Green>50%</> ที่จะเกิดสายฟ้าฟาด <Green>2</> ครั้ง สร้างดาเมจ <Green>|8|</> แต่ละลูกโซ่มีโอกาส <Grey>25% > </><Green>50%</> ที่จะเกิดการโจมตีสายฟ้าจากผู้เล่น สร้างดาเมจ <Green>|5|</>"
+F25CEC43434EC864D4F47998A1E41354,"attacks have a <Green>25%</> chance to spawn
+a chain of <Grey>3 > </><Green>4</> lightnings upon impact dealing <Green>|6|</> damage.","การโจมตีมีโอกาส <Green>25%</> ที่จะเกิด
+สายฟ้าลูกโซ่ <Grey>3 > </><Green>4</> สายเมื่อกระทบ สร้างดาเมจ <Green>|6|</>"
+2FE0D9D54F6CAB0F55A23D9C66EC747A,"attacks have a <Green>25%</> chance to spawn
+a chain of <Grey>4 > </><Green>5</> lightnings upon impact dealing 
+<Green>|6|</> damage that also
+have a <Green>50%</> chance to
+spark <Green>1</> lightning strike dealing <Green>|8|</> damage.","การโจมตีมีโอกาส <Green>25%</> ที่จะเกิด
+สายฟ้าลูกโซ่ <Grey>4 > </><Green>5</> สายเมื่อกระทบ สร้างดาเมจ 
+<Green>|6|</> และยังมีโอกาส
+<Green>50%</> ที่จะเกิด
+สายฟ้าฟาด <Green>1</> ครั้ง สร้างดาเมจ <Green>|8|</>"
+CB3F58874A040797CD94BABB2CCBE100,"attacks have a <Green>25%</> chance to spawn
+a chain of {NumChains} lightnings upon impact dealing <Green>|6|</> damage that also have a <Green>50%</> chance to spark <Green>2</> lightning strikes dealing <Green>|8|</> damage. each chain has a <Green>50%</> chance to generate a lightning attack from the player dealing <Green>|1|</> damage.","การโจมตีมีโอกาส <Green>25%</> ที่จะเกิด
+สายฟ้าลูกโซ่ {NumChains} สายเมื่อกระทบ สร้างดาเมจ <Green>|6|</> และมีโอกาส <Green>50%</> ที่จะเกิดสายฟ้าฟาด <Green>2</> ครั้ง สร้างดาเมจ <Green>|8|</> แต่ละลูกโซ่มีโอกาส <Green>50%</> ที่จะเกิดการโจมตีสายฟ้าจากผู้เล่น สร้างดาเมจ <Green>|1|</>"
+0804D670441B9EFF86529C856D0BF372,attacks have a <Green>25%</> chance to spawn a chain of <Green>3</> lightnings upon impact dealing <Green>|6|</> damage.,การโจมตีมีโอกาส <Green>25%</> ที่จะเกิดสายฟ้าลูกโซ่ <Green>3</> สายเมื่อกระทบ สร้างดาเมจ <Green>|6|</>
+CE5B1B6F4F45E01BC280708D77A0125E,"attacks have a <Green>25%</> chance to spawn a chain of <Grey>5 > </><Green>6</> lightnings upon impact dealing <Green>|6|</> damage that also have 
+a <Green>50%</> chance to spark <Grey>1 > </><Green>2</> lightning strikes dealing <Green>|8|</> damage.","การโจมตีมีโอกาส <Green>25%</> ที่จะเกิดสายฟ้าลูกโซ่ <Grey>5 > </><Green>6</> สายเมื่อกระทบ สร้างดาเมจ <Green>|6|</> และยังมี
+โอกาส <Green>50%</> ที่จะเกิดสายฟ้าฟาด <Grey>1 > </><Green>2</> ครั้ง สร้างดาเมจ <Green>|8|</>"
+775A4DF544D36046E05E1285A25B797F,attacks have a <Green>35%</> chance to splinter <Green>8</> times upon impact dealing <Green>|3|</> damage each and piercing <Green>twice</> while releasing a <Green>shower of 5</> splinters.,การโจมตีมีโอกาส <Green>35%</> ที่จะแตกเป็นเศษ <Green>8</> ครั้งเมื่อกระทบ แต่ละชิ้นสร้างดาเมจ <Green>|3|</> และทะลุได้<Green>สองครั้ง</> พร้อมปล่อย<Green>ฝนเศษ 5</> ชิ้น
+15CA40AB41911A559F68A1A98EF28762,attacks have a <Green>35%</> chance to splinter <Green>8</> times upon impact dealing <Green>|3|</> damage each and piercing <Green>twice</> while releasing a <Green>shower of </><Grey>5 > </><Green>10</> splinters.,การโจมตีมีโอกาส <Green>35%</> ที่จะแตกเป็นเศษ <Green>8</> ครั้งเมื่อกระทบ แต่ละชิ้นสร้างดาเมจ <Green>|3|</> และทะลุได้<Green>สองครั้ง</> พร้อมปล่อย<Green>ฝนเศษ </><Grey>5 > </><Green>10</> ชิ้น
+56AB8A7942C0608D0802A5AF7039EBC1,attacks have a <Green>35%</> chance to splinter {splints} times upon impact dealing {dmg} damage each and piercing <Green>twice</> while releasing a <Green>shower of</> {shower} splinters.,การโจมตีมีโอกาส <Green>35%</> ที่จะแตกเป็นเศษ {splints} ครั้งเมื่อกระทบ แต่ละชิ้นสร้างดาเมจ {dmg} และทะลุได้<Green>สองครั้ง</> พร้อมปล่อย<Green>ฝนเศษ</> {shower} ชิ้น
+108BDA194E15040E9C206E8B710DF0FD,attacks have a <Green>5%</> chance to conjure a meteoroid dealing <Green>|20|</> damage to all enemies hit upon impact.,การโจมตีมีโอกาส <Green>5%</> ที่จะเสกอุกกาบาต สร้างดาเมจ <Green>|20|</> ใส่ศัตรูทุกตัวที่โดนเมื่อตกกระทบ
+50240B574CDB8C0D9B0C81AB8A24A95F,attacks have a <Green>5%</> chance to conjure a meteoroid dealing {dmg} damage to all enemies hit upon impact.,การโจมตีมีโอกาส <Green>5%</> ที่จะเสกอุกกาบาต สร้างดาเมจ {dmg} ใส่ศัตรูทุกตัวที่โดนเมื่อตกกระทบ
+E80DA77E4EDC00C6F726588C6D07E88F,attacks have a <Green>5%</> chance to conjure the soul of amam. every time the soul pierces an enemy an explosion will appear after its exodus dealing up to <Green>|17.5|</> damage based on the number of enemies pierced.,การโจมตีมีโอกาส <Green>5%</> ที่จะเสกวิญญาณของ Amam ทุกครั้งที่วิญญาณทะลุศัตรู จะเกิดระเบิดหลังมันพุ่งออกไป สร้างดาเมจสูงสุด <Green>|17.5|</> ตามจำนวนศัตรูที่ทะลุ
+82A73FF342D2C91E14D307B58C291F15,attacks have a <Green>5%</> chance to conjure the the soul of amam. every time the soul pierces an enemy an explosion will appear after its exodus dealing up to {dmg} damage based on the number of enemies pierced.,การโจมตีมีโอกาส <Green>5%</> ที่จะเสกวิญญาณของ Amam ทุกครั้งที่วิญญาณทะลุศัตรู จะเกิดระเบิดหลังมันพุ่งออกไป สร้างดาเมจสูงสุด {dmg} ตามจำนวนศัตรูที่ทะลุ
+1BAC63D743E710866659039EDE1CB56C,attacks have a <Green>5%</> to release a lingering ball of magma dealing <Green>|7.5|</> damage every second.,การโจมตีมีโอกาส <Green>5%</> ที่จะปล่อยลูกแมกมาที่ค้างอยู่กับที่ สร้างดาเมจ <Green>|7.5|</> ทุกวินาที
+9555877F4356A6242E8C4697957805DE,attacks have a <Green>5%</> to summon the hand of gaia dealing <Green>|5|</> damage to all enemies in its path.,การโจมตีมีโอกาส <Green>5%</> ที่จะเรียกมือของ Gaia สร้างดาเมจ <Green>|5|</> ใส่ศัตรูทุกตัวที่ขวางทาง
+74F170EF4D3407A82BF127A190BA032D,attacks have a <Grey>10% > </><Green>12.5%</> chance to conjure a frostbolt that slows hit enemies by <Grey>20% > </><Green>25%</> and deals <Grey>|6| > </><Green>|8|</> damage.,การโจมตีมีโอกาส <Grey>10% > </><Green>12.5%</> ที่จะเสกลูกศรน้ำแข็งที่ทำให้ศัตรูที่โดนช้าลง <Grey>20% > </><Green>25%</> และสร้างดาเมจ <Grey>|6| > </><Green>|8|</>
+8F79E2A740B2C23D06C1F7A1E10223AE,attacks have a <Grey>10% > </><Green>12.5%</> chance to implode upon impact displacing and stunning enemies for <Grey>1 > </><Green>1.5 second</> and dealing <Grey>|5| > </><Green>|8|</> AOE damage.,การโจมตีมีโอกาส <Grey>10% > </><Green>12.5%</> ที่จะยุบระเบิดเมื่อกระทบ ดึงและทำให้ศัตรูติดสตัน <Grey>1 > </><Green>1.5 วินาที</> และสร้างดาเมจ AOE <Grey>|5| > </><Green>|8|</>
+FC141A8642E58BB1B3B49E897B104385,attacks have a <Grey>10% > </><Green>12.5%</> chance to throw an arching boomerang dealing <Grey>|3| > </><Green>|4|</> damage to all enemies hit.,การโจมตีมีโอกาส <Grey>10% > </><Green>12.5%</> ที่จะขว้างบูมเมอแรงโค้ง สร้างดาเมจ <Grey>|3| > </><Green>|4|</> ใส่ศัตรูทุกตัวที่โดน
+36C91C424B86A0908D80359FF8206CD4,attacks have a <Grey>10% > </><Green>15%</> chance to conjure a hailstorm of <Grey>5 > </><Green>8</> each dealing <Grey>|6| > </><Green>|10|</> damage.,การโจมตีมีโอกาส <Grey>10% > </><Green>15%</> ที่จะเสกพายุลูกเห็บ <Grey>5 > </><Green>8</> ลูก แต่ละลูกสร้างดาเมจ <Grey>|6| > </><Green>|10|</>
+40BE8ED34CD4692F715C5BB81CD5EEDA,attacks have a <Grey>12.5% > </><Green>15%</> chance to conjure a frostbolt that slows hit enemies by <Grey>25% > </><Green>30%</> and deals <Grey>|8| > </><Green>|10|</> damage.,การโจมตีมีโอกาส <Grey>12.5% > </><Green>15%</> ที่จะเสกลูกศรน้ำแข็งที่ทำให้ศัตรูที่โดนช้าลง <Grey>25% > </><Green>30%</> และสร้างดาเมจ <Grey>|8| > </><Green>|10|</>
+575F1AC745AD9625FA6F33A99F29D903,attacks have a <Grey>12.5% > </><Green>15%</> chance to throw an arching boomerang dealing <Grey>|4| > </><Green>|5|</> damage to all enemies hit.,การโจมตีมีโอกาส <Grey>12.5% > </><Green>15%</> ที่จะขว้างบูมเมอแรงโค้ง สร้างดาเมจ <Grey>|4| > </><Green>|5|</> ใส่ศัตรูทุกตัวที่โดน
+5DD0BB8F4E26CD8BFCD0B1B3AD565F2A,attacks have a <Grey>15% > </><Green>17%</> chance to conjure <Grey>one > </><Green>two</> homing goos which seeks out an enemy in range and then exploding in a <Green>small radius</> dealing <Green>|5|</> damage.,การโจมตีมีโอกาส <Grey>15% > </><Green>17%</> ที่จะเสกเมือกนำวิถี <Grey>หนึ่ง > </><Green>สอง</> ก้อน ที่จะพุ่งหาศัตรูในระยะแล้วระเบิดใน<Green>รัศมีเล็ก</> สร้างดาเมจ <Green>|5|</>
+7B838BE242FD8772C094FFBB4D3ACB86,"attacks have a <Grey>15% > </><Green>17.5%</> chance to conjure a frostbolt that slows hit enemies by <Grey>30% > </><Green>50%</> and deals <Grey>|12| > </><Green>|14|</> damage. the frostbolt has a <Grey>30% > </><Green>40%</> chance to trigger an ice nova dealing <Grey>|5| > </><Green>|7.5|</> damage and a <Green>20%</> to trigger a volley of <Green>5</> icicles each dealing <Green>|2.5|</> damage, doubled if slowed.",การโจมตีมีโอกาส <Grey>15% > </><Green>17.5%</> ที่จะเสกลูกศรน้ำแข็งที่ทำให้ศัตรูที่โดนช้าลง <Grey>30% > </><Green>50%</> และสร้างดาเมจ <Grey>|12| > </><Green>|14|</> ลูกศรน้ำแข็งมีโอกาส <Grey>30% > </><Green>40%</> ที่จะเกิดโนวาน้ำแข็ง สร้างดาเมจ <Grey>|5| > </><Green>|7.5|</> และมีโอกาส <Green>20%</> ที่จะยิงแท่งน้ำแข็ง <Green>5</> แท่ง แต่ละแท่งสร้างดาเมจ <Green>|2.5|</> และเพิ่มเป็นสองเท่าถ้าศัตรูติดสโลว์
+E025007A48A793C987B34986E0909EEE,attacks have a <Grey>15% > </><Green>17.5%</> chance to throw an arching boomerang dealing <Grey>|5| > </><Green>|6|</> damage to all enemies hit. catching a boomerang re-throws it <Green>once</>.,การโจมตีมีโอกาส <Grey>15% > </><Green>17.5%</> ที่จะขว้างบูมเมอแรงโค้ง สร้างดาเมจ <Grey>|5| > </><Green>|6|</> ใส่ศัตรูทุกตัวที่โดน การรับบูมเมอแรงจะขว้างซ้ำ<Green>หนึ่งครั้ง</>
+423333E14239938C1B0E7982C9EB09AB,attacks have a <Grey>15% > </><Green>20%</> chance to conjure a hailstorm of <Grey>8 > </><Green>12</> each dealing <Grey>|10| > </><Green>|12.5|</> damage.,การโจมตีมีโอกาส <Grey>15% > </><Green>20%</> ที่จะเสกพายุลูกเห็บ <Grey>8 > </><Green>12</> ลูก แต่ละลูกสร้างดาเมจ <Grey>|10| > </><Green>|12.5|</>
+BAD25F504913707B306BAA931EA5BB04,"attacks have a <Grey>17% > </><Green>20%</> chance to conjure <Green>three</> homing goos which seeks out an enemy in range and then exploding in a <Grey>small > </><Green>medium radius</> dealing <Grey>|7| > </><Green>|9|</> damage. Goo has a <Green>20%</> to regurgitate upon impact, re-launching itself.",การโจมตีมีโอกาส <Grey>17% > </><Green>20%</> ที่จะเสกเมือกนำวิถี <Green>สาม</> ก้อน ที่จะพุ่งหาศัตรูในระยะแล้วระเบิดใน<Grey>รัศมีเล็ก > </><Green>รัศมีกลาง</> สร้างดาเมจ <Grey>|7| > </><Green>|9|</> เมือกมีโอกาส <Green>20%</> ที่จะสำรอกกลับออกมาเมื่อกระทบ แล้วพุ่งออกไปใหม่
+AB7815F949DCD2D0F73BAF8E6CC1AC14,"attacks have a <Grey>17.5% > </><Green>20%</> chance to conjure a frostbolt that slows hit enemies by <Grey>50% > </><Green>65%</> and deals <Grey>|14| > </><Green>|20|</> damage. the frostbolt has a <Grey>40% > </><Green>50%</> chance to trigger an ice nova dealing <Grey>|7.5| > </><Green>|10|</> damage and a <Grey>20% > </><Green>35%</> chance to trigger a volley of <Grey>5 > </><Green>10</> icicles each dealing <Grey>|2.5| > </><Green>|5|</> damage, doubled if slowed.",การโจมตีมีโอกาส <Grey>17.5% > </><Green>20%</> ที่จะเสกลูกศรน้ำแข็งที่ทำให้ศัตรูที่โดนช้าลง <Grey>50% > </><Green>65%</> และสร้างดาเมจ <Grey>|14| > </><Green>|20|</> ลูกศรน้ำแข็งมีโอกาส <Grey>40% > </><Green>50%</> ที่จะเกิดโนวาน้ำแข็ง สร้างดาเมจ <Grey>|7.5| > </><Green>|10|</> และมีโอกาส <Grey>20% > </><Green>35%</> ที่จะยิงแท่งน้ำแข็ง <Grey>5 > </><Green>10</> แท่ง แต่ละแท่งสร้างดาเมจ <Grey>|2.5| > </><Green>|5|</> และเพิ่มเป็นสองเท่าถ้าศัตรูติดสโลว์
+6E6870154146E0CF0903A69479A7AA80,attacks have a <Grey>17.5% > </><Green>20%</> chance to throw an arching boomerang dealing <Grey>|6| > </><Green>|8|</> damage to all enemies hit. catching a boomerang re-throws it <Grey>once > </><Green>twice</>. enemies hit by the boomerang have a <Grey>5% > </><Green>10%</> chance to release <Grey>1 > </><Green>2</> additional mini boomerangs dealing <Green>|3.5|</> damage.,การโจมตีมีโอกาส <Grey>17.5% > </><Green>20%</> ที่จะขว้างบูมเมอแรงโค้ง สร้างดาเมจ <Grey>|6| > </><Green>|8|</> ใส่ศัตรูทุกตัวที่โดน การรับบูมเมอแรงจะขว้างซ้ำ <Grey>หนึ่งครั้ง > </><Green>สองครั้ง</> ศัตรูที่โดนบูมเมอแรงมีโอกาส <Grey>5% > </><Green>10%</> ที่จะปล่อยบูมเมอแรงจิ๋วเพิ่ม <Grey>1 > </><Green>2</> อัน สร้างดาเมจ <Green>|3.5|</>
+A500970D41467948383D50A1D86E70B5,attacks have a <Grey>20% > </><Green>25%</> chance to conjure a hailstorm of <Grey>15 > </><Green>20</> each dealing <Grey>|12.5| > </><Green>|15|</> damage. each storm has a <Grey>25% > </><Green>40%</> chance to release <Grey>1 > </><Green>2</> huge hails which releases its own hailstorm when enemies approach it.,การโจมตีมีโอกาส <Grey>20% > </><Green>25%</> ที่จะเสกพายุลูกเห็บ <Grey>15 > </><Green>20</> ลูก แต่ละลูกสร้างดาเมจ <Grey>|12.5| > </><Green>|15|</> พายุแต่ละลูกมีโอกาส <Grey>25% > </><Green>40%</> ที่จะปล่อยลูกเห็บยักษ์ <Grey>1 > </><Green>2</> ลูก ที่จะปล่อยพายุลูกเห็บของมันเองเมื่อศัตรูเข้าใกล้
+A53944A94E01347B3731A993F3B8A1FF,attacks have a <Grey>20% > </><Green>25%</> chance to splinter <Grey>3 > </><Green>4</> times upon impact dealing <Green>|2|</> damage each.,การโจมตีมีโอกาส <Grey>20% > </><Green>25%</> ที่จะแตกเป็นเศษ <Grey>3 > </><Green>4</> ครั้งเมื่อกระทบ แต่ละชิ้นสร้างดาเมจ <Green>|2|</>
+B51D05EC454EB5576417ACAB157D4B81,attacks have a <Grey>25% > </><Green>30%</> chance to splinter <Grey>4 > </><Green>6</> times upon impact dealing <Grey>|2| > </><Green>|3|</> damage each and piercing <Green>once</>.,การโจมตีมีโอกาส <Grey>25% > </><Green>30%</> ที่จะแตกเป็นเศษ <Grey>4 > </><Green>6</> ครั้งเมื่อกระทบ แต่ละชิ้นสร้างดาเมจ <Grey>|2| > </><Green>|3|</> และทะลุได้<Green>หนึ่งครั้ง</>
+7FA786ED46E813056AAA9698AEC9FABF,attacks have a <Grey>30% > </><Green>35%</> chance to splinter <Grey>6 > </><Green>8</> times upon impact dealing <Green>|3|</> damage each and piercing <Grey>once > </><Green>twice</>.,การโจมตีมีโอกาส <Grey>30% > </><Green>35%</> ที่จะแตกเป็นเศษ <Grey>6 > </><Green>8</> ครั้งเมื่อกระทบ แต่ละชิ้นสร้างดาเมจ <Green>|3|</> และทะลุได้ <Grey>หนึ่งครั้ง > </><Green>สองครั้ง</>
+7E8B77D54C81612A05730A84CBC5424B,attacks have {proc} chance to make you enter a frenzy for <Green>3 seconds</>. during this period of time all damage dealt is increased by {dmg} and movement speed is increased by {ms}. ,การโจมตีมีโอกาส {proc} ทำให้คุณเข้าสู่ภาวะคลั่งเป็นเวลา <Green>3 วินาที</> ระหว่างนั้นดาเมจทั้งหมดเพิ่มขึ้น {dmg} และความเร็วเคลื่อนที่เพิ่มขึ้น {ms}
+27D94B8644725C23FB0FD68ADE8F2E8E,audio,เสียง
+240DEA5C476E1321C7D2309888D986BF,"bacharachs are a regenerative blob species which have endured hardships beyond imagination. being able to fully regenerate within seconds has allowed this herbivore to survive despite it being amongst the lowest in the food chain. blobs, especially, have been known to hunt the bacharachs due to their slow speed and pacifist nature.",Bacharach เป็นบล็อบสายพันธุ์ที่ฟื้นฟูตัวเองได้ และผ่านความยากลำบากมาเกินจะจินตนาการ การฟื้นฟูร่างกายได้เต็มที่ภายในไม่กี่วินาที ทำให้สัตว์กินพืชชนิดนี้อยู่รอดได้ แม้จะอยู่เกือบล่างสุดของห่วงโซ่อาหาร บล็อบโดยเฉพาะขึ้นชื่อว่าชอบล่า Bacharach เพราะพวกมันช้าและรักสงบ
+58D08D0040D8368C541D2CB11ABBB10C,back,กลับ
+63816543424EFA4E3B5326B0758FD296,back,กลับ
+B413166648EA0D156D59D596481FD8F5,bangerang,แบงเกอแรง
+DB60174140A0C47A660E03A6A8C44F63,bangerang,แบงเกอแรง
+C5FBFA5943DF13BD4C181E8C2AB18CB3,best combo,คอมโบสูงสุด
+B25D130C4D4A023060D8B7A9FDF7D4DC,bingos,bingos
+E1999FD7441EBC36AB4ADA8A47B2A60D,bingos dongos bongo bango trangobingos dongos bongo bango trango,bingos dongos bongo bango trangobingos dongos bongo bango trango
+295F5652463D43A6969A769ABA9DF1EB,"bingus bongus, a distant relative to the colossal ""mumsa"" species, also known as the apex predators. limbless and heavy the lack of speed is made up in the shear force of which forward velocity is made. due to the loudness and messy nature of the mumsas they are generally lonely creatures.","Bingus Bongus ญาติห่าง ๆ ของเผ่าพันธุ์ยักษ์ ""Mumsa"" ที่รู้จักกันในฐานะนักล่าสูงสุด ไม่มีแขนขาและตัวหนัก ความช้าถูกชดเชยด้วยแรงมหาศาลเมื่อพุ่งไปข้างหน้า และเพราะ Mumsa ทั้งเสียงดังและมูมมาม พวกมันจึงมักอยู่ตัวเดียว"
+8106FBC644CAA7228DDA19AF95EDB29F,black hole,หลุมดำ
+B96EAB7743462587D7D44C89346A8DB0,black hole,หลุมดำ
+1AA7E7B24C09A19F7E8E649B1533F9A3,blob roulette,รูเล็ตบล็อบ
+5D79E41547DBFA970EE9C2B9D8213C83,bloberang,บล็อบเบอแรง
+671F17FF4B4D3EBA0600218D283C4FC5,bloberang,บล็อบเบอแรง
+FA7CE626453B8C096BDBC3AF20B74A9F,bloberang,บล็อบเบอแรง
+3BE7FF8F4CB0E623A283AB92BB98B414,broken citrine,ซิทรินแตก
+47BA89834700E7F9772A86BEBBBD3267,broken citrine,ซิทรินแตก
+735189404AD75F5901D7E0943D1D5A3F,"cancel and
+go back","ยกเลิกและ
+กลับไป"
+73C164264BF68F50749B30AF0F0087F6,citrine crumbs,เศษซิทริน
+AF4D64494672CFE3AE8B67B240E60CCD,citrine crumbs,เศษซิทริน
+E192D51549ACC937DF55E1839E05008A,citrine crumbs,เศษซิทริน
+B820C4604205CFD4D8AD2FA5CC6BA48B,close,ปิด
+5DC868A44F72393D61C09A9F129C0C4E,"close, but no blob...",เกือบแล้ว แต่ไม่ใช่บล็อบ...
+067EF06343F32F013BCFC285491B037B,cloud save?,บันทึกบนคลาวด์?
+464B468240A3CE604F475B957CA6975A,collect 10 strange fruits in one run.,เก็บผลไม้ประหลาด 10 ลูกในรอบเดียว
+881A7FF2479C7CCF0DEEE89A71F98998,collect 30 or more items in one run.,เก็บไอเทม 30 ชิ้นขึ้นไปในรอบเดียว
+546A0AB548A56587885DD0B499A0C0D9,collect a total of 15 arboreal gifts in one run.,เก็บของขวัญจากต้นไม้รวม 15 ชิ้นในรอบเดียว
+B9FAC6B7476C2D6C8662E7B38D86B84D,companion,ผู้ติดตาม
+0CA166FA49CF83041832C6A68DF70A61,condensed power,พลังอัดแน่น
+AD7984CC48A9BA4FC8DF0592811AAF26,cracked heart,หัวใจร้าว
+16B8AB3B48191E272AF3618B634E1E1E,cracked ruby,ทับทิมร้าว
+7A0B6A204EC85F4A9A8F97944355273C,cracked ruby,ทับทิมร้าว
+FDDFE6EA46BC5766FFBB1F860810E891,cracked ruby,ทับทิมร้าว
+82971F74438C6DBABF1A1184B2EB45F9,credits,เครดิต
+E31CAA014D06B188F10D329D9A09657C,credits,เครดิต
+2A9902BE4C91E6454EE161A043E18A85,crit chance,โอกาสคริ
+68EAFB3842FD4197020AEB95428FAB48,crit damage,ดาเมจคริ
+233665B340E65B848439C6A3A2B5028E,"critical strike chance, exceeding 100% can result in a mega crit",โอกาสคริติคอล ถ้าเกิน 100% อาจเกิดเมก้าคริ
+12896B2A4974D204340CF4A9A092297E,critical strike damage.,ดาเมจคริติคอล
+0F2918654B578FC864C0DAA94470C960,crumbled sapphire,ไพลินป่น
+B4092C9B4A59045551DA72A4B911F280,crumbled sapphire,ไพลินป่น
+BDA367AF4BC87E37656A1FB2343AD68B,crumbled sapphire,ไพลินป่น
+3B9F5921413336522CABAB9F77007943,crushed ruby,ทับทิมบด
+61C2966145A39BE477F401809763AB84,crushed ruby,ทับทิมบด
+DB4659934C1BEA0C570F29A26204B426,crushed ruby,ทับทิมบด
+AF112BC04FB39583050F48A6D5E4B5AB,cursor color,สีเคอร์เซอร์
+C0922AE7445EECFC70F2729D0B323FFE,cursor size,ขนาดเคอร์เซอร์
+DAF57B284ECEDC051061F7B991E8EED0,damage,ดาเมจ
+D827A09146C344AD921C45AA744674A2,damage multi,ตัวคูณดาเมจ
+3EAADCFF4A52DBDCB169FDBDD980435E,damage multiplier.,ตัวคูณดาเมจ
+AB16DD174568F1C4815479B1EA6317FE,damage: {1},ดาเมจ: {1}
+AEEBB1E9431CBC3C86950484DA186D59,dealing damage to enemies above <Green>95% hp</> has a <Green>20%</> chance to deal <Green>75%</> of that damage again.,ศัตรูที่มี HP เกิน <Green>95%</> เมื่อโดนดาเมจ มีโอกาส <Green>20%</> ที่จะโดนดาเมจ <Green>75%</> ของดาเมจนั้นซ้ำอีกครั้ง
+C5070E824CB12C62156A85838504D51C,dealing damage to enemies above <Grey>90% > </><Green>80% hp</> has a <Grey>25% > </><Green>35%</> chance to deal <Grey>115% > </><Green>150%</> of that damage again. if the target dies trigger a <Green>post mortem obliteration</> resulting in <Green>100%</> bonus to on death effects.,ศัตรูที่มี HP เกิน <Grey>90% > </><Green>80%</> เมื่อโดนดาเมจ มีโอกาส <Grey>25% > </><Green>35%</> ที่จะโดนดาเมจ <Grey>115% > </><Green>150%</> ของดาเมจนั้นซ้ำอีกครั้ง ถ้าเป้าหมายตาย จะเกิด<Green>การลบล้างหลังความตาย</> ทำให้เอฟเฟกต์เมื่อตายแรงขึ้น <Green>100%</>
+623857964A1BB42E12C09091E6F5741D,dealing damage to enemies above <Grey>95% > </><Green>90% hp</> has a <Grey>20% > </><Green>25%</> chance to deal <Grey>75% > </><Green>115%</> of that damage again.,ศัตรูที่มี HP เกิน <Grey>95% > </><Green>90%</> เมื่อโดนดาเมจ มีโอกาส <Grey>20% > </><Green>25%</> ที่จะโดนดาเมจ <Grey>75% > </><Green>115%</> ของดาเมจนั้นซ้ำอีกครั้ง
+55D34592424F680246F521971014A6C4,death... ,ความตาย...
+AC5ADA2F4E8AC0A323F1C7A605FA64A2,decline,ปฏิเสธ
+B1F33F8941E0B7F0814722BED9CFD41C,decline,ปฏิเสธ
+121DBDDC49C30718207F109221F6D494,defeat a mini boss in less than 5 seconds.,ชนะมินิบอสภายใน 5 วินาที
+2B2BC89444AD46C66BDF0CBC3E2963FD,defeat a total of 7500 runners.,ชนะรันเนอร์รวม 7500 ตัว
+E9F2C1514FE3D5EB5657A1A6605B0438,defeat gaia a total of 100 times.,ชนะ Gaia รวม 100 ครั้ง
+353F96734CF486D2E874338F01EB9587,defeat mumsa a total of 3 times.,ชนะ Mumsa รวม 3 ครั้ง
+8107B099493C2F3D590FAB9B93110856,developers,ผู้พัฒนา
+6741D6A64581DCA2B8194EB56409B58A,"disable cloud
+save and quit","ปิดบันทึก
+คลาวด์และออก"
+450E52F54449389139365DA37FB42343,display FPS?,แสดง FPS?
+41C0711642B9A8B71FE330943F39A7A8,display damage?,แสดงดาเมจ?
+33BF6A88496FD75EFE5120805F323E47,dissolve <Blue>(+{1}XP)</>,ละลาย <Blue>(+{1}XP)</>
+358948FB48D291CFFCADE0AC9AD3EDB8,dissolve <Blue>(+{1}XP)</>,ละลาย <Blue>(+{1}XP)</>
+AD9F633C43A5EA7580DE738899B3504E,dissolve <Blue>(+{1}XP)</>,ละลาย <Blue>(+{1}XP)</>
+F387D4BB48D0EAEBA4FB99BDDB804540,dizzy wizzy,Dizzy Wizzy
+0BD6349A424BE50B26CA1489E64F8432,double bosses yet single reward.,บอสสองเท่า แต่รางวัลเท่าเดิม
+50F3D94D44B0A1982C352AA151DC9996,double trouble,ซวยคูณสอง
+4DB6825044EF017A59D30E8E91684ECF,"elusive and agile this abnormally large six-legged creature is able to maneuver itself on any surface and slope. the spider is an intermediate predator who, when spotted, is easily avoided, but when taken by surprise can often have devastating consequences.",แมงมุมหกขาตัวใหญ่ผิดปกติที่ว่องไวและจับตัวยาก มันเคลื่อนที่ได้บนทุกพื้นผิวและทุกความชัน แมงมุมเป็นนักล่าระดับกลาง ถ้าเห็นก่อนก็หลบได้ง่าย แต่ถ้าโดนจู่โจมไม่ทันตั้งตัว ผลลัพธ์มักร้ายแรง
+9C31E0C44D08579FBD4FF9A8935E961E,"elusive and agile this abnormally large six-legged creature is able to maneuver itself on any surface and slope. the spider is an intermediate predator who, when spotted, is easily avoided, but when taken by surprise can often have devastating consequences.",แมงมุมหกขาตัวใหญ่ผิดปกติที่ว่องไวและจับตัวยาก มันเคลื่อนที่ได้บนทุกพื้นผิวและทุกความชัน แมงมุมเป็นนักล่าระดับกลาง ถ้าเห็นก่อนก็หลบได้ง่าย แต่ถ้าโดนจู่โจมไม่ทันตั้งตัว ผลลัพธ์มักร้ายแรง
+CB81EF2D439ECEDE25CC2F88AAD79433,encyclopedia,สารานุกรม
+7FCF50924BE6CCD650D940868E0F3DF6,end run,จบรอบ
+6A19BEB54A086B8502704089640528A5,endless hailstorm,พายุลูกเห็บไม่สิ้นสุด
+728696E64D0043CE412BD08B4B73E70F,endless hailstorm,พายุลูกเห็บไม่สิ้นสุด
+2DDB0855403462ACA68532ACEE1AB177,enemies,ศัตรู
+6F0DF94A4EC5FB2285A1A0B6AD3550C6,enemies have a <Green>10%</> chance to explode on death dealing <Green>|4|</> AOE damage.,ศัตรูมีโอกาส <Green>10%</> ที่จะระเบิดเมื่อตาย สร้างดาเมจ AOE <Green>|4|</>
+20ACF30F45939F43CF54578E89D345E0,"enemies have a <Green>10%</> chance to release up to <Green>1</> worms on death, each dealing <Green>|3|</> damage to all enemies it hits.",ศัตรูมีโอกาส <Green>10%</> ที่จะปล่อยหนอนสูงสุด <Green>1</> ตัวเมื่อตาย แต่ละตัวสร้างดาเมจ <Green>|3|</> ใส่ศัตรูทุกตัวที่โดน
+2149D1CA41A1F2F8FCCE0DBF11E8EAB3,enemies have a <Green>15%</> chance to explode on death dealing <Green>|6|</> + <Green>25% of their max hp</> as AOE damage and leaving a pool of fire dealing <Green>|2|</> damage every second. The explosion releases <Grey>3 > </><Green>5</> volcanic orbs exploding upon impact dealing <Grey>|4| > </><Green>|9|</> AOE damage.,ศัตรูมีโอกาส <Green>15%</> ที่จะระเบิดเมื่อตาย สร้างดาเมจ AOE <Green>|6|</> + <Green>25% ของ HP สูงสุด</> และทิ้งบ่อไฟที่สร้างดาเมจ <Green>|2|</> ทุกวินาที การระเบิดจะปล่อยลูกแก้วภูเขาไฟ <Grey>3 > </><Green>5</> ลูก ที่ระเบิดเมื่อกระทบ สร้างดาเมจ AOE <Grey>|4| > </><Green>|9|</>
+DB5DB5C74EA476124D69F6B16ACDBA0A,enemies have a <Green>15%</> chance to explode on death dealing <Green>|6|</> + <Green>25% of their max hp</> as AOE damage and leaving a pool of fire dealing <Green>|2|</> damage every second. The explosion releases {nr of volc} volcanic orbs exploding upon impact dealing {volc dmg} AOE damage.,ศัตรูมีโอกาส <Green>15%</> ที่จะระเบิดเมื่อตาย สร้างดาเมจ AOE <Green>|6|</> + <Green>25% ของ HP สูงสุด</> และทิ้งบ่อไฟที่สร้างดาเมจ <Green>|2|</> ทุกวินาที การระเบิดจะปล่อยลูกแก้วภูเขาไฟ {nr of volc} ลูก ที่ระเบิดเมื่อกระทบ สร้างดาเมจ AOE {volc dmg}
+DD3046C2491268CDE70337BC8BD374C4,enemies have a <Green>15%</> chance to explode on death dealing <Green>|6|</> AOE damage and leaving a pool of fire dealing <Green>|1|</> damage every second.,ศัตรูมีโอกาส <Green>15%</> ที่จะระเบิดเมื่อตาย สร้างดาเมจ AOE <Green>|6|</> และทิ้งบ่อไฟที่สร้างดาเมจ <Green>|1|</> ทุกวินาที
+CB2F1302445E521C53E2959178DE2CFD,enemies have a <Green>15%</> chance to explode on death dealing <Green>|6|</> AOE damage and leaving a pool of fire dealing <Green>|2|</> damage every second. The explosion releases <Green>3</> volcanic orbs exploding upon impact dealing <Green>|4|</> AOE damage.,ศัตรูมีโอกาส <Green>15%</> ที่จะระเบิดเมื่อตาย สร้างดาเมจ AOE <Green>|6|</> และทิ้งบ่อไฟที่สร้างดาเมจ <Green>|2|</> ทุกวินาที การระเบิดจะปล่อยลูกแก้วภูเขาไฟ <Green>3</> ลูก ที่ระเบิดเมื่อกระทบ สร้างดาเมจ AOE <Green>|4|</>
+E49D738A420199B0A4D079A6DE2356D1,enemies have a <Green>15%</> chance to explode on death dealing <Green>|6|</> AOE damage and leaving a pool of fire dealing <Grey>|1| > </><Green>|2|</> damage every second.,ศัตรูมีโอกาส <Green>15%</> ที่จะระเบิดเมื่อตาย สร้างดาเมจ AOE <Green>|6|</> และทิ้งบ่อไฟที่สร้างดาเมจ <Grey>|1| > </><Green>|2|</> ทุกวินาที
+509FD0784DB1DAC4DFE4F288B4A4A3E8,enemies have a <Green>15%</> chance to ignite an aoe fire upon death dealing <Green>|0.5|</> damage every 0.5 seconds for <Green>1 second</>.,ศัตรูมีโอกาส <Green>15%</> ที่จะจุดไฟ AOE เมื่อตาย สร้างดาเมจ <Green>|0.5|</> ทุก 0.5 วินาที เป็นเวลา <Green>1 วินาที</>
+DDA1DBD14D6E3E55D72C41AEFB661879,"enemies have a <Green>15%</> chance to release up to <Grey>3 > </><Green>4</>  worms on death, each dealing <Green>|7.5|</> damage to all enemies it hits. If a worm kills an enemy it has <Green>7.5%</> to duplicate itself <Green>once</>.",ศัตรูมีโอกาส <Green>15%</> ที่จะปล่อยหนอนสูงสุด <Grey>3 > </><Green>4</> ตัวเมื่อตาย แต่ละตัวสร้างดาเมจ <Green>|7.5|</> ใส่ศัตรูทุกตัวที่โดน ถ้าหนอนฆ่าศัตรูได้ จะมีโอกาส <Green>7.5%</> ที่จะแบ่งตัว<Green>หนึ่งครั้ง</>
+D4842F8E4744180568F8139C79C4253F,enemies have a <Green>2%</> chance to convert into ghosts upon death for <Green>5 seconds</> dealing <Green>low</> damage to all nearby enemies.,ศัตรูมีโอกาส <Green>2%</> ที่จะกลายเป็นผีเมื่อตายเป็นเวลา <Green>5 วินาที</> สร้างดาเมจ<Green>ต่ำ</>ใส่ศัตรูรอบ ๆ ทั้งหมด
+14843DD24A9DF8793AC111A5B57513F7,enemies have a <Green>22.5%</> chance to ignite an aoe <Green>wild fire</> upon death dealing <Green>|1|</> damage every 0.5 seconds for <Grey>2 > </><Green>2.5 seconds</>. the wild fire deals up to <Green>2x</> additional damage based on the number of enemies hit.,ศัตรูมีโอกาส <Green>22.5%</> ที่จะจุด<Green>ไฟป่า</> AOE เมื่อตาย สร้างดาเมจ <Green>|1|</> ทุก 0.5 วินาที เป็นเวลา <Grey>2 > </><Green>2.5 วินาที</> ไฟป่าสร้างดาเมจเพิ่มสูงสุด <Green>2x</> ตามจำนวนศัตรูที่โดน
+C8ACA5E541B7633260B611872FBDF488,enemies have a <Green>27.5%</> chance to ignite an aoe <Green>wild fire</> upon death dealing {dmg} damage every 0.5 seconds for <Green>3 seconds</>. the wild fire deals up to <Green>2x</> additional damage based on the number of enemies hit.,ศัตรูมีโอกาส <Green>27.5%</> ที่จะจุด<Green>ไฟป่า</> AOE เมื่อตาย สร้างดาเมจ {dmg} ทุก 0.5 วินาที เป็นเวลา <Green>3 วินาที</> ไฟป่าสร้างดาเมจเพิ่มสูงสุด <Green>2x</> ตามจำนวนศัตรูที่โดน
+910BFFA145765768EE49B18B2CCFB955,"enemies have a <Grey>10% > </><Green>12.5%</> chance to release up to <Grey>1 > </><Green>2</> worms on death, each dealing <Grey>|3| > </><Green>|5|</> damage to all enemies it hits.",ศัตรูมีโอกาส <Grey>10% > </><Green>12.5%</> ที่จะปล่อยหนอนสูงสุด <Grey>1 > </><Green>2</> ตัวเมื่อตาย แต่ละตัวสร้างดาเมจ <Grey>|3| > </><Green>|5|</> ใส่ศัตรูทุกตัวที่โดน
+4128BB3E409BA35DF5BF9B8F780878C6,enemies have a <Grey>10% > </><Green>15%</> chance to explode on death dealing <Grey>|4| > </><Green>|6|</> AOE damage.,ศัตรูมีโอกาส <Grey>10% > </><Green>15%</> ที่จะระเบิดเมื่อตาย สร้างดาเมจ AOE <Grey>|4| > </><Green>|6|</>
+B1D3F2FC4B44267725915AB69297507D,"enemies have a <Grey>12.5% > </><Green>15%</> chance to release up to <Grey>2 > </><Green>3</> worms on death, each dealing <Grey>|5| > </><Green>|7.5|</> damage to all enemies it hits.",ศัตรูมีโอกาส <Grey>12.5% > </><Green>15%</> ที่จะปล่อยหนอนสูงสุด <Grey>2 > </><Green>3</> ตัวเมื่อตาย แต่ละตัวสร้างดาเมจ <Grey>|5| > </><Green>|7.5|</> ใส่ศัตรูทุกตัวที่โดน
+D9675DE64515F6594CEB3CA0CD5C9405,"enemies have a <Grey>15% > </><Green>17.5%</> chance to release up to <Grey>3 > </><Green>5</> worms on death, each dealing <Grey>|7.5| > </><Green>|10|</> damage to all enemies it hits. If a worm kills an enemy it has <Grey>7.5% > </><Green>15%</> to duplicate itself <Grey>once > </><Green>three times</>.",ศัตรูมีโอกาส <Grey>15% > </><Green>17.5%</> ที่จะปล่อยหนอนสูงสุด <Grey>3 > </><Green>5</> ตัวเมื่อตาย แต่ละตัวสร้างดาเมจ <Grey>|7.5| > </><Green>|10|</> ใส่ศัตรูทุกตัวที่โดน ถ้าหนอนฆ่าศัตรูได้ จะมีโอกาส <Grey>7.5% > </><Green>15%</> ที่จะแบ่งตัว <Grey>หนึ่งครั้ง > </><Green>สามครั้ง</>
+8CC724AC4C62D7B1ACB01197FE6D8F99,enemies have a <Grey>15% > </><Green>20%</> chance to ignite an aoe fire upon death dealing <Grey>|0.5| > </><Green>|0.75|</> damage every 0.5 seconds for <Grey>1 > </><Green>1.5 seconds</>.,ศัตรูมีโอกาส <Grey>15% > </><Green>20%</> ที่จะจุดไฟ AOE เมื่อตาย สร้างดาเมจ <Grey>|0.5| > </><Green>|0.75|</> ทุก 0.5 วินาที เป็นเวลา <Grey>1 > </><Green>1.5 วินาที</>
+31E947FD41EAD1A95D5F6090C43F198C,enemies have a <Grey>2% > </><Green>4%</> chance to convert into ghosts upon death for <Grey>5 > </><Green>10 seconds</> dealing <Grey>low > </><Green>high</> damage to all nearby enemies.,ศัตรูมีโอกาส <Grey>2% > </><Green>4%</> ที่จะกลายเป็นผีเมื่อตายเป็นเวลา <Grey>5 > </><Green>10 วินาที</> สร้างดาเมจ<Grey>ต่ำ > </><Green>สูง</>ใส่ศัตรูรอบ ๆ ทั้งหมด
+90187BBC4EA5B2DCEBFEC18748BAE7D6,enemies have a <Grey>20% > </><Green>22.5%</> chance to ignite an aoe fire upon death dealing <Grey>|0.75| > </><Green>|1|</> damage every 0.5 seconds for <Grey>1.5 > </><Green>2 seconds</>.,ศัตรูมีโอกาส <Grey>20% > </><Green>22.5%</> ที่จะจุดไฟ AOE เมื่อตาย สร้างดาเมจ <Grey>|0.75| > </><Green>|1|</> ทุก 0.5 วินาที เป็นเวลา <Grey>1.5 > </><Green>2 วินาที</>
+74C642D5456B7D29ACF0C183F34DDE2E,"enemies have a <Grey>20% > </><Green>25%</> chance to release up to <Grey>4 > </><Green>8</> worms on death, each dealing {dmg} damage to all enemies it hits. If a worm kills an enemy it has <Grey>25% > </><Green>50%</> to duplicate itself <Grey>once > </><Green>three times</>.",ศัตรูมีโอกาส <Grey>20% > </><Green>25%</> ที่จะปล่อยหนอนสูงสุด <Grey>4 > </><Green>8</> ตัวเมื่อตาย แต่ละตัวสร้างดาเมจ {dmg} ใส่ศัตรูทุกตัวที่โดน ถ้าหนอนฆ่าศัตรูได้ จะมีโอกาส <Grey>25% > </><Green>50%</> ที่จะแบ่งตัว <Grey>หนึ่งครั้ง > </><Green>สามครั้ง</>
+E034DE8F4FA34475478E3F8B93F143AE,enemies have a <Grey>22.5% > </><Green>27.5%</> chance to ignite an aoe <Green>wild fire</> upon death dealing <Grey>|1| > </><Green>|2|</> damage every 0.5 seconds for <Grey>2.5 > </><Green>3 seconds</>. the wild fire deals up to <Green>2x</> additional damage based on the number of enemies hit.,ศัตรูมีโอกาส <Grey>22.5% > </><Green>27.5%</> ที่จะจุด<Green>ไฟป่า</> AOE เมื่อตาย สร้างดาเมจ <Grey>|1| > </><Green>|2|</> ทุก 0.5 วินาที เป็นเวลา <Grey>2.5 > </><Green>3 วินาที</> ไฟป่าสร้างดาเมจเพิ่มสูงสุด <Green>2x</> ตามจำนวนศัตรูที่โดน
+8E39C39944B4B62878914D8FD55DF485,error,ข้อผิดพลาด
+1AE7C99D4F75C675EE7BCD85FB47689F,essence of zigrid,แก่นแท้ของ Zigrid
+93B98393490A0DBCAE3644804D760431,experience multiplier.,ตัวคูณประสบการณ์
+AA42F1884039420123C0B0890CD348C2,exploding,ระเบิด
+6C999E6D48DAA0FC5482F3916EA4761A,exploding fire pool,บ่อไฟระเบิด
+C91715D243A8E104FB625698642D8CC8,exploding fire pool,บ่อไฟระเบิด
+6AE980CC4F9E1C1563F22A8511283218,exploding volcanic pool,บ่อภูเขาไฟระเบิด
+7B98F5384F20A8AC7B366CA8215D3697,explosive blobs,บล็อบระเบิด
+8C358147485FA72EA7D21DBBA9AF52BB,explosive blobs,บล็อบระเบิด
+6CDF73CD4741FAB15CD8828CCDC4A1CE,feral black holes,หลุมดำคลั่ง
+A9DF65AC40636457D82ED4A0164FE1FC,fire,ไฟ
+F0D32078408BD4D7BAD917B07FDEE5DD,fire,ไฟ
+FBDEEF7E44B32EC3C7EDC98F4DD9EE74,fire,ไฟ
+151845D24672C2D0299DDC9FFBE9CF17,flawless citrine,ซิทรินไร้ตำหนิ
+88F2A9E24077F2C6DC12A98BEC13A09D,flawless citrine,ซิทรินไร้ตำหนิ
+82F2CCD941F38E17CC1879A3473D1482,fractured sapphire,ไพลินแตกร้าว
+FCCA99D7435A75ADB08DAD9B51093631,fractured sapphire,ไพลินแตกร้าว
+1C0F98A14D2D488992FD5CBA558D159B,frost,น้ำแข็ง
+5C28A9EC4730BBABDA430E9C5ABFB827,frost nova,โนวาน้ำแข็ง
+66BD832A4896130B0F80EF95A87C58A8,frost nova,โนวาน้ำแข็ง
+10D9C0424DE550485E133088DC29E072,frostbolt,ลูกศรน้ำแข็ง
+63B32FAE4813B7E20ADFA6B17CF9717E,frostbolt,ลูกศรน้ำแข็ง
+7BD842C344B83122FE1A319BC7C95620,frostbolt,ลูกศรน้ำแข็ง
+C690F88346B3DFC59CAE01B58D057E3E,full spectrum,ครบทุกสเปกตรัม
+A4B9BED44DE6F7F48BFAC9A66425CA60,fx volume,เสียงเอฟเฟกต์
+90FF124540E8B69D88F3B3A04BBE7F67,gain <Green>+5%</> more experience.,ได้รับประสบการณ์เพิ่ม <Green>+5%</>
+D6B543B64C4015CD5E33829FA604FEC6,gain <Green>1</> launchable saucer that deals <Green>|10|</> damage. the saucer is regained after <Green>3</> seconds.,ได้จานบินที่ขว้างได้ <Green>1</> อัน สร้างดาเมจ <Green>|10|</> จานบินจะกลับมาหลัง <Green>3</> วินาที
+C35FC901475684293B4F79A676836FB5,gain <Green>1</> launchable saucer that deals <Grey>|10| > </><Green>|12|</> damage. the saucer is regained after <Grey>3 > </><Green>2.25</> seconds.,ได้จานบินที่ขว้างได้ <Green>1</> อัน สร้างดาเมจ <Grey>|10| > </><Green>|12|</> จานบินจะกลับมาหลัง <Grey>3 > </><Green>2.25</> วินาที
+38799A8847E514E3A0EBBB8F8D33E0D7,gain <Green>1</> tranquilizing mass which floats around you and stuns enemies for <Green>1</> second and deals <Green>|1|</> damage.,ได้ก้อนพลังกล่อมประสาท <Green>1</> ก้อนที่ลอยรอบตัวคุณ ทำให้ศัตรูติดสตัน <Green>1</> วินาที และสร้างดาเมจ <Green>|1|</>
+52F44A8A4F3CD61CBCF7CFA492B2E9F8,gain <Green>3</> launchable saucers that deal <Green>|12|</> damage. the saucers are regained after <Green>1.25</> seconds. each saucer has a <Green>25%</> chance to launch a serious saucer dealing <Green>|15|</> damage.,ได้จานบินที่ขว้างได้ <Green>3</> อัน สร้างดาเมจ <Green>|12|</> จานบินจะกลับมาหลัง <Green>1.25</> วินาที จานบินแต่ละอันมีโอกาส <Green>25%</> ที่จะขว้างจานบินจริงจัง สร้างดาเมจ <Green>|15|</>
+6765810541E1B1DA9D2833BC61482E8A,gain <Green>3</> launchable saucers that deal <Grey>|12| > </><Green>|16|</> damage. the saucers are regained after <Grey>1.25 > </><Green>1</> second. each saucer has a <Grey>25% > </><Green>35%</> chance to launch a serious saucer dealing <Green>|15|</> damage.,ได้จานบินที่ขว้างได้ <Green>3</> อัน สร้างดาเมจ <Grey>|12| > </><Green>|16|</> จานบินจะกลับมาหลัง <Grey>1.25 > </><Green>1</> วินาที จานบินแต่ละอันมีโอกาส <Grey>25% > </><Green>35%</> ที่จะขว้างจานบินจริงจัง สร้างดาเมจ <Green>|15|</>
+0B7BBE07421B9A4EDB68CC8986195EA7,gain <Green>3</> launchable saucers that deal {small dmg} damage. the saucers are regained after <Green>1</> second. each saucer has a <Green>35%</> chance to launch a serious saucer dealing {big dmg} damage.,ได้จานบินที่ขว้างได้ <Green>3</> อัน สร้างดาเมจ {small dmg} จานบินจะกลับมาหลัง <Green>1</> วินาที จานบินแต่ละอันมีโอกาส <Green>35%</> ที่จะขว้างจานบินจริงจัง สร้างดาเมจ {big dmg}
+E63F1B4146273A154D8E7A9834A0A22A,gain <Grey>+12.5% > </><Green>+22.5%</> more experience.,ได้รับประสบการณ์เพิ่ม <Grey>+12.5% > </><Green>+22.5%</>
+DF1C7F8542356F138B7EFEAF6434ABFE,gain <Grey>+22.5% > </><Green>+30%</> more experience. when picking up an xp orb there is a chance that it <Green>duplicates</>.,ได้รับประสบการณ์เพิ่ม <Grey>+22.5% > </><Green>+30%</> เมื่อเก็บลูกแก้ว XP มีโอกาสที่มันจะ<Green>เพิ่มเป็นสองเท่า</>
+DB3D18E34960DA43218A4496EF95D950,gain <Grey>+5% > </><Green>12.5%</> more experience.,ได้รับประสบการณ์เพิ่ม <Grey>+5% > </><Green>12.5%</>
+D1F1F51142367E948894B2ACA2B57AA5,gain <Grey>1 > </><Green>2</> launchable saucers that deal <Green>|12|</> damage. the saucers are regained after <Grey>2.25 > </><Green>1.75</> seconds.,ได้จานบินที่ขว้างได้ <Grey>1 > </><Green>2</> อัน สร้างดาเมจ <Green>|12|</> จานบินจะกลับมาหลัง <Grey>2.25 > </><Green>1.75</> วินาที
+59FC23F54183125A1DB3678BDB1D7749,gain <Grey>1 > </><Green>2</> tranquilizing masses which float around you and stuns enemies for <Green>1</> second and deals <Green>|1|</> damage.,ได้ก้อนพลังกล่อมประสาท <Grey>1 > </><Green>2</> ก้อนที่ลอยรอบตัวคุณ ทำให้ศัตรูติดสตัน <Green>1</> วินาที และสร้างดาเมจ <Green>|1|</>
+E04305AE47887412523EBFA22740B454,gain <Grey>2 > </><Green>3</> launchable saucers that deal <Green>|12|</> damage. the saucers are regained after <Grey>1.75 > </><Green>1.25</> seconds.,ได้จานบินที่ขว้างได้ <Grey>2 > </><Green>3</> อัน สร้างดาเมจ <Green>|12|</> จานบินจะกลับมาหลัง <Grey>1.75 > </><Green>1.25</> วินาที
+65FB32A44191EB9815A786BC910D1770,"gain <Grey>2 > </><Green>3</> tranquilizing masses which float around you and stuns enemies for <Green>1</> second, deals <Green>|1|</> damage and applies <Green>10</> knockback.",ได้ก้อนพลังกล่อมประสาท <Grey>2 > </><Green>3</> ก้อนที่ลอยรอบตัวคุณ ทำให้ศัตรูติดสตัน <Green>1</> วินาที สร้างดาเมจ <Green>|1|</> และกระแทกถอยหลัง <Green>10</>
+5134479D4B2AD0BEA9C353A88D5657A6,"gain <Grey>3 > </><Green>4</> tranquilizing masses which float around you and stuns enemies for <Green>1</> second, deals <Green>|1|</> damage and applies <Grey>10 > </><Green>20</> knockback.",ได้ก้อนพลังกล่อมประสาท <Grey>3 > </><Green>4</> ก้อนที่ลอยรอบตัวคุณ ทำให้ศัตรูติดสตัน <Green>1</> วินาที สร้างดาเมจ <Green>|1|</> และกระแทกถอยหลัง <Grey>10 > </><Green>20</>
+C784023C424F37C4B29087A8B845261D,"gain <Grey>4 > </><Green>5</> tranquilizing masses which float around you and stuns enemies for <Green>1</> second, deals <Green>|1|</> damage and applies <Green>20</> knockback. Each mass has a <Green>15%</> chance of generating a temporary shield around the player for <Green>4</> seconds that reduces incoming damage by <Green>25%</>",ได้ก้อนพลังกล่อมประสาท <Grey>4 > </><Green>5</> ก้อนที่ลอยรอบตัวคุณ ทำให้ศัตรูติดสตัน <Green>1</> วินาที สร้างดาเมจ <Green>|1|</> และกระแทกถอยหลัง <Green>20</> แต่ละก้อนมีโอกาส <Green>15%</> ที่จะสร้างโล่ชั่วคราวรอบตัวผู้เล่นเป็นเวลา <Green>4</> วินาที ลดดาเมจที่ได้รับ <Green>25%</>
+71363F9A43B8D7A33B1BB0812715EF50,"gain <Grey>5 > </><Green>6</> tranquilizing masses which float around you and stuns enemies for <Green>1</> second, deals <Green>|1|</> damage and applies <Green>20</> knockback. Each mass has a <Grey>15% > </><Green>25%</> chance of generating a temporary shield around the player for <Green>4</> seconds that reduces incoming damage by <Green>25%</>",ได้ก้อนพลังกล่อมประสาท <Grey>5 > </><Green>6</> ก้อนที่ลอยรอบตัวคุณ ทำให้ศัตรูติดสตัน <Green>1</> วินาที สร้างดาเมจ <Green>|1|</> และกระแทกถอยหลัง <Green>20</> แต่ละก้อนมีโอกาส <Grey>15% > </><Green>25%</> ที่จะสร้างโล่ชั่วคราวรอบตัวผู้เล่นเป็นเวลา <Green>4</> วินาที ลดดาเมจที่ได้รับ <Green>25%</>
+10382FA146AE416B2A4C4C9596F259F1,"gain {upgrade} tranquilizing masses which float around you and stuns enemies for <Green>1</> second, deals <Green>|1|</> damage and applies <Green>20</> knockback. Each projectile has a <Green>25%</> chance of generating a temporary shield around the player for <Green>4</> seconds that reduces incoming damage by <Green>50%</>",ได้ก้อนพลังกล่อมประสาท {upgrade} ก้อนที่ลอยรอบตัวคุณ ทำให้ศัตรูติดสตัน <Green>1</> วินาที สร้างดาเมจ <Green>|1|</> และกระแทกถอยหลัง <Green>20</> แต่ละก้อนมีโอกาส <Green>25%</> ที่จะสร้างโล่ชั่วคราวรอบตัวผู้เล่นเป็นเวลา <Green>4</> วินาที ลดดาเมจที่ได้รับ <Green>50%</>
+309705E34B32EE54E61DF3ABB7A0B11C,game,เกม
+30ED5BC44F559818BB4548B5D4FE040A,gamepad deadzone,เดดโซนจอย
+8B8B0316462501F0BC35B29A7576A289,ghost,ผี
+01C9E3C84473872984AEBDA7B3FC0518,ghost blobs,บล็อบผี
+BB69116043A0259839011A9E32A35C0F,girthed up,อ้วนท้วน
+06CC011C4C40A821D60955B51397FF18,goo,เมือก
+856F9278472BF89EE3BDD49F5BCA2C26,goo,เมือก
+BFD9FE214893B6B24AEF9B84DC484EA9,goo,เมือก
+173F4E074A7DF89CB9FE7EA369F478C1,graphics,กราฟิก
+DA1E5D744E99F4EE860DD3B674DDF0B1,gum,หมากฝรั่ง
+2943E82C4BB0B4CD56875983862D0992,hailstorm,พายุลูกเห็บ
+8B9C5CF644F5C35F11A3E68BAEF3C07B,hailstorm,พายุลูกเห็บ
+F676D5E944CB1BCF192A32BD15D364E9,hailstorm,พายุลูกเห็บ
+94293BB54505BE7D046E56922974F089,hand of gaia,มือของ Gaia
+21994FF24B97E69D7FE696B77E797CC5,hard tranquilizing mass,ก้อนกล่อมประสาทแข็ง
+574FCD3242DB2FFD97634BABE704DE24,hard tranquilizing mass,ก้อนกล่อมประสาทแข็ง
+5476BD0F44B8AB61D5931EBB0B475875,hardened tip,ปลายแหลมแข็ง
+9B7EAB4A46304513485C2FA44617A012,has been defeated,ถูกโค่นแล้ว
+17DF6BBD432BA09AE40E75843D3EA22E,high tide,น้ำขึ้น
+EA7E85484CA41615963114AF6A20996A,highest DPS,DPS สูงสุด
+3208B8B1446BEBB1E7D031A9E9C7E002,huge!,ใหญ่ยักษ์!
+066DB369436379712251A8ADDF83BB0B,hugging trees has a chance of releasing a cluster of up to <Green>30</> orbs of experience.,การกอดต้นไม้มีโอกาสปล่อยลูกแก้วประสบการณ์สูงสุด <Green>30</> ลูก
+F727447C495C2F38099254849C772D37,hugging trees has a chance of releasing a cluster of up to <Grey>30 > </><Green>50</> orbs of experience and up to <Green>1 arboreal gift</>.,การกอดต้นไม้มีโอกาสปล่อยลูกแก้วประสบการณ์สูงสุด <Grey>30 > </><Green>50</> ลูก และของขวัญจากต้นไม้สูงสุด <Green>1 ชิ้น</>
+90FFA21D4442C4EFB10B8092AF632988,i see dead blobs,ฉันเห็นบล็อบที่ตายแล้ว
+846E058A41B0DD0239AAE991D25BFB71,ice Spikes,หนามน้ำแข็ง
+743B4F3E4C7A02E126BB24B708F18CE1,icicle rain,ฝนแท่งน้ำแข็ง
+7B0EAF854EF49E9912D6C8B546200333,icicle rain,ฝนแท่งน้ำแข็ง
+797317D84EDD4008F6858A83214BB10B,idea guy.,คนคิดไอเดีย
+DB43CB824DB0A066F3D4D29951C96107,idle hands,มือว่าง
+EA5DDA424D698671FDC852A5EF167B2C,immaculate ruby,ทับทิมบริสุทธิ์
+4158776B49967803AB5C6CB3CF425EEF,implode,ยุบระเบิด
+E91FFE764E5C7B90D2C008904AFF75DD,implode,ยุบระเบิด
+ED649B07493BC20036F0D5B87DD5D23D,implode,ยุบระเบิด
+9EF014B34C60B0CB89668495198156C5,increase the damage of all AOE items by <Green>15%</>.,เพิ่มดาเมจของไอเทม AOE ทั้งหมด <Green>15%</>
+9B7163AE40021E38863B90A983EE03BA,increase the damage of all AOE items by {dmg}.,เพิ่มดาเมจของไอเทม AOE ทั้งหมด {dmg}
+9B19230A4D756E3EE7771AAB734526F1,increase the radius of all AOE items by <Green>15%</>.,เพิ่มรัศมีของไอเทม AOE ทั้งหมด <Green>15%</>
+2D803BED4AF23CEE12820FA238F8F9A5,increase the radius of all AOE items by {aoe}.,เพิ่มรัศมีของไอเทม AOE ทั้งหมด {aoe}
+331C48374F1EE42B7F1C29A7FD01AA85,increase your attack speed by <Green>10%</>.,เพิ่มความเร็วโจมตี <Green>10%</>
+F78C1AA049A557BC137FC19F6B08B468,increase your attack speed by <Grey>10% > </><Green>20%</>.,เพิ่มความเร็วโจมตี <Grey>10% > </><Green>20%</>
+CE3B485E462C8D384413FABA591B0284,increase your attack speed by <Grey>20% > </><Green>35%</>.,เพิ่มความเร็วโจมตี <Grey>20% > </><Green>35%</>
+1FBA30D144A1A223B6D5719DF7DBFCAA,"increase your attack speed by <Grey>35% > </><Green>50%</>. every time you attack you have a <Green>15%</> chance to gain a stack of frenzy, temporarily increasing your attack speed by <Green>5%</>.",เพิ่มความเร็วโจมตี <Grey>35% > </><Green>50%</> ทุกครั้งที่โจมตีมีโอกาส <Green>15%</> ได้สแตกคลั่ง เพิ่มความเร็วโจมตีชั่วคราว <Green>5%</>
+29488BD9424D639F9DA9468AA0E3DF8C,"increase your attack speed by <Grey>50% > </><Green>65%</>. every time you attack you have a <Grey>15% > </><Green>25%</> chance to gain a stack of frenzy, temporarily increasing your attack speed by <Grey>5% > </><Green>10%</>.",เพิ่มความเร็วโจมตี <Grey>50% > </><Green>65%</> ทุกครั้งที่โจมตีมีโอกาส <Grey>15% > </><Green>25%</> ได้สแตกคลั่ง เพิ่มความเร็วโจมตีชั่วคราว <Grey>5% > </><Green>10%</>
+4C06CA1D4FB528300D5E88B26C145812,"increase your attack speed by <Grey>65% > </><Green>80%</>. every time you attack you have a <Green>25%</> chance to gain a stack of frenzy, temporarily increasing your attack speed by <Green>10%</>. every <Green>20th</> attack, shoot twice.",เพิ่มความเร็วโจมตี <Grey>65% > </><Green>80%</> ทุกครั้งที่โจมตีมีโอกาส <Green>25%</> ได้สแตกคลั่ง เพิ่มความเร็วโจมตีชั่วคราว <Green>10%</> ทุกการโจมตีครั้งที่ <Green>20</> จะยิงสองนัด
+DDA3F3804F4BAD7B0671EBA8DCEFC107,"increase your attack speed by <Grey>80% > </><Green>100%</>. every time you attack you have a <Green>25%</> chance to gain a stack of frenzy, temporarily increasing your attack speed by <Green>10%</>. every <Grey>20th > </><Green>10th</> attack, shoot twice.",เพิ่มความเร็วโจมตี <Grey>80% > </><Green>100%</> ทุกครั้งที่โจมตีมีโอกาส <Green>25%</> ได้สแตกคลั่ง เพิ่มความเร็วโจมตีชั่วคราว <Green>10%</> ทุกการโจมตีครั้งที่ <Grey>20 > </><Green>10</> จะยิงสองนัด
+D9C01ED34D47EB865F72158F8CBE6A19,"increase your attack speed by {as}. every time you attack you have a <Green>25%</> chance to gain a stack of frenzy, temporarily increasing your attack speed by <Green>10%</>. every <Green>10th</> attack, shoot twice.",เพิ่มความเร็วโจมตี {as} ทุกครั้งที่โจมตีมีโอกาส <Green>25%</> ได้สแตกคลั่ง เพิ่มความเร็วโจมตีชั่วคราว <Green>10%</> ทุกการโจมตีครั้งที่ <Green>10</> จะยิงสองนัด
+61FE5F424F515392786F9EBDDD75A49C,increase your damage by <Green>15%</>.,เพิ่มดาเมจ <Green>15%</>
+47AE213F4256789EA355DB84FB2A3148,increase your damage by <Grey>115% > </><Green>155%</>. all damage has a <Grey>5% > </><Green>7.5%</> chance to deal double damage. deal an additional <Green>1%</> damage per point of damage dealt up to <Green>100%</> .,เพิ่มดาเมจ <Grey>115% > </><Green>155%</> ดาเมจทั้งหมดมีโอกาส <Grey>5% > </><Green>7.5%</> เป็นดาเมจสองเท่า สร้างดาเมจเพิ่ม <Green>1%</> ต่อทุกแต้มดาเมจที่ทำได้ สูงสุด <Green>100%</>
+D4CC17F64C8FCD830555A7A516EF461D,increase your damage by <Grey>15% > </><Green>35%</>.,เพิ่มดาเมจ <Grey>15% > </><Green>35%</>
+E42D689F43AB41A1961836A9DC7CA685,increase your damage by <Grey>155% > </><Green>205%</>. all damage has a <Grey>7.5% > </><Green>10%</> chance to deal double damage. deal an additional <Grey>1% > </><Green>2%</> damage per point of damage dealt up to <Grey>100% > </><Green>200%</>.,เพิ่มดาเมจ <Grey>155% > </><Green>205%</> ดาเมจทั้งหมดมีโอกาส <Grey>7.5% > </><Green>10%</> เป็นดาเมจสองเท่า สร้างดาเมจเพิ่ม <Grey>1% > </><Green>2%</> ต่อทุกแต้มดาเมจที่ทำได้ สูงสุด <Grey>100% > </><Green>200%</>
+6306522C4F1BEB1DC5E9808DA3C141BF,increase your damage by <Grey>35% > </><Green>60%</>.,เพิ่มดาเมจ <Grey>35% > </><Green>60%</>
+C8135DDC47B37301B8AE5CA77B39933D,increase your damage by <Grey>60% > </><Green>85%</>. all damage has a <Green>2.5%</> chance to deal double damage.,เพิ่มดาเมจ <Grey>60% > </><Green>85%</> ดาเมจทั้งหมดมีโอกาส <Green>2.5%</> เป็นดาเมจสองเท่า
+5FDD6F8A43A8DBB04F4E5A9019D6C0AC,increase your damage by <Grey>85% > </><Green>115%</>. all damage has a <Grey>2.5% > </><Green>5%</> chance to deal double damage.,เพิ่มดาเมจ <Grey>85% > </><Green>115%</> ดาเมจทั้งหมดมีโอกาส <Grey>2.5% > </><Green>5%</> เป็นดาเมจสองเท่า
+E8F9C31B40A01A36EFB7E1852547E752,increase your damage by {dmg}. all damage has a <Green>10%</> chance to deal double damage. deal an additional <Green>2%</> damage per point of damage dealt up to <Green>200%</>.,เพิ่มดาเมจ {dmg} ดาเมจทั้งหมดมีโอกาส <Green>10%</> เป็นดาเมจสองเท่า สร้างดาเมจเพิ่ม <Green>2%</> ต่อทุกแต้มดาเมจที่ทำได้ สูงสุด <Green>200%</>
+A12B205844FD452E9D9E89993862EC05,increase your movement speed to <Grey>{old} > </><Green>{new}</>.,เพิ่มความเร็วเคลื่อนที่เป็น <Grey>{old} > </><Green>{new}</>
+03B682CA47138ED052AA689A24D7BF12,increased critical hit chance.,เพิ่มโอกาสคริติคอล
+32B099D347F1B81667845F9EBD371DA9,infinite energy,พลังงานไม่สิ้นสุด
+13D1CC1242CE64423C45A79A34785F56,item drops are now entirely replaced with roulettes.,ไอเทมที่ดรอปจะถูกแทนที่ด้วยรูเล็ตทั้งหมด
+51A194054EC999BE1851709CA95B5890,items,ไอเทม
+66CF263049D69376C5781DBD8F57F893,"items are no longer gained upon leveling up, instead, enemies have a chance to drop items upon death.",จะไม่ได้ไอเทมเมื่อเลเวลอัปอีกต่อไป แต่ศัตรูจะมีโอกาสดรอปไอเทมเมื่อตายแทน
+91215F0B475F85403AE231933F12A126,items collected,ไอเทมที่เก็บได้
+652B550D4F92AD8CE6170AAFC2677FD5,jiggling worms,หนอนดุ๊กดิ๊ก
+8F54DA7A4B74080A50895BB497300860,jiggling worms,หนอนดุ๊กดิ๊ก
+A109F79144EEE185A8D5F798279EF3AB,kill 100 000 blobs.,ฆ่าบล็อบ 100 000 ตัว
+FA41DD4741C6B98BE50CC3A31A419103,kills,ฆ่า
+1584E5C24A0F4AE32BA2DE9BDB68A025,language,ภาษา
+87CBFE3943E9F1FE5D7D5A946A4AD999,large,ใหญ่
+65E394CF4C7F217984B461A790224B87,level {1},เลเวล {1}
+B6BE38A04497D1426F655A8D3903B650,"load from
+cloud and quit","โหลดจาก
+คลาวด์และออก"
+25ED2A05460D803CCA5DF599720758BA,lock mouse,ล็อกเมาส์
+58D01F2246771376F74791BBF2D0A7B4,locked,ล็อกอยู่
+5222F6E04FB8E47AF4A1648F201F1E9E,loot,ของดรอป
+F942D25943508EC13E4817ABBCAD5763,loot,ของดรอป
+84E08F824975BE4825820E8572639547,low viscosity,ความหนืดต่ำ
+BAC245C848FD25E1B76ABAB1C14F5B67,magma,แมกมา
+AB78D80A4C5B587AED46C4B2196E124E,magmus balls,ลูกบอล Magmus
+AF28174D42E6B53156C3758940474ED9,master volume,เสียงหลัก
+CF32506B4B4D80B374122181A5C279B6,medium,กลาง
+7AE368444FF4A6FC6DAE439854B41F0E,million needles,เข็มล้านเล่ม
+DE4C6F1E410DF62451FE37944729FDBE,million needles,เข็มล้านเล่ม
+F9603D264F478686B296F9B54929B971,mini bangarang,แบงเกอแรงจิ๋ว
+32AA2DFD44356F0BDA846B965FC7D09A,mini bangarangs,แบงเกอแรงจิ๋ว
+836F97F646A59C86F1EFCA8081AB7F29,mini bosses will spawn more frequently.,มินิบอสจะเกิดบ่อยขึ้น
+94414D4F404206DB237086A31DEC5CDF,more silly saucers,จานบินบ๊องเพิ่มขึ้น
+F2D90EA44BCECDE283930A89BE6F0614,more silly saucers,จานบินบ๊องเพิ่มขึ้น
+85ECA17047544AE986EF3A9B59243D82,more splinters,เศษแตกเพิ่มขึ้น
+1A43EEB84763445C2F2C44B0B8396FF7,morph into a random goobie every time you travel through the portal.,แปลงร่างเป็นกู๊บบี้แบบสุ่มทุกครั้งที่เดินผ่านประตูมิติ
+B06538404ADB457ADB8520AC6824194A,mountains and boulders have been pulverized into dust removing them altogether.,ภูเขาและก้อนหินถูกบดเป็นผุยผง หายไปทั้งหมด
+7CAB9B72499F49CA35E703838EF07316,movement speed.,ความเร็วเคลื่อนที่
+DDD8A46F4B2CD19DC135168F3EE9682E,music volume,เสียงเพลง
+19ADDD0646E9FF38E877BBAF9DAAD081,music.,ดนตรี
+D941E0DC4A5C8D680BFF788031B384F1,new highscore,คะแนนสูงสุดใหม่
+D908DD0E4D62C9AE7FC729A823CD98F4,night,กลางคืน
+50E793494B06729836F5D2A82A3FC523,no,ไม่
+9C69B7D0494CEF38F138FBB54DF8FE35,not available in demo,ไม่มีในเดโม
+C9CA1540461CBB8BFC476DA5F8EE0FD9,not available in demo,ไม่มีในเดโม
+DD2B728C4E652180740BB5AB3BF16B44,not available in demo,ไม่มีในเดโม
+9BDF86B840FBB165BEBA1A82B2AAEE84,null,null
+CA7693A54B67107A49E84FB343C87574,number cruncher.,นักคำนวณตัวเลข
+013EA87D4C65AC21CACB89A75214025F,obliteration,การลบล้าง
+7FE247B94E9C0CBE9B2BA09E85E3C813,obliteration,การลบล้าง
+004AD48F42420B947C6239BCDE2ED900,orb amplifier,ตัวขยายลูกแก้ว
+1024735E403707F4B37D9D869463825E,orb amplifier,ตัวขยายลูกแก้ว
+F128551B4A0F7F0EA3FB1487472EBFE1,orb amplifier,ตัวขยายลูกแก้ว
+7B56E0D64C0501F19C20F6BF185A9974,orb duplicator,ตัวคัดลอกลูกแก้ว
+3197D557453C4C4A3256B298D05D17E1,"originally only found on the green plains of the grasslands, the runners are the quickest of blobs in proportion to their size. often, the runners are found in flocks of more than 20, which is due to their strength in numbers when stampeding. ",เดิมทีพบได้แค่บนทุ่งหญ้าเขียวขจี รันเนอร์คือบล็อบที่เร็วที่สุดเมื่อเทียบกับขนาดตัว มักพบเป็นฝูงมากกว่า 20 ตัว เพราะยิ่งมากยิ่งแข็งแกร่งเวลาวิ่งตะลุย
+9B16E8994218813C5D16968CA66FE88D,"originally only found on the green plains of the grasslands, the runners are the quickest of blobs in proportion to their size. often, the runners are found in flocks of more than 20, which is due to their strength in numbers when stampeding. ",เดิมทีพบได้แค่บนทุ่งหญ้าเขียวขจี รันเนอร์คือบล็อบที่เร็วที่สุดเมื่อเทียบกับขนาดตัว มักพบเป็นฝูงมากกว่า 20 ตัว เพราะยิ่งมากยิ่งแข็งแกร่งเวลาวิ่งตะลุย
+069C6BE946F6A0965B7E868C39E8DDF4,passive,พาสซีฟ
+94BC910A4FD990BC3F280392BE78BCE1,passive,พาสซีฟ
+54A7E4F648E69B0C8C9256A7484E16CC,peculiar fruit,ผลไม้แปลก
+B4BAFAE74258504CA803AE992902BB6C,play,เล่น
+B77556164EE39E55A165C0987921930A,play,เล่น
+FF6CF6FA49AEB26C55FE5289DD184F14,post mortem obliteration,การลบล้างหลังความตาย
+3A6EEDE94E8B533926DD2BAE53DFE12F,pristine sapphire,ไพลินบริสุทธิ์
+66AAF4D04E9D973E9055E5B232E6F4D2,pristine sapphire,ไพลินบริสุทธิ์
+7E97FE734494F902ADF69D95A84CB89A,projectile,กระสุน
+DDF42DE44AF97D7DAF1BAA9C05BEDE18,projectile,กระสุน
+0A05AEDD4D50401EA59D868324470398,pulverization,บดขยี้
+4D0B87B64A2C863C9E50E59CF587D31D,quit,ออก
+5D9CF64E44B2A1228808478A2936E5CA,quit,ออก
+B676249C4574D8140259FC9B6BD4AAAE,quit,ออก
+2C56DA16421FA495F9933380064BC720,range: {1},ระยะ: {1}
+13FE9AF14D077C31D36C8A8352933AB9,rate of fire: {1} s,อัตรายิง: {1} วิ
+3562E0F341EAF4AA6111FA98B8DC84EA,reach 100000 dps.,ทำ DPS ให้ถึง 100000
+A0FF638949D5B4D722D91DB6690CE00E,recycled time,เวลารีไซเคิล
+274A8B454A3DE1A9525679A92786073C,regenerate <Green>0.025</> HP every 3 seconds and take <Green>5%</> less damage.,ฟื้นฟู HP <Green>0.025</> ทุก 3 วินาที และรับดาเมจน้อยลง <Green>5%</>
+F3C4DD3E444629CE7B032D97B336FEAD,"regenerate <Green>0.15</> HP every 3 seconds and take <Green>50%</> less damage. enemies who touch you are dealt {touch} damage. damage dealt to you is stored, once released, a burst of spikes erupts dealing {burst} of the stored damage to enemies in your vicinity.",ฟื้นฟู HP <Green>0.15</> ทุก 3 วินาที และรับดาเมจน้อยลง <Green>50%</> ศัตรูที่สัมผัสตัวคุณจะโดนดาเมจ {touch} ดาเมจที่คุณได้รับจะถูกสะสมไว้ เมื่อปลดปล่อย หนามจะระเบิดออก สร้างดาเมจ {burst} ของดาเมจที่สะสมใส่ศัตรูรอบตัว
+5AC9F040420949F173631EA1CA698E96,regenerate <Grey>0.025 > </><Green>0.035</> HP every 3 seconds and take <Grey>5% > </><Green>7.5%</> less damage.,ฟื้นฟู HP <Grey>0.025 > </><Green>0.035</> ทุก 3 วินาที และรับดาเมจน้อยลง <Grey>5% > </><Green>7.5%</>
+3BF7F7884AFFEEF0E7CEB69E8EEDDC3E,regenerate <Grey>0.035 > </><Green>0.05</> HP every 3 seconds and take <Grey>7.5% > </><Green>10%</> less damage.,ฟื้นฟู HP <Grey>0.035 > </><Green>0.05</> ทุก 3 วินาที และรับดาเมจน้อยลง <Grey>7.5% > </><Green>10%</>
+8B98E13344471767161A83A387A9BC93,regenerate <Grey>0.05 > </><Green>0.075</> HP every 3 seconds and take <Grey>10% > </><Green>15%</> less damage. enemies who touch you are dealt <Green>|1|</> damage.,ฟื้นฟู HP <Grey>0.05 > </><Green>0.075</> ทุก 3 วินาที และรับดาเมจน้อยลง <Grey>10% > </><Green>15%</> ศัตรูที่สัมผัสตัวคุณจะโดนดาเมจ <Green>|1|</>
+60EEED2A480BB0219D44F0BAA316BA9A,regenerate <Grey>0.075 > </><Green>0.09</> HP every 3 seconds and take <Grey>15% > </><Green>20%</> less damage. enemies who touch you are dealt <Grey>|1| > </><Green>|1.25|</> damage.,ฟื้นฟู HP <Grey>0.075 > </><Green>0.09</> ทุก 3 วินาที และรับดาเมจน้อยลง <Grey>15% > </><Green>20%</> ศัตรูที่สัมผัสตัวคุณจะโดนดาเมจ <Grey>|1| > </><Green>|1.25|</>
+96DFD9214D18B61C2F6FC5B03F29E090,regenerate <Grey>0.09 > </><Green>0.12</> HP every 3 seconds and take <Grey>20% > </><Green>30%</> less damage. enemies who touch you are dealt <Grey>|1.25| > </><Green>|1.5|</> damage.,ฟื้นฟู HP <Grey>0.09 > </><Green>0.12</> ทุก 3 วินาที และรับดาเมจน้อยลง <Grey>20% > </><Green>30%</> ศัตรูที่สัมผัสตัวคุณจะโดนดาเมจ <Grey>|1.25| > </><Green>|1.5|</>
+C510A2924A63E93BF83D4CBAC68A259E,"regenerate <Grey>0.12 > </><Green>0.15</> HP every 3 seconds and take <Grey>30% > </><Green>50%</> less damage. enemies who touch you are dealt <Grey>|1.5| > </><Green>|2.5|</> damage. damage dealt to you is stored, once released, a burst of spikes erupts dealing <Green>500%</> of the stored damage to enemies in your vicinity.",ฟื้นฟู HP <Grey>0.12 > </><Green>0.15</> ทุก 3 วินาที และรับดาเมจน้อยลง <Grey>30% > </><Green>50%</> ศัตรูที่สัมผัสตัวคุณจะโดนดาเมจ <Grey>|1.5| > </><Green>|2.5|</> ดาเมจที่คุณได้รับจะถูกสะสมไว้ เมื่อปลดปล่อย หนามจะระเบิดออก สร้างดาเมจ <Green>500%</> ของดาเมจที่สะสมใส่ศัตรูรอบตัว
+9911A8D040C841989E61AEB19B659DEC,regurgitated goo,เมือกสำรอก
+FD332455419B3A3ACD36499682E2E90D,regurgitated goo,เมือกสำรอก
+F0680030462B396F8FB06DB9357E24D5,release a <Green>large</> ultrasonic wave every <Green>0.3</> seconds dealing {dmg} damage to surrounding enemies. each wave has a <Green>15%</> chance to release a seismic tsunami dealing {tsu} damage.,ปล่อยคลื่นอัลตราโซนิก<Green>ขนาดใหญ่</>ทุก <Green>0.3</> วินาที สร้างดาเมจ {dmg} ใส่ศัตรูรอบตัว แต่ละคลื่นมีโอกาส <Green>15%</> ที่จะปล่อยสึนามิแผ่นดินไหว สร้างดาเมจ {tsu}
+2E27825C4834B60787A1D1A96AB0B5D0,release a <Green>large</> ultrasonic wave every <Grey>0.35 > </><Green>0.3</> seconds dealing <Grey>|5| > </><Green>|6.5|</> damage to surrounding enemies. each wave has a  <Grey>10% > </><Green>15%</> chance to release a seismic tsunami dealing <Grey>|5| > </><Green>|7.5|</> damage.,ปล่อยคลื่นอัลตราโซนิก<Green>ขนาดใหญ่</>ทุก <Grey>0.35 > </><Green>0.3</> วินาที สร้างดาเมจ <Grey>|5| > </><Green>|6.5|</> ใส่ศัตรูรอบตัว แต่ละคลื่นมีโอกาส <Grey>10% > </><Green>15%</> ที่จะปล่อยสึนามิแผ่นดินไหว สร้างดาเมจ <Grey>|5| > </><Green>|7.5|</>
+DF649BA1478C646064F4CEA6E08D5B90,release a <Green>medium</> ultrasonic wave every <Grey>0.5 > </><Green>0.4</> seconds dealing <Grey>|3| > </><Green>|4|</> damage to surrounding enemies.,ปล่อยคลื่นอัลตราโซนิก<Green>ขนาดกลาง</>ทุก <Grey>0.5 > </><Green>0.4</> วินาที สร้างดาเมจ <Grey>|3| > </><Green>|4|</> ใส่ศัตรูรอบตัว
+A5A8131641BD159B54578EB63F45B699,release a <Green>medium</> ultrasonic wave every <Grey>0.625 > </><Green>0.5</> seconds dealing <Grey>|2.25| > </><Green>|3|</> damage to surrounding enemies.,ปล่อยคลื่นอัลตราโซนิก<Green>ขนาดกลาง</>ทุก <Grey>0.625 > </><Green>0.5</> วินาที สร้างดาเมจ <Grey>|2.25| > </><Green>|3|</> ใส่ศัตรูรอบตัว
+659A3DCF4C67BF52DC8C70BAD4F0D44C,release a <Grey>medium > </><Green>large</> ultrasonic wave every <Grey>0.4 > </><Green>0.35</> seconds dealing <Grey>|4| > </><Green>|5|</> damage to surrounding enemies. each wave has a <Green>10%</> chance to release a seismic tsunami dealing <Green>|5|</> damage.,ปล่อยคลื่นอัลตราโซนิก<Grey>ขนาดกลาง > </><Green>ขนาดใหญ่</>ทุก <Grey>0.4 > </><Green>0.35</> วินาที สร้างดาเมจ <Grey>|4| > </><Green>|5|</> ใส่ศัตรูรอบตัว แต่ละคลื่นมีโอกาส <Green>10%</> ที่จะปล่อยสึนามิแผ่นดินไหว สร้างดาเมจ <Green>|5|</>
+9E9D4FD545E98C3F9836968302486459,release a <Grey>small > </><Green>medium</> sonic howl every <Grey>0.75 > </><Green>0.625</> seconds dealing <Grey>|1.75| > </><Green>|2.25|</> damage to surrounding enemies.,ปล่อยเสียงหอนโซนิก<Grey>ขนาดเล็ก > </><Green>ขนาดกลาง</>ทุก <Grey>0.75 > </><Green>0.625</> วินาที สร้างดาเมจ <Grey>|1.75| > </><Green>|2.25|</> ใส่ศัตรูรอบตัว
+C3C003B74794E1F54E324CAF79B0279D,release a small sonic howl every <Green>1</> seconds dealing <Green>|1|</> damage to surrounding enemies.,ปล่อยเสียงหอนโซนิกขนาดเล็กทุก <Green>1</> วินาที สร้างดาเมจ <Green>|1|</> ใส่ศัตรูรอบตัว
+BFFB2D904C9A17AEC212EE987EC4D7D7,release a small sonic howl every <Grey>1 > </><Green>0.75</> seconds dealing <Grey>|1| > </><Green>|1.75|</> damage to surrounding enemies.,ปล่อยเสียงหอนโซนิกขนาดเล็กทุก <Grey>1 > </><Green>0.75</> วินาที สร้างดาเมจ <Grey>|1| > </><Green>|1.75|</> ใส่ศัตรูรอบตัว
+E876D6A64B940D82B22568A9BD519632,removes all permanent upgrades and refunds the money.,ลบอัปเกรดถาวรทั้งหมดและคืนเงิน
+9C9A34664BF5B66F14608F818A3E9D7C,render scale,สเกลการเรนเดอร์
+9FDF6AB44D22F75363FA9282B848E876,reset,รีเซ็ต
+7C69BBD2405FD0EE01046DA7807F5E8C,resolute energy,พลังงานแน่วแน่
+65A95C9741ADD6A0C2C86CB11EC0E132,resolution,ความละเอียด
+FCFB1CE849B16676EFAC638EA5F89B50,resume,เล่นต่อ
+BF03B0524B9BBE88BF41EFA9BE0146D2,retry,ลองใหม่
+FA66373E4A282D9FBEE1E48B6624310E,rising water levels cause islands to be half of their original size.,ระดับน้ำที่สูงขึ้นทำให้เกาะเล็กลงเหลือครึ่งหนึ่ง
+7119D9294F87A91D0F9BC38419BEB6FF,salvaged energy,พลังงานที่กู้มา
+B93D9C7B46665BEBB6D70682F6AA107F,save & apply,บันทึกและใช้
+4AA5CAD74F4F4B4EE837CE92AAE42552,score,คะแนน
+49CA73274A2C69AC6FD44EAD6D46E14E,score bonus:,โบนัสคะแนน:
+69304F7F4FC87F8DDE5FFFA6DF533057,seismic tsunami,สึนามิแผ่นดินไหว
+AC9A06054EE269462E6BA4B016CB8122,seismic tsunami,สึนามิแผ่นดินไหว
+90C1175147A3B2093F26828AC41654AB,serious saucer,จานบินจริงจัง
+B376D71440B77FCED91B6A90CD9FE58E,serious saucer,จานบินจริงจัง
+51EBDE4B43B8B6AA0FE101A2998C0F2B,serrated Slash,ฟันใบหยัก
+8D9DFF834EEDF907819F6C80CB15022E,settings,ตั้งค่า
+BDF5DBAC499B0413CA27E8B3FBA55E19,settings,ตั้งค่า
+D2639B2C4B01B7539BDB608E9BC567D5,shadows?,เงา?
+615801D04D02336532A6138ECE3AF5DD,sharp splinters,เศษแหลมคม
+DD291AC642ADE3768670E4A2C04775AA,should be unlocked by default.,ควรปลดล็อกไว้ตั้งแต่แรก
+48BFAF7441C77C06A1ADC4BAA1C48D7B,silly saucer,จานบินบ๊อง
+F4B75E28496359C316611EA8777D1718,silly saucer,จานบินบ๊อง
+041DA75148CB40A5999133894C333030,small,เล็ก
+0628DC91467423764402D4B9C87088DC,soft blobs,บล็อบนุ่มนิ่ม
+CF61851F486EDA039D637BAFB37C4943,soft blobs,บล็อบนุ่มนิ่ม
+DDB5BA0F426FCC5562B75D99F46ACD9A,soft blobs,บล็อบนุ่มนิ่ม
+A63C489B45B1E343ECCF7E887CE0F4F0,sonic howl,เสียงหอนโซนิก
+C567362445BB0483CC0C66B3A16AA329,sonic howl,เสียงหอนโซนิก
+D57ED78648D298AED9B9B1A0621691CE,sonic howl,เสียงหอนโซนิก
+C529C58F4DCEC3CFFB4588A85D10FA07,soul of amam,วิญญาณของ Amam
+4D93B52E414C2E1AD4C78BB5C52A0865,speed: {1},ความเร็ว: {1}
+9F8355E944D7FF855FB74BBD1518E244,spikey discharge,หนามปะทุ
+6EC7283B4CB4B4F226CDA59FE98BB06B,spikey hide,หนังหนาม
+A43DD9F14C57DCB7B737478D66975C4E,spikey hide,หนังหนาม
+BF66FE3248CA79D5D686A78292317F65,spikey hide,หนังหนาม
+4B4ACE1F4408737B0297C898C7D22C55,spin the roulette 50 times in one run.,หมุนรูเล็ต 50 ครั้งในรอบเดียว
+2BC656544EE930C877FEC9B82DCBB661,spin to win!,หมุนเพื่อชนะ!
+4C0AA4B84D428AC250A51DAD2C856791,spin to win!,หมุนเพื่อชนะ!
+989EDF9443D216C481E207A2DA98FA4F,spinky winky,Spinky Winky
+2BBF481749EB342FADF24CACFDA417E5,"spinky winky descends from the utmost rarest species called the ""hydro striders"". moving at extreme velocities the striders are able to manouver from island to island, barley dipping their toes. when reacing max velocity time itself slows down allowing for additional actions to be had.","Spinky Winky สืบเชื้อสายจากเผ่าพันธุ์ที่หายากที่สุดที่เรียกว่า ""ไฮโดรสไตรเดอร์"" ด้วยความเร็วสุดขีด สไตรเดอร์วิ่งจากเกาะหนึ่งไปอีกเกาะได้โดยแทบไม่แตะน้ำ เมื่อถึงความเร็วสูงสุด เวลาจะช้าลง ทำให้มันทำอะไรได้มากขึ้น"
+CAB3C07548C66702FB7A00A0928DD9DF,spinky winky gains increased attack speed based on momentum. momentum is gained by continuously moving without stopping.,Spinky Winky ได้ความเร็วโจมตีเพิ่มตามโมเมนตัม โมเมนตัมจะเพิ่มขึ้นเมื่อเคลื่อนที่ต่อเนื่องโดยไม่หยุด
+FC9140A841622D7F75C1589469D6B35B,spinky winky gains increased attack speed based on momentum. momentum is gained by continuously moving without stopping.,Spinky Winky ได้ความเร็วโจมตีเพิ่มตามโมเมนตัม โมเมนตัมจะเพิ่มขึ้นเมื่อเคลื่อนที่ต่อเนื่องโดยไม่หยุด
+3E5E38F047AF5A83330A30965FEF6217,spirit of mumsa,ภูตของ Mumsa
+63EF1EE14BBE1B4F9B204FAC02524559,splinter,เศษแตก
+56ECBD1645BFBD570F31068C0DC18383,splinter shower,ฝนเศษ
+C3F537234E87DAB3BCF54296260D6915,splinter shower,ฝนเศษ
+52B38D7C4EA200304301EA8BDB6AAB9D,stage,ด่าน
+6ADDC9E844F8979EFD1D55A409E0698B,the blobs regret nothing...,บล็อบไม่เสียใจอะไรเลย...
+3D91E36A48D4C080426B7B87FE873F1C,"the newest species of blob is the result of an offspring between zigrid and magmus. ulla, a slightly mutated hovering blob with its own gravitational pull which is used to feed on large quantities of smaller blobs. the porous hide has allowed ullas to develop the ability to breathe in subaquatic environments which has led to a decrease in bellow population. ",บล็อบสายพันธุ์ใหม่ล่าสุดเป็นลูกผสมระหว่าง Zigrid กับ Magmus Ulla เป็นบล็อบลอยตัวที่กลายพันธุ์เล็กน้อย มีแรงโน้มถ่วงของตัวเองซึ่งใช้ดูดกินบล็อบตัวเล็กจำนวนมาก หนังที่มีรูพรุนทำให้ Ulla หายใจใต้น้ำได้ ส่งผลให้ประชากรเบลโลว์ลดลง
+7241665F41B24C821C51E688207BE3C7,"the raging apex predator. feeding on other blobs has allowed the mumsas to grow into gigantic sizes. being so heavy they are only able to sprint short distances before having to take a breather. goobies, due to their colorful hide, will often attract the gaze of the mumsa resulting in a devastating chase for most.",นักล่าสูงสุดผู้บ้าคลั่ง การกินบล็อบตัวอื่นทำให้ Mumsa เติบโตจนตัวมหึมา ด้วยความหนัก พวกมันวิ่งได้แค่ระยะสั้นก่อนต้องหยุดพักหายใจ ส่วนกู๊บบี้ที่มีผิวสีสันสดใส มักดึงดูดสายตาของ Mumsa จนเกิดการไล่ล่าที่น่าสยดสยองสำหรับส่วนใหญ่
+6347E8F7428724313ABE47AA5992DB75,the spirit of {1} endures...,ภูตของ {1} ยังคงอยู่...
+4DF6DB244318152EDDCE198DA84065DC,the trees provide...,ต้นไม้มอบให้...
+E17CA802410C426BE6338BB6D821EF12,the trees provide...,ต้นไม้มอบให้...
+0FDFE72849782F16BF630DA942A87333,thick hide,หนังหนา
+127A02644C7F471CA66154B224B86D6F,thick hide,หนังหนา
+9CD7B5794B7365EC5E15F184BC55151B,thick hide,หนังหนา
+AB5B3043462B91A51F7DB9A573779181,"this rather small, but dense, hovering sphere shaped blob can be found in the magmatic subterranean world. spewing magma at a very high velocity has allowed the magmus to reign over its domain. once every few blob moons, the magmus can be seen on the surface seeking cooler temperatures and company. ",บล็อบทรงกลมลอยตัวขนาดเล็กแต่หนาแน่นนี้พบได้ในโลกแมกมาใต้ดิน การพ่นแมกมาด้วยความเร็วสูงมากทำให้ Magmus ครองอาณาเขตของมันได้ ทุก ๆ ไม่กี่จันทร์บล็อบ จะเห็น Magmus ขึ้นมาบนผิวดินเพื่อหาอากาศเย็นและเพื่อนฝูง
+C2B316B646CECE128E420CADECD44451,"this subterranean blob is what shapes the world above. obsessed with controlling the forces of nature, islands take shape as a byproduct of the gaias digging networks of underground tunnels which are used for them to channel magma for unknown reasons. upon being interrupted, one can sometimes see the crown of their head and their fingers emerge from underground.",บล็อบใต้ดินชนิดนี้คือผู้สร้างรูปร่างของโลกด้านบน มันหมกมุ่นกับการควบคุมพลังธรรมชาติ เกาะต่าง ๆ เกิดขึ้นเป็นผลพลอยได้จากการที่ Gaia ขุดเครือข่ายอุโมงค์ใต้ดินไว้ส่งแมกมาด้วยเหตุผลที่ไม่มีใครรู้ เมื่อถูกรบกวน บางครั้งจะเห็นยอดหัวและนิ้วของพวกมันโผล่ขึ้นมาจากใต้ดิน
+0429F8DC4014FF4C5E5259B04AD208B7,thousand needles,เข็มพันเล่ม
+2A7E4083469907DC19BF098279AC211F,thousand needles,เข็มพันเล่ม
+6A6474454320B37DBD077AAA36E16C7B,thousand needles,เข็มพันเล่ม
+ACF18A9A45BB8041EF847BBDD0C698C5,time,เวลา
+6A55CB064E189D4845621E982C3AF9BF,time alive,เวลาที่รอด
+9DCFA00B4BAE53230BBE729C09F989D6,tinctured glimpse,แวบหนึ่งแห่งสีสัน
+2D4C01FF48BEDEAD428324A44D1CC692,tiny,จิ๋ว
+6481322C48EB7301E4AB038B1BE22570,title,ชื่อ
+9A77109543CEE221BD0EF78AE208F5D4,title,ชื่อ
+E3F857C44ED01B1EC0C597B04389F647,title,ชื่อ
+83D41F4C4BF7234203AA5E9B1ADDEDCA,tranquilizing mass,ก้อนกล่อมประสาท
+B0EF455C4CFBFF3354FA70AB5FC8BA97,tranquilizing mass ,ก้อนกล่อมประสาท
+8EF9F53A4444A19894107F938F37FA93,tranquilizing shield,โล่กล่อมประสาท
+AF4AB5A44CC0B1E5B8485FA4ABE4EAAA,tree hugger,นักกอดต้นไม้
+C43EE29A4AEE2E08CD1FDC88D77C4FFD,tree whisperer,ผู้กระซิบต้นไม้
+7C1DCCD84F9AFF8D59A02C887E491EA4,ultrasonic wave,คลื่นอัลตราโซนิก
+D7AA8F6C4FB7681733C7CC9A37CA23CB,ultrasonic wave,คลื่นอัลตราโซนิก
+C5EC105542D32D5CCB6B428C92DBB3C2,unearthed from within,ขุดพบจากภายใน
+AD3B88374AB70513733793BF76034C36,unlimited,ไม่จำกัด
+F3CB56F043C9AD27F002D09EF5046D3B,unlimited,ไม่จำกัด
+32EC979045E0FB3F913609B3F8A6005E,unlock all goobies.,ปลดล็อกกู๊บบี้ทั้งหมด
+F735282D454E825C485B5389E3BB6061,unmeasurable power.,พลังที่วัดค่าไม่ได้
+77E6ABEB4C6D98F8BC0C45BCF9FD11D7,unpolished citrine,ซิทรินยังไม่เจียระไน
+ECB4D43A4D382943C497D29A497D39EC,upgrades,อัปเกรด
+478A85C346B4A1C25F6101BC9AD64E06,upon finishing a combo streak an explosion of energy erupts from within dealing <Green>damage equal to 50% of the combo streak.</>,เมื่อจบสตรีคคอมโบ จะเกิดพลังงานระเบิดออกจากภายใน สร้างดาเมจ<Green>เท่ากับ 50% ของสตรีคคอมโบ</>
+6395BF8042E338826528C1A742933793,upon finishing a combo streak an explosion of energy erupts from within dealing <Green>damage equal to 50% of the combo streak.</> deal <Green>0.005%</> bonus damage based on your current combo.,เมื่อจบสตรีคคอมโบ จะเกิดพลังงานระเบิดออกจากภายใน สร้างดาเมจ<Green>เท่ากับ 50% ของสตรีคคอมโบ</> สร้างดาเมจโบนัส <Green>0.005%</> ตามคอมโบปัจจุบัน
+C60B12A74C8E25A8EFB50A9BA4A45483,upon finishing a combo streak an explosion of energy erupts from within dealing <Green>damage equal to 50% of the combo streak.</> deal <Grey>0.005% > </><Green>0.01%</> bonus damage based on your current combo. regenerate health equal to <Green>0.001%</> of the finished combo.,เมื่อจบสตรีคคอมโบ จะเกิดพลังงานระเบิดออกจากภายใน สร้างดาเมจ<Green>เท่ากับ 50% ของสตรีคคอมโบ</> สร้างดาเมจโบนัส <Grey>0.005% > </><Green>0.01%</> ตามคอมโบปัจจุบัน ฟื้นฟูพลังชีวิตเท่ากับ <Green>0.001%</> ของคอมโบที่จบ
+B076149443235DE50ABAA09003A0E8F2,upon finishing a combo streak an explosion of energy erupts from within dealing <Green>damage equal to 50% of the combo streak.</> deal <Grey>0.01% > </><Green>0.015%</> bonus damage based on your current combo. regenerate health equal to <Grey>0.001% > </><Green>0.0015%</> of the finished combo. gain up to <Green>500</> orbs of experience based on your finished combo.,เมื่อจบสตรีคคอมโบ จะเกิดพลังงานระเบิดออกจากภายใน สร้างดาเมจ<Green>เท่ากับ 50% ของสตรีคคอมโบ</> สร้างดาเมจโบนัส <Grey>0.01% > </><Green>0.015%</> ตามคอมโบปัจจุบัน ฟื้นฟูพลังชีวิตเท่ากับ <Grey>0.001% > </><Green>0.0015%</> ของคอมโบที่จบ ได้ลูกแก้วประสบการณ์สูงสุด <Green>500</> ลูก ตามคอมโบที่จบ
+3AE84D2245841FE7BC693A85745E1AB7,v-sync?,V-Sync?
+AE63627841AE3DA868D485B786301503,venom,พิษ
+02C618AD4304125E41C30FA83C0BBE76,version,เวอร์ชัน
+A7DC40D84F3DE0ACE48457BBE091CF9A,very sharp splinters,เศษแหลมคมมาก
+095826A94A4BFB709510CBBAB188D389,"warning!
+
+if this is the first time activating cloud save make sure this is the device with the most progress on. 
+
+attempting to backup save files now...
+","คำเตือน!
+
+ถ้านี่เป็นครั้งแรกที่เปิดบันทึกบนคลาวด์ ให้แน่ใจว่าเครื่องนี้มีความคืบหน้ามากที่สุด 
+
+กำลังพยายามสำรองไฟล์เซฟ...
+"
+D863516C4D60CF8C343BD9BEE97DD988,when an enemie die theres a <Green>10%</> chance that it causes <Green>1</> meteor to strike down.,เมื่อศัตรูตาย มีโอกาส <Green>10%</> ที่จะทำให้อุกกาบาต <Green>1</> ลูกพุ่งลงมา
+39D3A3EE4150D275A1599CB3E11BAF1A,wiggling worms,หนอนกระดึ๊บ
+70E5D7CF41ED3FFD3BD58EA525ADFB95,wiggling worms,หนอนกระดึ๊บ
+B66E4FBC455404DAB22254843ED39E95,wiggling worms,หนอนกระดึ๊บ
+402F30294AD5BECE5AD163A1BA599BBF,wild fire,ไฟป่า
+460DBD674D7CC97114681DB800D358E5,wild fire,ไฟป่า
+2DA2736949C2A75C6F8F55B8A91AFA93,window mode,โหมดหน้าต่าง
+64EF412346D425CF15F7CB94664A7B1C,"worshiped by blobs for their ability to clone, the ticks, sometimes mistaken for queens, are closely guarded and seldom seen. many believe that without the protection of the blobs the queens would have gone extinct long ago due to their large bodies and lacking speed.",เห็บถูกบล็อบบูชาเพราะความสามารถในการโคลนตัวเอง บางครั้งถูกเข้าใจผิดว่าเป็นราชินี พวกมันถูกปกป้องอย่างใกล้ชิดและแทบไม่มีใครได้เห็น หลายคนเชื่อว่าถ้าไม่มีบล็อบคอยปกป้อง ราชินีคงสูญพันธุ์ไปนานแล้ว เพราะตัวใหญ่และเคลื่อนที่ช้า
+C3709AB3449040567F739987B9C66B42,wrath of the elder,พิโรธของผู้อาวุโส
+176BC26A43402E6F6CB3C9AAC983EAC5,xp audio?,เสียง XP?
+84AA8EBC42D8756F866C5EA8EE3E4C48,yellow saphire,บุษราคัม
+47081BD54B4B64D373B29398510A3B1B,yes,ใช่
+510D59AB417FA1F3002277A7B3055176,yocto,yocto
+D8CB50C1491E93C06F5447B76A076DD4,you gotta be faster than that buddy...,ต้องเร็วกว่านี้นะเพื่อน...
+7CE01540457AD16473775795E6E07183,you have been absorbed by the mass...,เจ้าถูกมวลก้อนนั้นดูดกลืนไปแล้ว...
+8D81EC154EBAE7027985B1970906D060,your attacks fire <Green>+1 additional projectile</> but all attacks now deal <Red>80% damage.</>,การโจมตีของคุณยิง<Green>กระสุนเพิ่ม +1 นัด</> แต่การโจมตีทั้งหมดจะสร้างดาเมจเพียง <Red>80% ของดาเมจ</>
+BBF29C5F41682D0266AA58B6963DEBF9,"your attacks fire <Grey>+{num old} > </><Green>+{num new} additional projectiles</> but all attacks now deal 
+<Grey>{reduced dmg old}% > </><Red>{reduced damage new}% damage.</>","การโจมตีของคุณยิง <Grey>+{num old} > </><Green>+{num new} กระสุนเพิ่ม</> แต่การโจมตีทั้งหมดจะสร้างดาเมจเพียง 
+<Grey>{reduced dmg old}% > </><Red>{reduced damage new}% ของดาเมจ</>"
+3DD65F844C3913868C07B98DD0F52C09,"your eyes deceive you, in a good way.",ตาของเจ้าหลอกเจ้า ในทางที่ดี
+142F43764B2BDBC8A99E5ABF217BCD58,"your initial attack has a
+<Green>25%</> chance to
+chain up to <Green>1</> enemy dealing <Green>[1]</> damage.","การโจมตีแรกของคุณมีโอกาส
+<Green>25%</> ที่จะ
+ส่งต่อไปยังศัตรูสูงสุด <Green>1</> ตัว สร้างดาเมจ <Green>[1]</>"
+9E1525174C4EA38F0E38E6B8B0AB51EF,"your initial attack has a 
+<Green>100%</> chance to chain up to <Grey>4 > </><Green>5</> enemies dealing <Green>[1]</> damage and an additional <Grey>+1 > </><Green>+2</> damage for each consecutive chain.","การโจมตีแรกของคุณมีโอกาส 
+<Green>100%</> ที่จะส่งต่อไปยังศัตรูสูงสุด <Grey>4 > </><Green>5</> ตัว สร้างดาเมจ <Green>[1]</> และดาเมจเพิ่ม <Grey>+1 > </><Green>+2</> ต่อการส่งต่อแต่ละครั้ง"
+E831D02E4EB914636E84F7BCCD28BA2C,"your initial attack has a 
+<Green>100%</> chance to chain up to <Grey>5 > </><Green>6</> enemies dealing <Green>[1]</> damage and an additional <Grey>+2 > </><Green>+3</> damage for each consecutive chain.","การโจมตีแรกของคุณมีโอกาส 
+<Green>100%</> ที่จะส่งต่อไปยังศัตรูสูงสุด <Grey>5 > </><Green>6</> ตัว สร้างดาเมจ <Green>[1]</> และดาเมจเพิ่ม <Grey>+2 > </><Green>+3</> ต่อการส่งต่อแต่ละครั้ง"
+5F82ACEE4DB342256D8DCBA8638AD52B,"your initial attack has a 
+<Grey>25% > </><Green>50%</> chance to chain up to <Grey>1 > </><Green>2</> enemies dealing
+<Green>[1]</> damage .","การโจมตีแรกของคุณมีโอกาส 
+<Grey>25% > </><Green>50%</> ที่จะส่งต่อไปยังศัตรูสูงสุด <Grey>1 > </><Green>2</> ตัว สร้างดาเมจ
+<Green>[1]</>"
+35FDF2A54A243518AF368BBDA5BB5C67,"your initial attack has a 
+<Grey>50% > </><Green>75%</> chance to chain up to <Grey>2 > </><Green>3</> enemies dealing
+<Green>[1]</> damage.","การโจมตีแรกของคุณมีโอกาส 
+<Grey>50% > </><Green>75%</> ที่จะส่งต่อไปยังศัตรูสูงสุด <Grey>2 > </><Green>3</> ตัว สร้างดาเมจ
+<Green>[1]</>"
+26D9AD0646BEBA43BD31F096E932C831,"your initial attack has a 
+<Grey>75% > </><Green>100%</> chance to chain up to <Grey>3 > </><Green>4</> enemies dealing
+<Green>[1]</> damage and an
+additional  <Green>+1</> damage for each consecutive chain.","การโจมตีแรกของคุณมีโอกาส 
+<Grey>75% > </><Green>100%</> ที่จะส่งต่อไปยังศัตรูสูงสุด <Grey>3 > </><Green>4</> ตัว สร้างดาเมจ
+<Green>[1]</> และ
+ดาเมจเพิ่ม <Green>+1</> ต่อการส่งต่อแต่ละครั้ง"
+D274F55343BDCC587B44019658C45B5E,your initial attack has a <Green>100%</> chance to chain up to <Grey>{old} > </><Green>{new}</> enemies dealing <Green>[1]</> damage and an additional <Green>+3</> damage for each consecutive chain.,การโจมตีแรกของคุณมีโอกาส <Green>100%</> ที่จะส่งต่อไปยังศัตรูสูงสุด <Grey>{old} > </><Green>{new}</> ตัว สร้างดาเมจ <Green>[1]</> และดาเมจเพิ่ม <Green>+3</> ต่อการส่งต่อแต่ละครั้ง
+173A062B4437A04AAB01E8B7114E086B,"your initial attack will fork
+into <Green>2</> weaker projectiles dealing <Green>[0.25]</> damage.","การโจมตีแรกของคุณจะแตก
+เป็นกระสุนที่อ่อนกว่า <Green>2</> ลูก สร้างดาเมจ <Green>[0.25]</>"
+B306D005494BFBFA429412AB20B05909,"your initial attack will fork
+into <Green>6</> 
+weaker projectiles that all have a <Green>25%</> chance to fork aswell dealing <Green>[0.25]</> damage.","การโจมตีแรกของคุณจะแตก
+เป็นกระสุนที่อ่อนกว่า <Green>6</> 
+ลูก ซึ่งทุกลูกมีโอกาส <Green>25%</> ที่จะแตกต่อได้อีก สร้างดาเมจ <Green>[0.25]</>"
+41870AEC432058F8CEBDFEAF413A5CD2,"your initial attack will fork
+into <Grey>2 > </><Green>4</> weaker projectiles dealing <Green>[0.25]</> damage.","การโจมตีแรกของคุณจะแตก
+เป็นกระสุนที่อ่อนกว่า <Grey>2 > </><Green>4</> ลูก สร้างดาเมจ <Green>[0.25]</>"
+1FF6AD6A4EDA962966EC91B0918707E2,"your initial attack will fork
+into <Grey>4 > </><Green>6</> weaker projectiles dealing <Green>[0.25]</> damage.","การโจมตีแรกของคุณจะแตก
+เป็นกระสุนที่อ่อนกว่า <Grey>4 > </><Green>6</> ลูก สร้างดาเมจ <Green>[0.25]</>"
+626DF4F24FF8DF094E6150A82F376E1F,your initial attack will fork into <Green>6</>  weaker projectiles that all have a <Grey>25% > </><Green>50%</> chance to fork aswell dealing <Green>[0.25]</> damage.,การโจมตีแรกของคุณจะแตกเป็นกระสุนที่อ่อนกว่า <Green>6</> ลูก ซึ่งทุกลูกมีโอกาส <Grey>25% > </><Green>50%</> ที่จะแตกต่อได้อีก สร้างดาเมจ <Green>[0.25]</>
+7A29FFE249B128870431D98C3093EE3B,your initial attack will fork into {numprojectiles} weaker projectiles that all have a {percent} chance to fork aswell dealing <Green>[0.25]</> damage.,การโจมตีแรกของคุณจะแตกเป็นกระสุนที่อ่อนกว่า {numprojectiles} ลูก ซึ่งทุกลูกมีโอกาส {percent} ที่จะแตกต่อได้อีก สร้างดาเมจ <Green>[0.25]</>
+977DD6DA4314DC107F075AB57726E884,"your initial attack will pierce
+enemies <Green>1</> time dealing <Red>25% less damage</> each pierce.","การโจมตีแรกของคุณจะทะลุ
+ศัตรูได้ <Green>1</> ครั้ง โดยดาเมจ<Red>ลดลง 25%</> ทุกครั้งที่ทะลุ"
+DFA92A924A291FFDFC942DB0A6E57103,"your initial attack will pierce
+enemies <Grey>1 > </><Green>2</> times dealing <Red>25% less damage</> each pierce.","การโจมตีแรกของคุณจะทะลุ
+ศัตรูได้ <Grey>1 > </><Green>2</> ครั้ง โดยดาเมจ<Red>ลดลง 25%</> ทุกครั้งที่ทะลุ"
+D8E593B245AC31EA976A58B0FE5A2532,"your initial attack will pierce
+enemies <Grey>2 > </><Green>3</> times dealing <Red>25% less damage</> each pierce.","การโจมตีแรกของคุณจะทะลุ
+ศัตรูได้ <Grey>2 > </><Green>3</> ครั้ง โดยดาเมจ<Red>ลดลง 25%</> ทุกครั้งที่ทะลุ"
+F0B3C32B4BFE85919286DC96092C3B9D,"your initial attack will pierce
+enemies <Grey>3 > </><Green>4</> times dealing <Red>25% less damage</> each pierce. 4 consecutive pierces will generate a faster, second piercing shot in the same direction dealing <Green>[0.25]</> damage.","การโจมตีแรกของคุณจะทะลุ
+ศัตรูได้ <Grey>3 > </><Green>4</> ครั้ง โดยดาเมจ<Red>ลดลง 25%</> ทุกครั้งที่ทะลุ การทะลุติดกัน 4 ครั้งจะสร้างกระสุนทะลุนัดที่สองที่เร็วกว่าในทิศทางเดียวกัน สร้างดาเมจ <Green>[0.25]</>"
+BA93E9C4434C956E95753FA857D3B768,"your initial attack will pierce
+enemies <Grey>4 > </><Green>5</> times dealing <Red>25% less damage</> each pierce. 4 consecutive pierces will generate a faster, second piercing shot in the same direction dealing  <Grey>[0.25] > </><Green>[0.5]</> damage.","การโจมตีแรกของคุณจะทะลุ
+ศัตรูได้ <Grey>4 > </><Green>5</> ครั้ง โดยดาเมจ<Red>ลดลง 25%</> ทุกครั้งที่ทะลุ การทะลุติดกัน 4 ครั้งจะสร้างกระสุนทะลุนัดที่สองที่เร็วกว่าในทิศทางเดียวกัน สร้างดาเมจ <Grey>[0.25] > </><Green>[0.5]</>"
+960074EE41BA7098D1375091D333A052,"your initial attack will pierce
+enemies <Grey>5 > </><Green>6</> times dealing <Red>25% less damage</> each pierce. 4 consecutive pierces will generate a faster, second piercing shot in the same direction dealing  <Grey>[0.5] > </><Green>[1]</> damage.","การโจมตีแรกของคุณจะทะลุ
+ศัตรูได้ <Grey>5 > </><Green>6</> ครั้ง โดยดาเมจ<Red>ลดลง 25%</> ทุกครั้งที่ทะลุ การทะลุติดกัน 4 ครั้งจะสร้างกระสุนทะลุนัดที่สองที่เร็วกว่าในทิศทางเดียวกัน สร้างดาเมจ <Grey>[0.5] > </><Green>[1]</>"
+0E06C53343A0994029364E84BA18627F,"your initial attack will pierce
+enemies {text} times dealing <Red>25% less damage</> each pierce. 4 consecutive pierces will generate a faster, second piercing shot in the same direction dealing  <Green>[1]</> damage.","การโจมตีแรกของคุณจะทะลุ
+ศัตรูได้ {text} ครั้ง โดยดาเมจ<Red>ลดลง 25%</> ทุกครั้งที่ทะลุ การทะลุติดกัน 4 ครั้งจะสร้างกระสุนทะลุนัดที่สองที่เร็วกว่าในทิศทางเดียวกัน สร้างดาเมจ <Green>[1]</>"
+A866BC71461562B29B7D028BE8C3FAD0,zigrids last wish,ความปรารถนาสุดท้ายของ Zigrid
+1A0BA0C843C9ECFF87E8A0A8FDD3545A,{1} dizzys ball that shoot enemies dealing <Green>|3|</> damage. each shot has a <Green>30%</> chance of ricocheting <Green>two times.</> stunned and slowed enemies killed by dizzys ball has a <Green>25%</> chance of causing an implosion dealing <Green>|10|</> damage.,ลูกบอลดิซซี่ {1} ลูกที่ยิงศัตรู สร้างดาเมจ <Green>|3|</> แต่ละนัดมีโอกาส <Green>30%</> ที่จะกระดอน<Green>สองครั้ง</> ศัตรูที่ติดสตันหรือติดสโลว์แล้วถูกลูกบอลดิซซี่ฆ่า มีโอกาส <Green>25%</> ที่จะเกิดการยุบระเบิด สร้างดาเมจ <Green>|10|</>
+DA9F74EA424B3AF37A9B02962C806D47,{1} is locked. to unlock {1} {2},{1} ถูกล็อกอยู่ หากต้องการปลดล็อก {1} ให้{2}
+E0A3460D4ED9D2B8C63A1681CB997A90,{1} provides...,{1} มอบให้...
+17757C1F403F93809221EDA28207CAB4,{1}cm,{1} ซม.

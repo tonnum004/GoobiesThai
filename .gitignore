@@ -1,0 +1,6 @@
+Game_en_original.locres
+mod/
+dist/
+fonts/ARCO_for_OSX_Thai.ttf
+fonts/*.png
+__pycache__/
